@@ -1,0 +1,33 @@
+Welcome to the cross-compile wiki!
+
+[Compiler](https://www.dropbox.com/s/8w3dru92zlv2y08/compiler-20120913-1608.tar.bz2?dl=0)
+
+[SDK](https://www.dropbox.com/s/4nrvc8n8mggq4pl/sdk-20160527-0824.tar.bz2?dl=0)
+
+We recommend you to use the cross compiling method to build your packages and just copy build and devel folders to your cars, instead of building the codes on the odroid. Because cross compiling has more advantages:
+
+* It takes less time to compile on the computer
+*  You can test your codes without having the car
+* Multiple users can work on a car.
+* You can keep your codes in your computer and if you have a git repositories you can always update your repositories. 
+
+Make a folder called “odroid_x2” in /opt, copy the sdk for odroid and compiler for ARM processors in the odroid_x2 folder. 
+
+Install [catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
+
+Copy catkin_ws folder in your computer, and set the catkin tools for cross compiling using lines below:
+
+     
+    catkin config --profile odroid -b odroid-build -d odroid-devel -i odroid-install
+    catkin config --profile odroid --cmake-args  $-DCMAKE_TOOLCHAIN_FILE=`pwd`/src/Toolchain-arm-linux-gnueabihf.cmake
+    catkin config --profile odroid --extend /opt/odroid-x2/sdk/opt/ros/indigo/
+
+
+
+Now you can cross compile the packages using:
+
+`catkin build --profile odroid`
+
+After that use the replace.sh file to rename some hardcoded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths to your computer path. Then you can copy both folders inside your catkin_ws folder in the odroid. Remember to change the source file inside the .bashrc and autostart.sh. The new source file should be:
+
+` source ./catkin_ws/odroid-devel/setup.bash`
