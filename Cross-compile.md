@@ -2,7 +2,7 @@ Welcome to the cross-compile wiki!
 
 [Compiler](https://www.dropbox.com/s/8w3dru92zlv2y08/compiler-20120913-1608.tar.bz2?dl=0)
 
-[SDK](https://www.dropbox.com/s/4nrvc8n8mggq4pl/sdk-20160527-0824.tar.bz2?dl=0)
+[SDK](https://www.dropbox.com/s/d1f53sq8hx9l88l/sdk.tar.gz?dl=0)
 
 We recommend you to use the cross compiling method to build your packages and just copy build and devel folders to your cars, instead of building the codes on the odroid. Because cross compiling has more advantages:
 
