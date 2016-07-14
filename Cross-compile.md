@@ -28,7 +28,11 @@ Now you can cross compile the packages using:
 
 `catkin build --profile odroid`
 
-Hint: There is a bug using catkin build for cross compiling! To solve the errors, open src/Toolchain-arm-linux-gnueabihf.cmake file and add a space and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
+Hint: There is a bug using catkin build for cross compiling! To solve the errors, open 
+
+src/Toolchain-arm-linux-gnueabihf.cmake 
+
+file and add a space and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
 
 
 After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths to your computer path. Then you can copy both folders inside your catkin_ws folder in the odroid. 
