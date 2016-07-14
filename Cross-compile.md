@@ -51,7 +51,13 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install python-catkin-tools
 	sudo apt-get install ros-indigo-camera-info-manager
 	sudo apt-get install ros-indigo-pcl-ros
-	sudo apt-get install git
+	sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
+	sudo apt-get install binutils-arm-linux-gnueabi
+	sudo apt-get install libncurses5-dev
+	sudo apt-get install gcc-arm-linux-gnueabihf
+	sudo apt-get install g++-arm-linux-gnueabihf
+	sudo apt-get install lib32stdc++6
+        sudo apt-get install git
 	git clone https://github.com/IntelRealSense/librealsense
 	sudo apt-get update && sudo apt-get upgrade
 	sudo apt-get install libusb-1.0-0-dev
@@ -62,10 +68,3 @@ you may need the packages below for cross-compiling:
 	sudo udevadm control --reload-rules
 	make BACKEND=LIBUVC
 	sudo make install
-
-	sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
-	sudo apt-get install binutils-arm-linux-gnueabi
-	sudo apt-get install libncurses5-dev
-	sudo apt-get install gcc-arm-linux-gnueabihf
-	sudo apt-get install g++-arm-linux-gnueabihf
-	sudo apt-get install lib32stdc++6
