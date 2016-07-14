@@ -42,3 +42,31 @@ After that use the replace.sh file to rename some hard-coded path inside the odr
 Remember to change the source file inside the .bashrc and autostart.sh. The new source file should be:
 
 ` source ./catkin_ws/odroid-devel/setup.bash`
+
+you may need the packages below for cross-compiling:
+
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
+wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install python-catkin-tools
+sudo apt-get install ros-indigo-camera-info-manager
+sudo apt-get install ros-indigo-pcl-ros
+sudo apt-get install git
+sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
+sudo apt-get install binutils-arm-linux-gnueabi
+sudo apt-get install libncurses5-dev
+sudo apt-get install gcc-arm-linux-gnueabihf
+sudo apt-get install g++-arm-linux-gnueabihf
+sudo apt-get install lib32stdc++6
+
+
+git clone https://github.com/IntelRealSense/librealsense
+sudo apt-get update && sudo apt-get upgrade
+sudo apt-get install libusb-1.0-0-dev
+./librealsense/scripts/install_glfw3.sh
+cd librealsense/
+sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
+sudo cp config/uvc.conf /etc/modprobe.d/
+sudo udevadm control --reload-rules
+make BACKEND=LIBUVC
+sudo make install
