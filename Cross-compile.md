@@ -15,7 +15,7 @@ Make a folder called “odroid_x2” in /opt, copy the sdk for odroid and compil
 
 Install [catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
 
-Copy catkin_ws folder in your computer, and set the catkin tools for cross compiling using lines below:
+Copy catkin_ws_user folder in your computer, and set the catkin tools for cross compiling using lines below:
 
      
     catkin config --profile odroid -b odroid-build -d odroid-devel -i odroid-install
@@ -41,7 +41,7 @@ After that use the replace.sh file to rename some hard-coded path inside the odr
 
 Remember to change the source file inside the .bashrc and autostart.sh. The new source file should be:
 
-` source ./catkin_ws/odroid-devel/setup.bash`
+` source ./catkin_ws_user/odroid-devel/setup.bash`
 
 you may need the packages below for cross-compiling:
 
@@ -57,14 +57,4 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install gcc-arm-linux-gnueabihf
 	sudo apt-get install g++-arm-linux-gnueabihf
 	sudo apt-get install lib32stdc++6
-        sudo apt-get install git
-	git clone https://github.com/IntelRealSense/librealsense
-	sudo apt-get update && sudo apt-get upgrade
-	sudo apt-get install libusb-1.0-0-dev
-	./librealsense/scripts/install_glfw3.sh
-	cd librealsense/
-	sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/
-	sudo cp config/uvc.conf /etc/modprobe.d/
-	sudo udevadm control --reload-rules
-	make BACKEND=LIBUVC
-	sudo make install
+        
