@@ -1,4 +1,4 @@
-# 4.1 Build a new package
+# Build a new package
 
 To build a new package, make a new workspace catkin_ws_user: 
 
@@ -20,7 +20,7 @@ You can use the catkin_make after deleting the devel and build folders:
 
 You may force to run several times catkin_make to build all the packages for the first time.
 
-# 4.2 compile Realsense_camera 
+# compile Realsense_camera 
 
 To compile Realsense_camera in your computer, you need to install first librealsens with following the lines below:
       
