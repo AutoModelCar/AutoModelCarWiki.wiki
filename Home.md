@@ -17,3 +17,8 @@ The car has LEDs for simulating the head- and tail-lights, as well as blinkers. 
 
 The Arduino Nano is used to switch the vehicle on and off (using its digital pins and relays), to control the LEDs, and to monitor the battery (through the ADC pins). The Arduino board sets the steering angle using a PWM signal sent to the steering servo motor. An additional board, the MPU6050, provides measurements from accelerometers and gyroscopes, that can be used to complement the odometry and also to measure the vehicle’s rotation. The MPU6050 is connected to the Arduino board through the I2C pin.
 
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/e.png)
+Figure 3: Electronic Modules and interconnections
+
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/eldiag.png)
+Figure 4: The tree of interconnections
