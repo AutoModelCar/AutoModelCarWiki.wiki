@@ -1,4 +1,4 @@
-# 3.1 Default Network configuration
+# Default Network configuration
 
 In the Ubuntu 14.04 installation delivered with the Odroid computer, a default network configuration has been defined for the car, as shown in the table below.
 
@@ -18,7 +18,7 @@ You can check the network configuration with the command:
 
     $ ifconfig
 
-#  3.2 How to change the Network Configuration 
+#  How to change the Network Configuration 
 
 The network configuration is contained in the files:“/etc/network/interfaces” and “etc/wpa_supplicant.conf” files. To define a new configuration modify those files.
 For example, the wireless IP address is contained in the first file, which can be opened in the Odroid with:
@@ -48,7 +48,7 @@ and change the network settings.  The current settings are:
         psk="elfmeter"
       }
 
-# 3.3 Share wireless Internet connection through Ethernet
+# Share wireless Internet connection through Ethernet
 
 The preferred mode of transferring files from the Internet to the Odroid should be by downloading them in your own computer and then copying to the Odroid. That saves effort. However, if for some reason you want to connect the Odroid to the Internet, you can share your laptop’s Internet wireless access using the Ubuntu preferred method, as explained in the [Ubuntu Wiki](http://askubuntu.com/questions/359856/share-wireless-internet-connection-through-ethernet).Here we just mention the basics.
 
