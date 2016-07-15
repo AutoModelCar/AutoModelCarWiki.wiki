@@ -23,6 +23,8 @@ For example, the wireless IP address is contained in the first file, which can b
 
      $ vim /etc/network/interfaces
 
+#  How to change the Network Configuration 
+
 If you want to change the default wireless IP address from  192.168.43.102 to the new address (192.168.43.103) the new line should read:
 
     iface wlan0 inet static
