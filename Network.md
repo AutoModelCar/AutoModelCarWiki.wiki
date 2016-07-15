@@ -47,3 +47,5 @@ and change the network settings.  The current settings are:
         key_mgmt=WPA-PSK
         psk="elfmeter"
       }
+
+# Share wireless Internet connection through Ethernet
