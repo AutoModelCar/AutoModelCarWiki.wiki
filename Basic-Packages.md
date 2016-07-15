@@ -1,5 +1,7 @@
 The computer in the model car contains preinstalled packages which can help you to develop your own code. They consist of sensor and actuator nodes. 
 
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/packages.png)
+
 Figure 9:  Basic ROS Packages preinstalled in the car.
 
 The purpose of the packages should be apparent from their names. In the next sections we review each one of them.
