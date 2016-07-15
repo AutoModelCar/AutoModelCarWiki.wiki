@@ -1,6 +1,6 @@
 To compile Realsense_camera you need to install first librealsens with following the lines below:
-
-        sudo apt-get install git
+      
+    sudo apt-get install git
 	git clone https://github.com/IntelRealSense/librealsense
 	sudo apt-get update && sudo apt-get upgrade
 	sudo apt-get install libusb-1.0-0-dev
