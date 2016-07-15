@@ -84,95 +84,81 @@ Serial is a cross-platform, simple to use library for using serial ports on comp
 ## Send_steering
 
 Send_steering Node sends desired steering angle through serial port to Arduino. It reads the desired steering angle in integer and convert to string message.
-Subscribed Topics
-manual_control/steering  (std_msgs/Int16)
-it publishes scan topic from the laser.
-Parameters
-serial_port (string,default: /dev/ttyUSB3)
-serial port name used in your system.
 
-serial_baudrate (int, default: 115200)
-serial port baud rate.
+### Subscribed Topics
 
-Device Settings
+     manual_control/steering  (std_msgs/Int16)        it publishes scan topic from the laser.
+
+### Parameters
+
+    serial_port (string,default: /dev/ttyUSB3)        serial port name used in your system.
+    serial_baudrate (int, default: 115200)            serial port baud rate.
+
+### Device Settings
+
 Once you have changed the USB port remap, you can change the launch file about the serial_port value and baud rate.
-<param name="servo_serial_port" value="/dev/ttyUSB" />
-<param name="servo_baud_rate" value="115200" />
+       <param name="servo_serial_port" value="/dev/ttyUSB" />
+       <param name="servo_baud_rate" value="115200" />
 
-Launch File Examples
+### Launch File Examples
+
 Start a steering node and change the car’s steering angle.
-$ roslaunch send_steering servo_odroid.launch
+
+        $ roslaunch send_steering servo_odroid.launch
 
 ## motor_communication
 
 motor_communication Node sends desired velocity through serial port to BLDC motor. It reads desired velocity in integer and convert to string message.
-Subscribed Topics
-manual_control/speed  (std_msgs/Int16)
-it publishes scan topic from the laser.
-Parameters
-serial_port (string,default: /dev/ttyUSB2)
-serial port name used in your system.
 
-serial_baudrate (int, default: 115200)
-serial port baud rate.
+### Subscribed Topics
 
-Device Settings
+        manual_control/speed  (std_msgs/Int16)        it publishes scan topic from the laser.
+
+### Parameters
+ 
+        serial_port (string,default: /dev/ttyUSB2)    serial port name used in your system.
+        serial_baudrate (int, default: 115200)        serial port baud rate.
+
+### Device Settings
+
 Once you have changed the USB port remap, you can change the launch file about the serial_port value and baud rate.
-<param name="motor_serial_port" value="/dev/ttyUSB" />
-<param name="motor_baud_rate" value="115200" />
 
-Launch File Examples
-Start a motor_communication node and change motor speed .
-$ roslaunch motor_communication motor_Odroid.launch
-2.4.6. Usb_cam
+       <param name="motor_serial_port" value="/dev/ttyUSB" />
+       <param name="motor_baud_rate" value="115200" />
+
+### Launch File Examples
+
+Start a motor_communication node and change motor speed.
+
+       $ roslaunch motor_communication motor_Odroid.launch
+
+## [usb_cam](http://wiki.ros.org/usb_cam)
+
 The usb_cam_node interfaces with standard USB cameras (e.g. the fish-eye camera) using libusb_cam and publishes images as sensor_msgs::Image. Uses the image_transport library to allow compressed image transport.
-Published topics
 
-~<camera_name>/image (sensor_msgs/Image)
-The image
+### Parameters
 
-Parameters
-Comments
-~video_device(string,default: "/dev/video0")
-The device (camera) is on.
-~image_width (integer, default: 640)
-Image width
-~image_height (integer, default: 480)
-Image height
-~pixel_format (string, default: "yuyv")
-Possible values are mjpeg, yuyv, uyvy
-~io_method (string, default: "mmap")
-Possible values are mmap, read, userptr
-~camera_frame_id (string, default: "head_camera")
-The camera's tf frame
-~framerate (integer, default: 30)
-The required framerate
-~contrast (integer, default: 32)
-Contrast of video image (0-255)
-~brightness (integer, default: 0)
-Brightness of video image (0-255)
-~saturation (integer, default: 32)
-Saturation of video image (0-255)
-~sharpness (integer, default: 22)
-Sharpness of video image (0-255)
-~autofocus (boolean, default: false)
-Enable camera's autofocus
-~focus (integer, default: 51)
-If autofocus is disabled, the focus of the camera (0=at infinity)
-~camera_info_url (string, default:)
-An url to the camera calibration file that will be read by the CameraInfoManager class
-~camera_name (string, default: head_camera)
 The camera name. This must match the name in the camera calibration
 
+    ~camera_name (string, default: head_camera)
+
 You should use camera_calibration package of ROS to calibrate the camera for further use.
-Launch File Examples
+
+### Launch File Examples
+
 Start usb_cam node to publish the image_raw topic.
-$ roslaunch usb_cam usb_cam-test.launch
+    
+     $ roslaunch usb_cam usb_cam-test.launch
+
 ## Realsense_camera
+
 This package contains launch files for using the Intel RealSense camera device.
-Launch File Examples
+
+### Launch File Examples
+
 You should run realsense_sr300 node twice to start the intel sr300 camera.
- $ roslaunch realsense_camera realsense_sr300.launch
+ 
+      $ roslaunch realsense_camera realsense_sr300.launch
 
 
 ## visual_gps
@@ -181,55 +167,65 @@ This node is used to localize the car using at least two colored markers attache
 Calibration Steps
 First connect the camera to your laptop and find the camera matrix and calibrate camera with the calibrate_camera package in ROS1. To calibrate the camera, you need a chess board. Make sure that you fasten the chess paper to a smooth and firm (inelastic) surface, such as a piece of wood. Save the .ros/camera_info/head_camera.yaml file which contains intrinsic and extrinsic camera parameters, and copy the file to the Odroid.
 
-$ rosrun camera_calibration cameracalibrator.py --size 8x6 --square 0.108 image:=/usb_cam/image_raw camera:=/usb_cam
+     $ rosrun camera_calibration cameracalibrator.py --size 8x6 --square 0.108 image:=/usb_cam/image_raw camera:=/usb_cam
 
 
 Figure 10:  Calibrate the camera with a chess board
 
 
 Figure 11:  camera picture before and after calibration
-image_width: 640
-image_height: 480
-camera_name: head_camera
-camera_matrix:
-  rows: 3
-  cols: 3
-  data: [373.4585526709734, 0, 344.7922479586828, 0, 374.208011913253, 207.9995810706301, 0, 0, 1]
-distortion_model: plumb_bob
-distortion_coefficients:
-  rows: 1
-  cols: 5
-  data: [-0.3025934119216705, 0.06682905008576441, -0.002063818675390365, 0.001507299697649222, 0]
-rectification_matrix:
-  rows: 3
-  cols: 3
-  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
-projection_matrix:
-  rows: 3
-  cols: 4
-  data: [267.5132141113281, 0, 358.2688813130517, 0, 0, 309.1231689453125, 191.8470852238897, 0, 0, 0, 1, 0]
+
+> image_width: 640
+> image_height: 480
+> camera_name: head_camera
+> camera_matrix:
+>   rows: 3
+>   cols: 3
+>   data: [373.4585526709734, 0, 344.7922479586828, 0, 374.208011913253, 207.9995810706301, 0, 0, 1]
+> distortion_model: plumb_bob
+> distortion_coefficients:
+>   rows: 1
+>   cols: 5
+>   data: [-0.3025934119216705, 0.06682905008576441, -0.002063818675390365, 0.001507299697649222, 0]
+> rectification_matrix:
+>   rows: 3
+>   cols: 3
+>   data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+> projection_matrix:
+>   rows: 3
+>   cols: 4
+>   data: [267.5132141113281, 0, 358.2688813130517, 0, 0, 309.1231689453125, 191.8470852238897, 0, 0, 0, 1, 0]
+
 File 1: Camera fish-eye parameters (.ros/camera_info/head_camera.yaml)
 
 In the second step, you should find the color range of each lamp in order to detect them. Minimizing exposure helps the color detection to be independent from environment lights. Minimize camera exposure using v4l_ctrl as shown below:
-$ v4l2-ctl --device=/dev/video1 --list-ctrls
-$ v4l2-ctl --device=/dev/video0 --set-ctrl exposure_auto=1
-$ v4l2-ctl --device=/dev/video0 --set-ctrl exposure_absolute=1
+
+     $ v4l2-ctl --device=/dev/video1 --list-ctrls
+     $ v4l2-ctl --device=/dev/video0 --set-ctrl exposure_auto=1
+     $ v4l2-ctl --device=/dev/video0 --set-ctrl exposure_absolute=1
+
 Run colorgui node from cm_vision package, to find the range of colors of markers2. 
-$roslaunch cmvision 1.launch
+
+     $roslaunch cmvision 1.launch
 
 
 Figure 12:  colorgui node, copy RGB and YUV number after clicking on a marker.
 Click on a color lamp, click several times on it to find the color range of the lamp, save RGB and YUV of each color in color.txt file. Close the node and run it for the next lamp (color). Save red, green, blue, purple colors number alternatively in the color.txt. Copy the color.txt file inside the visual_gps/config/FEATURE_FILES/ folder in the Odroid.
 
 In the third step, find the position of the lamps respect to the known origin in the room. Save red, green, blue, purple colors lamps position alternatively in map.txt file. Copy the map.txt file inside the visual_gps /config/FEATURE_FILES folder.
-run steps: 
+
+### run steps: 
+
 Now you can run visual_gps launch file from visual_gps package to localize the car. The launch file run following nodes:
-usb_cam and image_proc (to read calibrated image)
-cmvision node  (to find the calibrated markers)
-detect_roof_rectangles  (to filter the blobs and find the biggest)
-visual_gps (to find the transformation between map and position of camera which defines the location of camera/car)
+
+* usb_cam and image_proc (to read calibrated image)
+* cmvision node  (to find the calibrated markers)
+* detect_roof_rectangles  (to filter the blobs and find the biggest)
+* visual_gps (to find the transformation between map and position of camera which defines the location of camera/car)
+
 For test the node, run the package in your PC, use Rviz to visualize your position.
-$roslaunch visual_gps visual_gps_2d_rviz.launch
+
+      $roslaunch visual_gps visual_gps_2d_rviz.launch
 
 Figure 13: The model car position respect to world frame in RViZ using visual_gps_2d node
 Figure 14: 
