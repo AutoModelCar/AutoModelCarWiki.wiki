@@ -18,12 +18,12 @@ You can check the network configuration with the command:
 
     $ ifconfig
 
+#  How to change the Network Configuration 
+
 The network configuration is contained in the files:“/etc/network/interfaces” and “etc/wpa_supplicant.conf” files. To define a new configuration modify those files.
 For example, the wireless IP address is contained in the first file, which can be opened in the Odroid with:
 
      $ vim /etc/network/interfaces
-
-#  How to change the Network Configuration 
 
 If you want to change the default wireless IP address from  192.168.43.102 to the new address (192.168.43.103) the new line should read:
 
