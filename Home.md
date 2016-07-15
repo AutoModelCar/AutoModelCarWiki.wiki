@@ -2,6 +2,6 @@
 
 “AutoNOMOS Mini” is a model vehicle (scale 1:10) developed for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. The main computer is an Odroid board (XU4 64GB) running Linux and the Robotic Operating System (ROS) on top. The chassis of the vehicle comes from the model-car building community. The vehicle has been motorized with a 15-Volt Faulhaber brushless motor with its own PID controller. Steering is done through a servo motor XciteRc XLS-19s. See Fig. 1 for the details of the assembled unit.
 
-![click](https://www.dropbox.com/s/m7dtipp45iwk6ey/11.png?dl=0)
+![](https://www.dropbox.com/s/m7dtipp45iwk6ey/11.png?dl=0)
 
 Electronics and sensors are arranged in two layers. Fig 1 shows the lower layer, Fig. 2 the assembled car. The sensors in the vehicle are a rotating laser scanner (RPLidar 360) which provides detection of obstacles around the vehicle. A Kinect-type stereoscopic system, as well as a fish-eye video camera pointed to the ceiling, have been mounted on top of the car’s body. The Kinect sensor provides a cloud of 3D points that can be used to detect obstacles. The video camera in the Kinect-type sensor can be used to detect the lane and objects in front of the car. The camera pointed to the ceiling can be used to identify markers, providing in this way a simulation of a GPS navigation unit, so that the car can localize indoors. The sensors are all connected through the USB ports. A 4-port US-Hub provides additional USB connectivity for the Odroid board
