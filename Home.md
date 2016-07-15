@@ -26,3 +26,11 @@ Figure 3: Electronic Modules and interconnections
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/eldiag.png)
 
 Figure 4: The tree of interconnections
+
+#  Powering on and off
+
+If you push the green button on the car (Fig. 5) for 3 seconds, the Arduino board will enable one of the relays in the car providing thus 5 Volts to the main board. The status light (the light between the red and green buttons) will become yellow. All components (Odroid, servo, Lidar, lights, etc.), except the brushless motor, will be enabled. The Odroid starts booting. If you push the green button again, it will enable another relay that provides 15 Volts to the brushless motor. The status light will then become green. By pushing the green button, you can toggle the 15 Volts on and off, in order to connect or disconnect the brushless motor from the battery. Pushing the red button turns off the main board and sensors. The status light will become red.
+
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/buttons.png)
+
+Figure 5:  Green button: switches on the 5V and 15V circuits. Red button: stop, it shuts down the car. Status light: red: 0 V, yellow: 5 V, green: 15-13 V).
