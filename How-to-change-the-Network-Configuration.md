@@ -10,3 +10,14 @@ If you want to change the default wireless IP address from  192.168.43.102 to th
 
 
 Save the file and reset the Odroid. From now on you can connect to the car using the Android APP and the new wireless IP address.
+
+Save the file and reset the Odroid. From now on you can connect to the car using the Android APP and the new wireless IP address.
+To change the wireless hotspot name, open the second file.
+      $ vim etc/wpa_supplicant.conf
+and change the network settings.  The current settings are:
+
+      network={
+        ssid="ROS"
+        key_mgmt=WPA-PSK
+        psk="elfmeter"
+      }
