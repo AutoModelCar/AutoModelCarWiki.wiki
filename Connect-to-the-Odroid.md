@@ -17,5 +17,6 @@ Make sure that you have openssh-server on your Odroid, otherwise install it:
     $ sudo apt-get install openssh-server
 
 Then connect to the car using ssh in your own computer : 
+
     $ ssh root@192.168.1.199
     Password: elfmeter
