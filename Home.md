@@ -23,7 +23,7 @@ The Arduino Nano is used to switch the vehicle on and off (using its digital pin
 
 Figure 3: Electronic Modules and interconnections
 
-![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/eldiag.png)
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/hardw1.png)
 
 Figure 4: The tree of interconnections
 
