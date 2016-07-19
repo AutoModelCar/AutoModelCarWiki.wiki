@@ -134,7 +134,7 @@ Once you have changed the USB port remap, you can change the launch file about t
 
 Start a motor_communication node and change motor speed.
 
-       $ roslaunch motor_communication motor_Odroid.launch
+       $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
 
 
