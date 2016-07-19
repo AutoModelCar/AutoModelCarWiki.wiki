@@ -17,10 +17,6 @@ For installation use:
 
 Be careful, during the installation one step is going to format partitions, which may erase unwanted data. Just make sure you are sure of the steps you choose. The countdown showing up later will still give you enough time to cancel, if needed. 
 During the installation you will be asked to specify which configuration will be used. You should go ahead and choose your name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the SD card.
-Plug the SD card back in and navigate back to the emmc folder and run the copy file from your folder using ./copy.sh
-
-     $ cd ~/emmc
-     $ ./copy.sh
 
 # Hands-on
 
@@ -36,6 +32,12 @@ It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethern
 
 
 # Setup
+
+git clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer, and run the copy file from model_car folder using ./copy.sh
+
+     $ git clone https://github.com/AutoModelCar/model_car.git
+     $ cd model_car
+     $ ./copy.sh
 
 You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
