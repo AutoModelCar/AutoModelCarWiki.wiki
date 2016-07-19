@@ -3,7 +3,7 @@
 
 In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /Linux-image-for-Odroid-xu3
 
-    $ cd ~/emmc/Linux-image-for-odroid-xu3
+    $ cd Linux-image-for-odroid-xu3
 
 With the command ls /dev/sd* you can view all available devices.
 
