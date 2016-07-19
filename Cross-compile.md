@@ -31,6 +31,7 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install g++-arm-linux-gnueabihf
 	sudo apt-get install lib32stdc++6
     sudo apt-get install lib32z1
+    sudo apt-get update
 
 ### catkin_ws_user 
 
@@ -66,7 +67,12 @@ file and add a space or press enter and save it again. You may have to do this s
 
 ### Copy to the Odroid
 
-After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths and id  to your computer path and the model car ip. Then you can copy both folders inside your catkin_ws_user folder in the odroid. 
+After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths and id  to your computer path and the model car ip. Open the replace.sh file and change the line below to the model car ip: 
+
+   scp -r $var/catkin_ws_user/src/ root@192.168.1.199:./catkin_ws_user/
+   scp -r $var/catkin_ws_user/odroid-devel/ root@192.168.1.199:./catkin_ws_user/
+
+Then you can copy both folders inside your catkin_ws_user folder in the odroid. 
 Be sure that you have catkin_ws_user folder in the Odroid. Then run the ./replace.sh script.
 Please run the command in your computer:
 
