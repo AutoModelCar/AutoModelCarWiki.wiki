@@ -31,8 +31,6 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install g++-arm-linux-gnueabihf
 	sudo apt-get install lib32stdc++6
     sudo apt-get install lib32z1
-    sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib g++-multilib g++-4.8-multilib lib32z1 lib32ncurses5 lib32bz2-1.0 libc6-dev libgmp-dev libmpfr-dev libmpc-dev
-    sudo dpkg --add-architecture i386
     sudo apt-get update
 
 ### catkin_ws_user 
