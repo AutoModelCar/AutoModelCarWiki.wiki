@@ -137,6 +137,8 @@ Start a motor_communication node and change motor speed.
        $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
 
+Maximum rpm is 5000, but 1000 rpm is also fast enough for the model car.
+
 baudrate:?
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
@@ -181,6 +183,7 @@ This node is used to localize the car using at least two colored markers attache
 Calibration Steps
 First connect the camera to your laptop and find the camera matrix and calibrate camera with the calibrate_camera package in ROS1. To calibrate the camera, you need a chess board. Make sure that you fasten the chess paper to a smooth and firm (inelastic) surface, such as a piece of wood. Save the .ros/camera_info/head_camera.yaml file which contains intrinsic and extrinsic camera parameters, and copy the file to the Odroid.
 
+     $ roslaunch usb_cam usb_cam-test.launch
      $ rosrun camera_calibration cameracalibrator.py --size 8x6 --square 0.108 image:=/usb_cam/image_raw camera:=/usb_cam
 
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/chessboard.jpg)
