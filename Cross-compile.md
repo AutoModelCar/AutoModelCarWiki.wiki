@@ -48,7 +48,7 @@ After that use the replace.sh file to rename some hard-coded path inside the odr
 
 ### Update the .bashrc and autostart.sh
 
-Remember to change the source file inside the .bashrc and autostart.sh in the model car. Add the line below to both folders:
+Remember to add/change the source file inside the .bashrc and autostart.sh in the model car. Add the line below to both folders:
 
     source ./catkin_ws_user/odroid-devel/setup.bash
 
