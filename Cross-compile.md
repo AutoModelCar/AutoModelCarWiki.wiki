@@ -29,19 +29,25 @@ Now you can cross compile the packages using:
 
 `catkin build --profile odroid`
 
-Hint: There is a bug using catkin build for cross compiling! To solve the errors, open 
+### Hint: You may see some errors like below:
+     
+      /opt/odroid-x2/sdk/opt/ros/indigo/include/ros/time.h:58:50: fatal error: boost/math/special_functions/round.hpp: No such file or directory
+      #include <boost/math/special_functions/round.hpp>
+
+There is a bug using catkin build for cross compiling! To solve the errors, open 
 
 src/Toolchain-arm-linux-gnueabihf.cmake 
 
 file and add a space and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
 
 
-After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths to your computer path. Then you can copy both folders inside your catkin_ws folder in the odroid. 
-./replace.sh
+After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths and id  to your computer path and the model car ip. Then you can copy both folders inside your catkin_ws_user folder in the odroid. Please run the command in your computer:
 
-Remember to change the source file inside the .bashrc and autostart.sh. The new source file should be:
+   ./replace.sh
 
-` source ./catkin_ws_user/odroid-devel/setup.bash`
+Remember to change the source file inside the .bashrc and autostart.sh in the model car. Add the line below to both folders:
+
+    source ./catkin_ws_user/odroid-devel/setup.bash
 
 you may need the packages below for cross-compiling:
 
