@@ -29,6 +29,7 @@ After you have saved your editing, add your network connection and connect yours
 It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethernet IP address) you can do so. 
 
      $ ssh root@<your chosen ethernet IP address>
+     $ password: elfmeter
 
 
 # Setup
