@@ -31,6 +31,8 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install g++-arm-linux-gnueabihf
 	sudo apt-get install lib32stdc++6
     sudo apt-get install lib32z1
+    sudo apt-get install build-essential gcc-multilib gcc-4.8-multilib g++-multilib g++-4.8-multilib lib32z1 lib32ncurses5 lib32bz2-1.0 libc6-dev libgmp-dev libmpfr-dev libmpc-dev
+    sudo dpkg --add-architecture i386
     sudo apt-get update
 
 ### catkin_ws_user 
@@ -59,11 +61,11 @@ Now you can cross compile the packages using:
       /opt/odroid-x2/sdk/opt/ros/indigo/include/ros/time.h:58:50: fatal error: boost/math/special_functions/round.hpp: No such file or directory
       #include <boost/math/special_functions/round.hpp>
 
-There is a bug using catkin build for cross compiling! To solve the errors, open 
-
-src/Toolchain-arm-linux-gnueabihf.cmake 
-
-file and add a space or press enter and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
+There is a bug using catkin build for cross compiling! To solve these errors, refresh the src/Toolchain-arm-linux-gnueabihf.cmake file by:
+```
+touch src/Toolchain-arm-linux-gnueabihf.cmake
+```
+You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
 
 ### Copy to the Odroid
 
