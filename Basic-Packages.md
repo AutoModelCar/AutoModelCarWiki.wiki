@@ -106,7 +106,7 @@ Once you have changed the USB port remap, you can change the launch file about t
 Start a steering node and change the car’s steering angle.
 
         $ roslaunch send_steering servo_odroid.launch
-        rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 90}'
+        $ rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 90}'
 
 resolution: ?!
 
@@ -135,6 +135,8 @@ Once you have changed the USB port remap, you can change the launch file about t
 Start a motor_communication node and change motor speed.
 
        $ roslaunch motor_communication motor_Odroid.launch
+       $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
+
 
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
