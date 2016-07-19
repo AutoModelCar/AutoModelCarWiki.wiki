@@ -19,7 +19,7 @@ The LightNode is used to control the lights of the model car.  It sends specifie
      ta        Turn on the two red back lights, and two white front lights
      re        Turn on the white lights at the back for going backwards.
      fr        Turn on the two white headlights for driving at night
-     turnoff   Turnoff
+     diL   Turnoff
 
 ### Subscribed Topics
 
