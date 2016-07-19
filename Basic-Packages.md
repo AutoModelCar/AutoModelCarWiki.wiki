@@ -137,10 +137,14 @@ Start a motor_communication node and change motor speed.
        $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
 
-
+baudrate:?
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
 The usb_cam_node interfaces with standard USB cameras (e.g. the fish-eye camera) using libusb_cam and publishes images as sensor_msgs::Image. Uses the image_transport library to allow compressed image transport.
+
+### Publisher Topics
+     
+     usb_cam/image_raw 
 
 ### Parameters
 
