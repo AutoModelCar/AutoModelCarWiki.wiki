@@ -170,7 +170,11 @@ You should run realsense_sr300 node twice to start the intel sr300 camera.
  
       $ roslaunch realsense_camera realsense_sr300.launch
 
-
+make sure there is not any nodelet with the same name running on the odroid, to stop the nodelet you can find the id of nodelet using "top" and then kill it "pkill nodelet" in the model car.   
+       
+      $ pkill nodelet
+      $ pkill rosmaster
+     
 ## visual_gps
 
 This node is used to localize the car using at least two colored markers attached to the ceiling. The fisheye camera on top of the car provides an angle of view of 170 degrees. It can be used to detect, for example, color lamps mounted from the ceiling. To use the package, follow the calibration and running steps described below.
