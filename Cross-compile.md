@@ -15,7 +15,11 @@ Make a folder called “odroid-x2” in /opt, copy the sdk for odroid and compil
 
 Install [catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
 
-Copy catkin_ws_user folder in your computer, and set the catkin tools for cross compiling using lines below:
+Clone catkin_ws_user folder in your computer,
+
+      $ git clone https://github.com/AutoModelCar/catkin_ws_user.git
+
+ and set the catkin tools for cross compiling using lines below:
 
      
     catkin config --profile odroid -b odroid-build -d odroid-devel -i odroid-install
@@ -38,7 +42,7 @@ There is a bug using catkin build for cross compiling! To solve the errors, open
 
 src/Toolchain-arm-linux-gnueabihf.cmake 
 
-file and add a space and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
+file and add a space or press enter and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
 
 ### Copy to the Odroid
 
