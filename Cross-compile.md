@@ -40,15 +40,19 @@ src/Toolchain-arm-linux-gnueabihf.cmake
 
 file and add a space and save it again. You may have to do this step several times to cross compile all the packages for the first time. After that you will not see the error "Abandoned" error anymore.
 
+### Copy to the Odroid
 
 After that use the replace.sh file to rename some hard-coded path inside the odroid-build and odroid-devel folders. You may need to modify the replace.sh file and rename some paths and id  to your computer path and the model car ip. Then you can copy both folders inside your catkin_ws_user folder in the odroid. Please run the command in your computer:
 
-   ./replace.sh
+    ./replace.sh
+
+### Update the .bashrc and autostart.sh
 
 Remember to change the source file inside the .bashrc and autostart.sh in the model car. Add the line below to both folders:
 
     source ./catkin_ws_user/odroid-devel/setup.bash
 
+### Dependencies 
 you may need the packages below for cross-compiling:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
