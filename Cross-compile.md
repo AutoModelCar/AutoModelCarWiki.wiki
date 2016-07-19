@@ -11,7 +11,7 @@ We recommend you to use the cross compiling method to build your packages and ju
 * Multiple users can work on a car.
 * You can keep your codes in your computer and if you have a git repositories you can always update your repositories. 
 
-Make a folder called “odroid_x2” in /opt, copy the sdk for odroid and compiler for ARM processors in the odroid_x2 folder. 
+Make a folder called “odroid-x2” in /opt, copy the sdk for odroid and compiler for ARM processors in the odroid-x2 folder. 
 
 Install [catkin tools](http://catkin-tools.readthedocs.io/en/latest/installing.html)
 
