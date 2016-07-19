@@ -170,7 +170,7 @@ You should run realsense_sr300 node twice to start the intel sr300 camera.
  
       $ roslaunch realsense_camera realsense_sr300.launch
 
-make sure there is not any nodelet with the same name running on the odroid, to stop the nodelet you can find the id of nodelet using "top" and then kill it "pkill nodelet" in the model car.   
+make sure there is not any nodelet with the same name running on the odroid, to stop the nodelet you can find the id of nodelet using "pgrep nodelet" and then kill it "pkill nodelet" in the model car. 
        
       $ pkill nodelet
       $ pkill rosmaster
