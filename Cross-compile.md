@@ -48,8 +48,8 @@ Clone catkin_ws_user folder in your computer,
     catkin config --profile odroid -b odroid-build -d odroid-devel -i odroid-install
     catkin config --profile odroid --cmake-args  -DCMAKE_TOOLCHAIN_FILE=`pwd`/src/Toolchain-arm-linux-gnueabihf.cmake
     catkin config --profile odroid --extend /opt/odroid-x2/sdk/opt/ros/indigo/
+    catkin config --merge-devel --profile odroid
     catkin config --profile odroid --install
-
 
 
 Now you can cross compile the packages using:
