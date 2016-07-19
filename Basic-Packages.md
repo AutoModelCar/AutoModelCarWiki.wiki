@@ -108,6 +108,8 @@ Start a steering node and change the car’s steering angle.
         $ roslaunch send_steering servo_odroid.launch
         rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 90}'
 
+resolution: ?!
+
 ## motor_communication
 
 motor_communication Node sends desired velocity through serial port to BLDC motor. It reads desired velocity in integer and convert to string message.
