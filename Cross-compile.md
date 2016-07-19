@@ -67,4 +67,5 @@ you may need the packages below for cross-compiling:
 	sudo apt-get install gcc-arm-linux-gnueabihf
 	sudo apt-get install g++-arm-linux-gnueabihf
 	sudo apt-get install lib32stdc++6
+        sudo apt-get install lib32z1
         
