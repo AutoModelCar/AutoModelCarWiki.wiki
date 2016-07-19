@@ -121,7 +121,7 @@ motor_communication Node sends desired velocity through serial port to BLDC moto
 ### Parameters
  
         serial_port (string,default: /dev/ttyUSB2)    serial port name used in your system.
-        serial_baudrate (int, default: 115200)        serial port baud rate.
+        serial_baudrate (int, default: 9600)        serial port baud rate.
 
 ### Device Settings
 
@@ -134,7 +134,7 @@ Once you have changed the USB port remap, you can change the launch file about t
 
 Start a motor_communication node and change motor speed.
 
-       $ roslaunch motor_communication motor.launch
+       $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
 
 
