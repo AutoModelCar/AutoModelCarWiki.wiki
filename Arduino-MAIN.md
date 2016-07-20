@@ -8,9 +8,10 @@ Then Download external libraries and codes for the model car from link below:
 
      git clone https://github.com/AutoModelCar/auto_arduino_nano.git
 
-Copy the libraries (MPU6050, MsTimer2, servo) to the ardunio/library folder.
+Copy the  (MPU6050, MsTimer2) libraries to the ardunio/libraries folder.
 
 # Main.ino
+
 Main code allows the Arduino board to:
 
 * Control the status light LED,
