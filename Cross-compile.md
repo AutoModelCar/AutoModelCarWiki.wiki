@@ -52,7 +52,11 @@ Clone catkin_ws_user folder in your computer,
 
 Now you can cross compile the packages using:
 
-`catkin build --profile odroid`
+    catkin build --profile odroid
+
+### clean build 
+
+    catkin clean -b --profile odroid
 
 ### Hint: You may see some errors like below:
      
