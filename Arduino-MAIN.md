@@ -1,5 +1,17 @@
+# Install Ardunio Software:
 
-Allows the Arduino board to:
+You can install [Ardunio Software](https://www.arduino.cc/en/Main/Software) from link below:
+     
+     https://www.arduino.cc/en/Main/Software
+
+Then Download external libraries and codes for the model car from link below:
+
+     git clone https://github.com/AutoModelCar/auto_arduino_nano.git
+
+Copy the libraries (MPU6050, MsTimer2, servo) to the ardunio/library folder.
+
+# Main.ino
+Main code allows the Arduino board to:
 
 * Control the status light LED,
 * Check the battery voltage,
