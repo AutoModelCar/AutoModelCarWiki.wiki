@@ -20,3 +20,8 @@ Then connect to the car using ssh in your own computer :
 
     $ ssh root@192.168.1.199
     Password: elfmeter
+
+To not have to type in the password every time you can store your ssh public key on the car:
+    $ ls ~/.ssh/id_rsa.pub || ssh-keygen
+    [hit enter until the prompt returns]
+    $ ssh-copy-id root@192.168.1.199
