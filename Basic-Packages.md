@@ -250,3 +250,23 @@ For test the node, run the package in your PC, use Rviz to visualize your positi
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/visual_gps.jpg)
 
 Figure 13: The model car position respect to world frame in RViZ using visual_gps_2d node
+
+# Heading
+
+This node used to read the yaw angle through serial port from Arduino.
+
+### Published Topics
+
+     model_car/yaw  (std_msgs/Float32)
+
+### Parameters
+
+     serial_port (string,default: /dev/ttyUSB3)
+     serial_baudrate (int, default: 115200)
+
+### Launch File Examples
+
+Start a heading node and subscribe to the yaw angle of the model car.
+
+       $ roslaunch heading heading_odroid.launch
+       $ rostopic echo /model_car/yaw
