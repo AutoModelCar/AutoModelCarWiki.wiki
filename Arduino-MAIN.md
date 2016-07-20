@@ -8,7 +8,7 @@ Then Download external libraries and codes for the model car from link below:
 
      git clone https://github.com/AutoModelCar/auto_arduino_nano.git
 
-Copy the  (MPU6050, MsTimer2) libraries to the ardunio/libraries folder.
+Copy the  (MPU6050, MsTimer2, I2Cdev) libraries to the arduino-1.6.9/libraries folder.
 
 # Main.ino
 
