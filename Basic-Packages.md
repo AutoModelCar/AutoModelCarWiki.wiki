@@ -253,7 +253,7 @@ Figure 13: The model car position respect to world frame in RViZ using visual_gp
 
 # Heading
 
-This node used to read the yaw angle through serial port from Arduino.
+This node used to read the yaw angle through the serial port from Arduino.
 
 ### Published Topics
 
