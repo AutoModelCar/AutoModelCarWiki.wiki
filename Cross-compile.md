@@ -100,4 +100,7 @@ Remember to add/change the source file inside the .bashrc and autostart.sh in th
     source ./catkin_ws_user/odroid-devel/setup.bash
 
 
-        
+## Useful commands
+
+       ssh-copy-id root@192.168.1.199
+       ssh-add ~/.ssh/id_rsa
