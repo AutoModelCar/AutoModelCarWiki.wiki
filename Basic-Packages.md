@@ -144,7 +144,7 @@ baudrate:?
 ### [Faulhbaber commands](https://fmcc.faulhaber.com/resources/img/EN_7000_05029.PDF)
     
        Command   Argument      Function 
-       ________________________________
+       _______________________________________________________________
        en         -            Enable Drive
        di         -            Disable Drive
        v          value        Select Velocity Mode
