@@ -137,9 +137,20 @@ Start a motor_communication node and change motor speed.
        $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int16  '{data: 100}'
 
-Maximum rpm is 5000, but 1000 rpm is also fast enough for the model car.
+Maximum rpm is 12000, but 1000 rpm is also fast enough for the model car.
 
 baudrate:?
+
+### [Faulhbaber commands](https://fmcc.faulhaber.com/resources/img/EN_7000_05029.PDF)
+    
+       command   value 
+       ________________________________
+       en         - 
+       di         -
+       v          value
+       gn         -
+       baud       value
+    
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
 The usb_cam_node interfaces with standard USB cameras (e.g. the fish-eye camera) using libusb_cam and publishes images as sensor_msgs::Image. Uses the image_transport library to allow compressed image transport.
