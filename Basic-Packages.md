@@ -143,13 +143,13 @@ baudrate:?
 
 ### [Faulhbaber commands](https://fmcc.faulhaber.com/resources/img/EN_7000_05029.PDF)
     
-       command   value 
+       Command   Argument      Function 
        ________________________________
-       en         - 
-       di         -
-       v          value
-       gn         -
-       baud       value
+       en         -            Enable Drive
+       di         -            Disable Drive
+       v          value        Select Velocity Mode
+       gn         -            Get N:  Current actual velocity in rpm
+       baud       value        Select baud rate (max: 115200)
     
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
