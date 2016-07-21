@@ -150,6 +150,7 @@ baudrate:?
        v          value        Select Velocity Mode
        gn         -            Get N:  Current actual velocity in rpm
        baud       value        Select baud rate (max: 115200)
+       POS        -            Get Actual Position
     
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
