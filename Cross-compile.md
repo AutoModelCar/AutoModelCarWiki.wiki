@@ -89,7 +89,7 @@ Then run the ./replace.sh script from your computer:
 
 ### Update the .bashrc and autostart.sh
 
-After copying your odroid-devel folder you have to update the `CMAKE_PREFIX_PATH` in the odroid-devel/_setup_util.py file on odroid:
+After copying your odroid-devel folder you have to make sure the following `CMAKE_PREFIX_PATH` in the odroid-devel/_setup_util.py file on odroid looks like this: (should be automatically done by ./replace.sh script now)
 ```
 # environment at generation time
 CMAKE_PREFIX_PATH = '/opt/ros/indigo;/root/catkin_ws/devel/'.split(';')
