@@ -6,45 +6,6 @@ Figure 9:  Basic ROS Packages preinstalled in the car.
 
 The purpose of the packages should be apparent from their names. In the next sections we review each one of them.
 
-## Light Node
-
-The LightNode is used to control the lights of the model car.  It sends specified strings through the serial port to the Arduino board in order to turn the lights on/off.
-     
-     string    Light
-     ____________________________________________
-     le        Blinking yellow left
-     ri        Blinking yellow right
-     stop      Turn on the three red tail lights (braking)
-     pa        Turn on the two red back lights, and two white front lights
-     ta        Turn on the two red back lights, and two white front lights
-     re        Turn on the white lights at the back for going backwards.
-     fr        Turn on the two white headlights for driving at night
-     diL       Turnoff the lights
-
-### Subscribed Topics
-
-     manual_control/lights  (std_msgs/String)
-
-
-### Parameters
-
-     serial_port (string,default: /dev/ttyUSB3)
-     serial_baudrate (int, default: 115200)
-
-### Device Settings
-
-Once you have changed the USB port, you can change the launch file with the serial_port value and baud rate.
-       
-     <param name="servo_serial_port" value="/dev/ttyUSBX" />
-     <param name="servo_baud_rate" value="115200" />	
-
-#### Launch File Examples
-
-Start a LightsNode and turn on the desired lights.
-
-     $ roslaunch light light.launch
-     $ rostopic pub -r 1 /manual_control/lights std_msgs/String  '{data: le}'
-
 ## Rplidar_ros 
 
 rplidarNode is a driver for RPLIDAR. It reads RPLIDAR raw scan result using RPLIDAR's SDK and converts them to ROSLaserScan messages.
@@ -82,13 +43,28 @@ Start a rplidarNode and view the scan result in using “rostopic echo scan”.
 
 Serial is a cross-platform, simple to use library for using serial ports on computers. This library provides a C++, object oriented interface for interacting with RS-232 like devices on Linux and Windows.
 
-## Send_steering
+## send_steering_light
 
-Send_steering Node sends desired steering angle through serial port to Arduino. It reads the desired steering angle in integer and convert to string message.
+send_steering_light Node sends desired steering angle and light command through serial port to Arduino. It reads the desired steering angle in integer and convert to string message.
+
+It sends also specified strings through the serial port to the Arduino board in order to turn the lights on/off.
+     
+     string    Light
+     ____________________________________________
+     le        Blinking yellow left
+     ri        Blinking yellow right
+     stop      Turn on the three red tail lights (braking)
+     pa        Turn on the two red back lights, and two white front lights
+     ta        Turn on the two red back lights, and two white front lights
+     re        Turn on the white lights at the back for going backwards.
+     fr        Turn on the two white headlights for driving at night
+     diL       Turnoff the lights
+ 
 
 ### Subscribed Topics
 
-     manual_control/steering  (std_msgs/Int16)        it publishes scan topic from the laser.
+     manual_control/steering  (std_msgs/Int16)    .
+     manual_control/lights  (std_msgs/String) 
 
 ### Parameters
 
@@ -105,10 +81,11 @@ Once you have changed the USB port remap, you can change the launch file about t
 
 Start a steering node and change the car’s steering angle.
 
-        $ roslaunch send_steering servo_odroid.launch
+        $ roslaunch send_steering_light servo_light_odroid.launch
         $ rostopic pub -r 1 /manual_control/steering std_msgs/Int16  '{data: 90}'
+        $ rostopic pub -r 1 /manual_control/lights std_msgs/String  '{data: le}'
 
-resolution: ?!
+resolution=?!
 
 ## motor_communication
 
