@@ -10,6 +10,14 @@ Then Download external libraries and codes for the model car from link below:
 
 Copy the  (MPU6050, MsTimer2, I2Cdev) libraries to the arduino-1.6.9/libraries folder.
 
+# hints: 
+* Turn off the car. 
+* Connect the USB port to Arduino nano.
+* From toolbar: Tools select Arduino nano and select the correct USB port (e.g :/dev/ttyUSB0)
+* Add permission to use the USB Port: sudo chmod 777 /dev/ttyUSB0
+* Compile and upload the code.
+
+
 # Main.ino
 
 Main code allows the Arduino board to:
