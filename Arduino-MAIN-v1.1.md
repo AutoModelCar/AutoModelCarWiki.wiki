@@ -10,6 +10,8 @@ Then Download external libraries and codes for the model car from link below:
 
 Copy the  (MPU6050, MsTimer2, I2Cdev) libraries to the arduino-1.6.9/libraries folder.
 
+[version 1.6.9](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
+
 # hints: 
 * Turn off the car. 
 * Connect the USB port to Arduino nano.
