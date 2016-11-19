@@ -1,6 +1,7 @@
 #Till Krüger’s algorithm
 
-A line detection algorithm we tested was created by Till-Julius Krüger as his bachelor thesis.
+A line detection algorithm we tested was created by [Till-Julius Krüger](http://www.mi.fu-berlin.de/inf/groups/ag-ki/Theses/Completed-theses/Bachelor-theses/2015/Krueger/index.html
+) as his bachelor thesis.
 
 # Inverse Perspective Mapping
 
