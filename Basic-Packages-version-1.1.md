@@ -155,6 +155,18 @@ Start usb_cam node to publish the image_raw topic.
     
      $ roslaunch usb_cam usb_cam-test.launch
 
+### Hints:
+to use the usb_cam , 
+* Put the usb_cam package inside your workspace
+* Delete the remapping line in the launch file (usb_cam/launch/usb_cam-test.launch) : 
+
+`<remap from="usb_cam/image_raw" to="app/camera/rgb/image_raw" /> `
+
+* Find the port of USB (/dev/video?) of fish eye camera and modify the line based on it (in the launch file):
+
+    ` <param name="video_device" value="/dev/video0" />`
+
+
 ## Realsense_camera
 
 This package contains launch files for using the Intel RealSense camera device.
