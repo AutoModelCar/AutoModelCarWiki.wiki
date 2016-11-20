@@ -160,7 +160,7 @@ to use the usb_cam ,
 * Put the usb_cam package inside your workspace
 * Delete the remapping line in the launch file (usb_cam/launch/usb_cam-test.launch) : 
 
-`<remap from="usb_cam/image_raw" to="app/camera/rgb/image_raw" /> `
+    `<remap from="usb_cam/image_raw" to="app/camera/rgb/image_raw" /> `
 
 * Find the port of USB (/dev/video?) of fish eye camera and modify the line based on it (in the launch file):
 
