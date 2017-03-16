@@ -16,7 +16,7 @@ rplidarNode is a driver for RPLIDAR. It reads RPLIDAR raw scan result using RPLI
 
 ### Published Topics
    
-    scan (sensor_msgs/LaserScan)
+    scan (sensor_msgs/LaserScan)                it publishes scan topic from the laser
 
 ### Services
 
@@ -97,7 +97,7 @@ motor_communication Node sends desired velocity through serial port to BLDC moto
 
 ### Subscribed Topics
 
-        manual_control/speed  (std_msgs/Int16)        it publishes scan topic from the laser.
+        manual_control/speed  (std_msgs/Int16)        desired velocity.
 
 ### Parameters
  
