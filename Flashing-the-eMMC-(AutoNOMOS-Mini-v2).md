@@ -1,32 +1,28 @@
 
-[Image File](https://www.dropbox.com/s/5qgz784iri6neg2/linux-image-for-odroid-xu3.tar.gz?dl=0)
+Use the latest image file from [FU FTP-Server](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v2/).
 
-In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /Linux-image-for-Odroid-xu3
+In order to get started, and after you plugged in the eMMC card (64 GB) using the converter, open your terminal. First, check the device name of the eMMC card (/dev/sdb or /dev/mmcblk0 for example).
 
-    $ cd Linux-image-for-odroid-xu3
+    $ sudo fdisk -l
 
-With the command ls /dev/sd* you can view all available devices.
+You want to make sure you have chosen the right one before starting the installation. If you are not sure, unplug the card and insert it again to un-/show the device.  
 
-    $ ls /dev/sd*
-
-You want to make sure you have chosen the right one before starting the installation. If you are not sure, unplug the card and insert it again to un-/show the device.
-For example, the driver is /dev/sdb. So your command would be './install.pl /dev/sdb'. Notice: if this is not the correct device, you should cancel (with Ctrl+C) and change the device manually ('./install.pl /dev/sd[X]).
 For installation use: 
 
-    $ sudo ./install.pl /dev/sd<x>
+    $ gunzip odroid-modelcar-v2.gz | sudo dd of=/dev/<x> bs=4096 conv=noerror
 
-Be careful, during the installation one step is going to format partitions, which may erase unwanted data. Just make sure you are sure of the steps you choose. The countdown showing up later will still give you enough time to cancel, if needed. 
-During the installation you will be asked to specify which configuration will be used. You should go ahead and choose your name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the SD card.
+For example, the driver is /dev/sdb. So your command would be `gunzip odroid-modelcar-v2.gz | sudo dd of=/dev/sdb bs=4096 conv=noerror`.
+
+Be careful, during the installation one step is going to format partitions, which may erase unwanted data. It takes about one hour to write the 64GB to the eMMC card. When it's finished and there were no error messages you can remove the SD card.
 
 # Hands-on
 
-Insert the eMMC card in the Odroid. You can find a switch on the Odroid, to choose between SD and eMMC. Make sure it is turned to eMMC. Now it is time to plug in the power and connect the LAN to the Odroid. It may take a while for the first boot. If the blue light next to the power cable is blinking you are fine. Remember that during the first boot of the eMMC card some initialization will be done. This happens automatically but it may take a minute or two.
+Insert the eMMC card in the Odroid. You can find a switch on the Odroid, to choose between SD and eMMC. Make sure it is turned to eMMC. Now it is time to plug in the power and connect the LAN to the Odroid. The autostart script should run, turning on all connected hardware and starting some ROS nodes. Per default the hostname is set to `Modelcar-129` and the wifi ip address is statically set to `192.168.43.129`.
 
 # Connect
 
-You will need to create a connection -- you want to make sure you are choosing a Ethernet. While doing your editing check under 'IPv4Settings' that your Method is DHCP (this should be automatically, but just in case please check). 
-After you have saved your editing, add your network connection and connect yourself to it.
-It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethernet IP address) you can do so. 
+You will need to create a connection -- you want to make sure an Ethernet cable connects your PC with the odroid. You may have to set your PC's IP address to a static one in the 192.168.1.X subnet (for X choose a number between 1 and 254 except 199).
+It is time to connect via ssh to the odroid. With `ssh root@192.168.1.199` you can do so. 
 
      $ ssh root@<your chosen ethernet IP address>
      $ password: elfmeter
@@ -34,26 +30,59 @@ It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethern
 
 # Setup
 
-git clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer, and run the copy file from model_car folder using ./copy.sh
+You can change the hostname of your odroid in the file `/etc/hostname`:
+
+     $ nano /etc/hostname
+
+For changing the wifi IP address change the following part in the file `/etc/network/interfaces`:
+
+```
+#
+# Wireless interfaces
+#
+
+# do not turn on wlan0 automatically, as at least one project must be able
+# to run without WIFI - in this case not attaching the Wifi stick will delay
+# boot by 2 minutes, so we start wifi manually in the autostart init script.
+#auto wlan0
+
+# wpa_supplicant controlled management, suitable for all kinds of networks
+iface wlan0 inet static
+	address 192.168.43.129     # YOUR WIFI ADDRESS HERE
+	netmask 255.255.255.0  
+	broadcast 192.168.43.255
+	gateway 192.168.43.1
+	wpa-conf /etc/wpa_supplicant.conf
+	wpa-driver wext
+	down killall wpa_supplicant
+```
+
+After that you have to change the IP address in `/root/autostart.sh` and `/root/.bashrc` too:
+```
+export ROS_HOSTNAME=192.168.43.129
+export ROS_MASTER_URI=http://192.168.43.129:11311
+```
+
+## Basic packages
+The odroid image comes with a preinstalled catkin workspace which contains all basic packages in `/root/catkin_ws`. In the case you have to install the basic packages again you can do the following. Clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer and switch to the version-2 branch. After that copy the files from model_car folder to the odroid using ./copy.sh
 
      $ git clone https://github.com/AutoModelCar/model_car.git
+     $ git checkout version-2
      $ cd model_car
      $ ./copy.sh
 
-You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
+If you clone it directly from github to the odroid you may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
      $ date --set "yyyy-mm-dd hh:mm:ss"
 
-After that, you can run the set file using ./set.sh, make sure to reboot after finished. 
+After cloning the source code you can go into the `catkin_ws` folder and compile the packages (for safety that the odroid doesn't hang only use two threads) with:
 
-     $ ./set.sh
+     $ catkin build -j2
 
-Update the date again and run the second set file using ./set2.sh. (if it doesn't work the first time, try again.) 
-
-     $ ./set2.sh
+The `-j2` option is only used for safety so that the odroid is using maximum two threads for compiling and doesn't get stuck while doing so.
 
 # Test
 
-For testing the installation use './autostart.sh', some error messages may appear. Don't worry about them -- if it compiles, it will work. You can use the App to test whether everything works or not.
+For testing the installation use './autostart.sh', some error messages may appear. Don't worry about them -- if it compiles, it will work. You can use the [car_control](https://github.com/AutoModelCar/android_app/tree/master/car_control) App to test whether everything works or not.
 
        $ ./autostart.sh
