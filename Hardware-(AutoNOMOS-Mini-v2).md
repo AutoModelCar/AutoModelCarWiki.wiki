@@ -20,7 +20,7 @@ The car has 2 LED stripes (WS2812b) for simulating the head and tail lights, as 
 
 Figure 3: Electronic Modules and interconnections
 
-![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/hardw1.png)
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v2/Hardware_Diagramm_v2.png)
 
 Figure 4: The tree of interconnections
 
