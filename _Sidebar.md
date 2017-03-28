@@ -21,5 +21,5 @@
 * [Flashing the eMMC (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v2))
 
 # AutoNOMOS Mini v3
-* [Hardware (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v3))
-* [Flashing the eMMC (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v3))
+* [Hardware (AutoNOMOS Mini v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v3))
+* [Flashing the eMMC (AutoNOMOS Mini v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v3))
