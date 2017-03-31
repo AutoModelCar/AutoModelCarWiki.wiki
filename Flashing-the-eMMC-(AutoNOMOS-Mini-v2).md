@@ -16,8 +16,9 @@ To update assure that the two partitions of the card are mounted to your compute
 
 In the output you should have entries like `/dev/mmcblk0p1 on /media/user/boot ...`. Otherwise mount the partitions with `sudo mount /dev/mmcblk0p1 /folder/of/your/choice` or click at the file explorer on `boot` and `rootfs`. On the first boot partition you should see a few files like _zImage_, _boot.ini_ and on the second rootfs partition there should be linux system folders like _bin_,_lib_ etc.
 
-In the terminal change to the path where the partition is mounted and run:
+In the terminal delete all files from mounted partition and uncompress the new files from archive into it:
 
+    $ sudo rm -rf /path/to/emmc/boot/*
     $ cd /path/to/emmc/boot
     $ sudo tar -xzf /home/mi/dan89/boot-partition-odroid-modelcar-v2.tar.gz .
     $ sync
@@ -25,6 +26,7 @@ In the terminal change to the path where the partition is mounted and run:
 
 Do this for the rootfs partition too:
 
+    $ sudo rm -rf /path/to/emmc/rootfs/*
     $ cd /path/to/emmc/rootfs
     $ sudo tar -xzf /home/mi/dan89/rootfs-partition-odroid-modelcar-v2.tar.gz .
     $ sync
