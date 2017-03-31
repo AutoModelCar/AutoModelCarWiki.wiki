@@ -20,7 +20,7 @@ In the terminal delete all files from mounted partition and uncompress the new f
 
     $ sudo rm -rf /path/to/emmc/boot/*
     $ cd /path/to/emmc/boot
-    $ sudo tar -xzf /home/mi/dan89/boot-partition-odroid-modelcar-v2.tar.gz .
+    $ sudo tar -xzf /path/to/boot-partition-odroid-modelcar-v2.tar.gz .
     $ sync
     $ sudo umount /path/to/emmc/boot
 
@@ -28,7 +28,7 @@ Do this for the rootfs partition too:
 
     $ sudo rm -rf /path/to/emmc/rootfs/*
     $ cd /path/to/emmc/rootfs
-    $ sudo tar -xzf /home/mi/dan89/rootfs-partition-odroid-modelcar-v2.tar.gz .
+    $ sudo tar -xzf /path/to/rootfs-partition-odroid-modelcar-v2.tar.gz .
     $ sync
     $ sudo umount /path/to/emmc/rootfs
 
