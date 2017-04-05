@@ -26,4 +26,4 @@ Make sure that a 14,8V battery is connected. With the silver power button you ca
 
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/button.png)
 
-Figure 5:  Green button: switches on the circuits. Status light: green: 15-13 V.
+Figure 5:  Push the button to switch on the circuits. Status light: green: 15-13 V.
