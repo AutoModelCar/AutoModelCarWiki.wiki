@@ -20,9 +20,12 @@ The car has 2 LED stripes (WS2812b) at the front and rear side for simulating ca
 
 Figure 3: Motor connections
 
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v2/diagram.png)
+
+Figure 4: Electronic Modules and interconnections
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v2/Hardware_Diagramm_v2.png)
 
-Figure 4: The tree of interconnections
+Figure 5: The tree of interconnections
 
 #  Powering on and off
 
