@@ -2,8 +2,7 @@ Welcome to the AutoModelCarWiki wiki!
 
 #Hardware (AutoNOMOS Mini v3)
  
-“AutoNOMOS Mini v3” is a model vehicle (scale 1:10) developed for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. The main computer is an Odroid board (XU4 64GB) running Ubuntu Linux and the Robotic Operating System (ROS) on top. The chassis of the vehicle comes from the model-car building community. The vehicle has been motorized with a ![Brushless DC-Servomotor FAULHABER  2232](https://fmcc.faulhaber.com/resources/img/EN_2232_BX4_DFF.PDF). Steering is done through a servo motor HS-645MG. See Fig. 1 for the details of the assembled unit (TODO: change pictures for v2 hardware).
-
+“AutoNOMOS Mini v3” is a model vehicle (scale 1:10) developed for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. The main computer is an Odroid board (XU4 64GB) running Ubuntu Linux and the Robotic Operating System (ROS) on top. The chassis of the vehicle comes from the model-car building community. The vehicle has been motorized with a ![Brushless DC-Servomotor FAULHABER  2232](https://fmcc.faulhaber.com/resources/img/EN_2232_BX4_DFF.PDF). Steering is done through a servo motor HS-645MG. See Fig. 1 for the details of the assembled unit.
 ![Figure 1: View of the lower layer of components](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/mexcar_1.png)
 Figure 1: View of the lower layer of components
 
