@@ -24,6 +24,6 @@ Figure 3: The tree of interconnections
 
 Make sure that a 14,8V battery is connected. With the silver power button you can turn the car on and off. When the button is pressed down it is turned on and should glow green. If it doesn't power on make sure a fuse is engaged into the "FUSE" socket (a FLINK 4,0A fuse can be used). If the Odroid doesn't boot make also sure that an eMMC card with the necessary software installed is inserted and the switch on Odroid is in eMMC mode.
 
-![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/buttons.png)
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/button.png)
 
 Figure 5:  Green button: switches on the circuits. Status light: green: 15-13 V.
