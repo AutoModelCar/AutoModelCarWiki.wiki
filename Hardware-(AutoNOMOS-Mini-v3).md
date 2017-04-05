@@ -9,10 +9,7 @@ Figure 1: View of the lower layer of components
 
 Electronics and sensors are arranged in two layers. Fig 1 shows the lower layer, Fig. 2 the assembled car. The sensors in the vehicle are a rotating laser scanner (RPLIDAR A2 360) which provides detection of obstacles around the vehicle. A Kinect-type stereoscopic system (Intel RealSense SR300), as well as a fish-eye video camera (ELP 1080p) pointed to the ceiling, have been mounted on top of the car’s body. The Kinect sensor provides a cloud of 3D points that can be used to detect obstacles. The video camera in the Kinect-type sensor can be used to detect the lane and objects in front of the car. The camera pointed to the ceiling can be used to identify markers, providing in this way a simulation of a GPS navigation unit, so that the car can localize indoors. The Odroid board is the main computer. The sensors are either connected through the 2 USB 3.0 ports to the Odroid board or directly to Odroid's USB 3.0 ports.
 
-![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/12.png)
 
-
-Figure 2:  View of the complete assembly (with the Kinect-type sensor and the wide-angle videocamera)
 
 The car has 2 LED stripes (WS2812b) for simulating the head and tail lights, as well as blinkers and break lights. Fig. 3 shows the main connections between the different electronic modules. The engine and servo motor plus the LED stripes are connected to a custom control board (https://github.com/nerdmaennchen/motorcontroller-hw), which was developed at the Free University of Berlin. The control board is connected via USB with the Odroid and provides a firmware to control the motors and LEDs. An additional board, the MPU6050, provides measurements from accelerometers and gyroscopes, that can be used to complement the odometry and also to measure the vehicle’s rotation. The MPU6050 is controlled by an Arduino Nano board through the I2C pin. The Arduino Nano board is connected to the Odroid by USB.
 
