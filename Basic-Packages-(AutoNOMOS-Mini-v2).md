@@ -75,7 +75,7 @@ motor_communication Node sends desired velocity and steering via the bldc_contro
 ### Subscribed Topics
 
         manual_control/speed  (std_msgs/Int32)           desired velocity (in rpm).
-        manual_control/steering  (std_msgs/Int16)        desired steering (till now in PWM values from 700 to 2000).
+        manual_control/steering  (std_msgs/Int16)        desired steering (till now in PWM values from 900 to 2000).
 
 ### Launch File Examples
 
