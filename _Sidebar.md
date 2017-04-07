@@ -1,7 +1,6 @@
 # General
 * [Home](https://github.com/AutoModelCar/AutoModelCarWiki/wiki)
 * [Android App](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
-* [Arduino MAIN v1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v1.1)
 * [Autostart](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Autostart)
 * [Compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile)
 * [Connect to the Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Connect-to-the-Odroid)
@@ -13,13 +12,16 @@
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 
 # AutoNOMOS Mini v1
+* [Hardware](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware)
 * [Basic Packages version 1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-version-1.1)
 * [Flashing the eMMC](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC)
+* [Arduino MAIN v1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v1.1)
 
 # AutoNOMOS Mini v2
 * [Hardware (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v2))
 * [Basic Packages (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Mini-v2))
 * [Flashing the eMMC (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v2))
+* [Arduino MAIN (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-(AutoNOMOS-Mini-v2))
 
 # AutoNOMOS Mini v3
 * [Hardware (AutoNOMOS Mini v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v3))
