@@ -16,6 +16,7 @@
 * [Basic Packages version 1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-version-1.1)
 * [Flashing the eMMC](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC)
 * [Arduino MAIN v1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v1.1)
+* [Compile Realsense Camera Library](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile-Realsense-Camera-Library)
 
 # AutoNOMOS Mini v2
 * [Hardware (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v2))
