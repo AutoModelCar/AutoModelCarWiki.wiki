@@ -1,7 +1,3 @@
-Welcome to the AutoModelCarWiki wiki!
-
-#Hardware (AutoNOMOS Mini v2)
- 
 “AutoNOMOS Mini v2” is a model vehicle (scale 1:10) developed for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. The main computer is an Odroid board (XU4 64GB) running Ubuntu Linux and the Robotic Operating System (ROS) on top. The chassis of the vehicle comes from the model-car building community. The vehicle has been motorized with a RC540 brushed motor. Steering is done through a servo motor HS-645MG. See the figures for details of the assembled units.
 
 ![Figure 1: Top view of the hardware components](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v2/v2_top_view.jpg)
