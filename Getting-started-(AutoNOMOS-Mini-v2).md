@@ -1,6 +1,6 @@
 # Getting started
 
-Insert the eMMC card in the Odroid. You can find a switch on the Odroid, to choose between SD and eMMC. Make sure it is turned to eMMC. Now it is time to plug in the power and connect the LAN to the Odroid. The autostart script should run, turning on all connected hardware and starting some ROS nodes. Per default the hostname is set to `Modelcar-129` and the wifi ip address is statically set to `192.168.43.129`.
+If your eMMC card is already flashed you can insert it in the Odroid (bottom side of Odroid). You can find a switch on the Odroid, to choose between SD and eMMC. Make sure it is turned to eMMC. Now it is time to plug in the power and connect the LAN to the Odroid. By default the autostart script should run, turning on all connected hardware and starting some ROS nodes. Per default the hostname is set to `Modelcar-129` and the wifi ip address is statically set to `192.168.43.129`.
 
 # Connect via Ethernet
 
