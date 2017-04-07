@@ -47,14 +47,14 @@ export ROS_MASTER_URI=http://192.168.43.129:11311
 ```
 
 ## Basic packages
-The odroid image comes with a preinstalled catkin workspace and required libraries which contains all basic packages in `/root/catkin_ws`. In the case you have to install the basic packages again you can do the following. Clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer and switch to the version-2 branch. After that copy the files from model_car folder to the odroid using ./copy.sh
+The odroid image comes with a preinstalled catkin workspace and required libraries which contains all basic packages in `/root/catkin_ws`. In the case you have to install the basic packages again you can do the following. Clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer and switch to the version-2 branch. After that copy the files from model_car folder to the odroid using the `scp` command:
 
      $ git clone https://github.com/AutoModelCar/model_car.git
      $ git checkout version-2
      $ cd model_car
-     $ ./copy.sh
+     $ scp -r catkin_ws root@192.168.1.199:./
 
-If you clone it directly from github to the odroid you may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
+If you clone it directly from github to the odroid you may need to update you date-settings with ' date --set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
      $ date --set "yyyy-mm-dd hh:mm:ss"
 
