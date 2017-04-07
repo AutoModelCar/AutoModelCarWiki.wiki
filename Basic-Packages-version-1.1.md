@@ -1,4 +1,4 @@
-Please update your [catkin_ws](https://github.com/AutoModelCar/model_car/tree/master/catkin_ws) and [arduino code](https://github.com/AutoModelCar/auto_arduino_nano/tree/master/main) in the model car! (last version 1.1)
+Please update your [catkin_ws](https://github.com/AutoModelCar/model_car/tree/version-1/catkin_ws) and [arduino code](https://github.com/AutoModelCar/auto_arduino_nano/tree/master/main) in the model car! (last version 1.1)
 
 
 
