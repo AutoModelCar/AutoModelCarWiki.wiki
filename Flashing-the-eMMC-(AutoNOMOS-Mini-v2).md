@@ -32,7 +32,7 @@ Do this for the rootfs partition too:
     $ sync
     $ sudo umount /path/to/emmc/rootfs
 
-It should take about 10 minutes to copy all files. After that you can go to the `Hands-on` section.
+It should take about 10 minutes to copy all files. After that you can remove the SD card and continue with the instructions on the [Getting Started](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Mini-v2)) page.
 
 ## Flash the whole eMMC card
 If the above method doesn't work for you, then you maybe have to reflash the full eMMC image to the card. Make sure the existing partitions are not mounted! When you run:
