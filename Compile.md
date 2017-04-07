@@ -1,3 +1,7 @@
+# Prerequisites
+* Install ROS, see install pages on the right navigation bar.
+* Install catkin tools for compiling: `sudo apt-get install python-catkin-tools`
+
 # Build a new package
 
 To build a new package, make a new workspace catkin_ws_user: 
