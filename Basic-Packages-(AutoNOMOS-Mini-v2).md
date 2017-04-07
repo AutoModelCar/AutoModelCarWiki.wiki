@@ -87,7 +87,7 @@ Start a motor_communication node and change motor speed.
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int32  '{data: -200}'     # press control+c after 2 seconds
        $ rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 1400}'  # press control+c after 2 seconds
 
-Maximum rpm is about 100000, but 1000 rpm is also fast enough for the model car. Be careful with the values send to `manual_control/steering`. It should be in the range approximately 700-2000, but because of mechanical differences it varies for each car. You should test the steering and find the minimum/maximum values, where the wheels are no longer changing their angles.
+Maximum rpm is about 100000, but 1000 rpm is also fast enough for the model car. Be careful which values are sent to `manual_control/steering`! It should be in the range approximately 900-2000, but because of mechanical differences it varies for each car. You should test the steering and find the minimum/maximum values, where the wheels are no longer changing their angles.
    
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
