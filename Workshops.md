@@ -11,8 +11,6 @@ We can offer you a two days workshop to learn more easily to work with the model
 * Enough plug-in for laptops and the model cars.
 * projector 
 * microphone
-
-* 
 ## workshop Plan
 | date |first day |second day |
 | ------------- | ------------- | ------------- |
