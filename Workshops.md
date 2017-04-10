@@ -15,7 +15,6 @@
 * microphone
 
 ##
-USB stick that have Ubuntu and ROS 
 ## workshop Plan
 | date |first day |second day |
 | ------------- | ------------- | ------------- |
