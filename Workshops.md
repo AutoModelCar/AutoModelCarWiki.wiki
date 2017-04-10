@@ -1,5 +1,4 @@
-# Workshops
-We can offer you a two days workshop to learn more easily to work with the model car. 
+# Barcelona Workshops
 ## What the students should prepare before the workshop:
 * Install Ubuntu 14.04 or 16.04 on their laptops. 
 * Install ROS kinetic (http://wiki.ros.org/kinetic/Installation/Ubuntu).
