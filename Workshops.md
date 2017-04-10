@@ -3,18 +3,23 @@ We can offer you a two days workshop to learn more easily to work with the model
 ## What the students should prepare before the workshop:
 * Install Ubuntu 14.04 or 16.04 on their laptops. 
 * Install ROS kinetic (http://wiki.ros.org/kinetic/Installation/Ubuntu)
+* screw driver for cross small screw 
+* micro sd card to SD card converter (optional)
 ## equipments:
 * A table for each group.
 * Enough plug-in for laptops and the model cars.
 * projector 
 * microphone
-## workshop Plan
 
-***
-Time
-Tuesday
-Wednesday
-9:00 AM
+* 
+## workshop Plan
+| date |first day |second day |
+| ------------- | ------------- | ------------- |
+| 9:00 AM  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+
 Introduction to FU Berlin and institute robotics and intelligent systems from
 MC-01: Introduction to the model Car
 Hardware components
