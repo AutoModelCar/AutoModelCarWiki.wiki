@@ -15,6 +15,7 @@ We can offer you a two days workshop to learn more easily to work with the model
 * projector 
 * microphone
 
+##
 USB stick that have Ubuntu and ROS 
 ## workshop Plan
 | date |first day |second day |
