@@ -6,11 +6,16 @@ We can offer you a two days workshop to learn more easily to work with the model
 * Screw driver for the cross small screw.
 * Micro SD card to SD card adapter (optional).
 * Model car with its charger.
+* LAN cable (it is very important)
+* USB stick 8G
+
 ## equipments:
 * A table for each group.
 * Enough plug-in for laptops and the model cars.
 * projector 
 * microphone
+
+USB stick that have Ubuntu and ROS 
 ## workshop Plan
 | date |first day |second day |
 | ------------- | ------------- | ------------- |
