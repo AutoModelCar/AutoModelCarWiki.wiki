@@ -26,10 +26,9 @@ So follow the structure below to solder the wires:
 ![Figure 4: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/7.JPG)
 ## Isolated the regulator again.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/8.JPG)
-## Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistant. 
-
 ## Make two long wires from Odroid to BLDC-control board, one for 5 volt and one for GND(0 volt). 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/9.JPG)
+## Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistant. 
 ## Solder the the power wire to gather and Ground wire together. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/10.JPG)
 ## Connect the VCC(5 volt) and GND(0 volt) to the pin 2 and 1 in the BLDC-control board. 
