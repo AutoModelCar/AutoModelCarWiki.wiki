@@ -1,11 +1,11 @@
 Welcome to the AutoModelCarWiki wiki!
 
-# “AutoNOMOS Mini”
+# “AutoNOMOS Model”
  
-Our “AutoNOMOS Mini” cars are model vehicle (scale 1:10) developed at the _Freie Universität Berlin_ for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. 
+Our “AutoNOMOS Model” cars are model vehicle (scale 1:10) developed at the _Freie Universität Berlin_ for educational purposes. The car can be controlled using a cellular phone or can be programmed to drive in fully autonomous mode. 
 
-![Figure 1: AutoNOMOS Mini](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/coverpic.jpg)
-Figure 1: AutoNOMOS Mini
+![Figure 1: AutoNOMOS Model](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/coverpic.jpg)
+Figure 1: AutoNOMOS Model
 
 # Overview
 
