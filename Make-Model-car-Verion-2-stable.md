@@ -16,11 +16,13 @@ You see two regulators on the car. Remove the plastic shell of them. We will iso
 
 Find the output pins of the regulators.
 
-Disconnect the wires from output pins. 
+Disconnect the wires from output pins.  
+
+Disconnect the first and second wires from BLDC-control board.
 
 Put the regulators near the Odroid.
 
-Connect the new wires to the output pins.
+Connect the new wires to the output pins. First find which pin is +5 and which pin GND. As you can see in the picture below the pink wire is connected +5 pin and gray wire is connected to GND
 
 Isolated the regulator again.
 
