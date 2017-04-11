@@ -9,11 +9,7 @@ The computer in the model car contains preinstalled packages which can help you 
 Figure 1:  Basic ROS Packages preinstalled in the car.
 
 The purpose of the packages should be apparent from their names. In the next sections we review each one of them.
-
-|  |
-| ------------- | 
-
-
+ 
 
 ## Rplidar_ros 
 
@@ -47,11 +43,11 @@ Once you have changed the USB port remap, you can change the launch file with th
 Start a rplidarNode and view the scan result in using “rostopic echo scan”.
     
     $ roslaunch rplidar_ros rplidar.launch
-# ____________________________________________
+## ____________________________________________
 ## Serial
 
 Serial is a cross-platform, simple to use library for using serial ports on computers. This library provides a C++, object oriented interface for interacting with RS-232 like devices on Linux and Windows.
-# ____________________________________________
+## ____________________________________________
 ## send_steering_light_speed
 
 send_steering_light_speed Node sends desired steering angle and light and speed commands through serial port to Arduino. It reads the desired steering angle in integer and convert to string message.
@@ -98,7 +94,7 @@ Start a steering node and change the car’s steering angle.
 
 resolution of servo motor=?!
 resolution of speed motor=?
-# ____________________________________________  
+## ____________________________________________
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
 The usb_cam_node interfaces with standard USB cameras (e.g. the fish-eye camera) using libusb_cam and publishes images as sensor_msgs::Image. Uses the image_transport library to allow compressed image transport.
@@ -132,7 +128,7 @@ to use the usb_cam ,
 
     ` <param name="video_device" value="/dev/usb_cam" />`
 
-# ____________________________________________
+## ____________________________________________
 ## Realsense_camera
 
 This package contains launch files for using the Intel RealSense camera device.
@@ -146,7 +142,7 @@ make sure there is not any nodelet with the same name running on the odroid, to 
        
       $ pkill nodelet
       $ pkill rosmaster
-# ____________________________________________   
+## ____________________________________________
 ## head_twist_revolutions
 
 This node used to read the yaw angle, delta_time between ticks of encoder, encoder counters through the serial port from Arduino and publish.
