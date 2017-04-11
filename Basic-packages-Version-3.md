@@ -94,6 +94,29 @@ Start a steering node and change the car’s steering angle.
 resolution of servo motor=?!
 resolution of speed motor=?
 ## ============================================
+## head_twist_revolutions
+
+This node used to read the yaw angle, delta_time between ticks of encoder, encoder counters through the serial port from Arduino and publish yaw angle, motor speed (rad/s) and motor revolutions.
+
+### Published Topics
+     model_car/yaw         (std_msgs/Float32)
+     model_car/revolutions (std_msgs/Float32)
+     model_car/twist       (geometry_msgs/Twist)
+
+### Parameters
+
+     serial_port (string,default: /dev/ttyArduino)
+     serial_baudrate (int, default: 115200)
+
+### Launch File Examples
+
+Start a head_twist_revolutions node and subscribe to the yaw angle,twist,revolutions of the model car.
+
+       $ roslaunch head_twist_revolutions head_twist_revolutions_odroid.launch
+       $ rostopic echo /model_car/yaw
+       $ rostopic echo /model_car/twist
+       $ rostopic echo /model_car/revolutions
+## ============================================
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
 The usb_cam_node interfaces with standard USB cameras (e.g. the fish-eye camera) using libusb_cam and publishes images as sensor_msgs::Image. Uses the image_transport library to allow compressed image transport.
@@ -141,23 +164,3 @@ make sure there is not any nodelet with the same name running on the odroid, to 
        
       $ pkill nodelet
       $ pkill rosmaster
-## ============================================
-## head_twist_revolutions
-
-This node used to read the yaw angle, delta_time between ticks of encoder, encoder counters through the serial port from Arduino and publish.
-
-### Published Topics
-
-     model_car/yaw  (std_msgs/Float32)
-
-### Parameters
-
-     serial_port (string,default: /dev/ttyUSB3)
-     serial_baudrate (int, default: 115200)
-
-### Launch File Examples
-
-Start a heading node and subscribe to the yaw angle of the model car.
-
-       $ roslaunch heading heading_odroid.launch
-       $ rostopic echo /model_car/yaw
