@@ -11,20 +11,21 @@
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 
-# AutoNOMOS Mini v1
+# AutoNOMOS Model v1
 * [Hardware](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware)
 * [Basic Packages version 1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-version-1.1)
 * [Flashing the eMMC](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC)
 * [Arduino MAIN v1.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v1.1)
 * [Compile Realsense Camera Library](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile-Realsense-Camera-Library)
 
-# AutoNOMOS Mini v2
-* [Hardware (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v2))
-* [Basic Packages (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Mini-v2))
-* [Flashing the eMMC (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v2))
-* [Getting started (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Mini-v2))
-* [Arduino MAIN (AutoNOMOS Mini v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-(AutoNOMOS-Mini-v2))
+# AutoNOMOS Model v2
+* [Hardware (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v2))
+* [Basic Packages (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Model-v2))
+* [Flashing the eMMC (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v2))
+* [Getting started (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Model-v2))
+* [Arduino MAIN (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-(AutoNOMOS-Mini-v2))
 
-# AutoNOMOS Mini v3
-* [Hardware (AutoNOMOS Mini v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Mini-v3))
-* [Flashing the eMMC (AutoNOMOS Mini v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Mini-v3))
+# AutoNOMOS Model v3
+* [Hardware (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v3))
+* [Basic Packages (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3)
+* [Flashing the eMMC (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
