@@ -10,7 +10,7 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 
 **The smaller wire may have high resistance and bigger one may not be soldered and connected well to the connectors.**
 
-So follow the structure below to solder the wires:
+## So follow the structure below to solder the wires:
 
 ### You see two regulators on the car. Remove the plastic shell of them. We will isolate them later again. 
 ![Figure 1: two regulators](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/2.JPG)
@@ -23,7 +23,7 @@ So follow the structure below to solder the wires:
 
 ### Put the regulators near the Odroid.
 
-### Connect the new wires to the output pins. First find which pin is +5 and which pin GND. As you can see in the picture below the pink wire is connected +5 pin and gray wire is connected to GND
+### Connect the new wires to the output pins. First find which pin is +5 and which pin GND. As you can see in the picture below the pink wire is connected +5 pin and gray wire is connected to GND.
 ![Figure 4: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/7.JPG)
 ### Isolated the regulator again.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/8.JPG)
@@ -41,3 +41,9 @@ So follow the structure below to solder the wires:
 ### Connect it again to the third pin of BLDC-control board. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/14.JPG)
 ### Check twice whole the connection. Now you can test the car and see how it works.
+_________________________________________
+# Put a 10 ohm resistor along the power wire of Servo motor.
+![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo1.JPG)
+![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo2.JPG)
+![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo3.JPG)
+![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo4.JPG)
