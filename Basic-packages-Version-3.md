@@ -10,7 +10,10 @@ Figure 1:  Basic ROS Packages preinstalled in the car.
 
 The purpose of the packages should be apparent from their names. In the next sections we review each one of them.
 
-# ____________________________________________
+|  |
+| ------------- | 
+
+
 
 ## Rplidar_ros 
 
