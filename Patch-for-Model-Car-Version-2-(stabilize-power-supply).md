@@ -1,6 +1,6 @@
 # Patch for Model Car Version 2: change to thicker wires!
 
-It is necessary to change a few wires in the model car (Version 2, released on March 30, 2017). The current flowing through some of them is high (around 4 Amperes, and/or power peaks for the servo motor). Some wires used in the model car are too thin and have high resistance. The voltage from the regulator to the Odroid can drop from 5.2 V to 4.6 V, which turns the camera , or other devices, off.
+It is necessary to change a few wires in the model car (Version 2, released on March 30, 2017). The current flowing through some of them is high (around 4 Amperes, and/or power peaks for the servo motor can also arise). Some wires used in the model car are too thin and have high resistance. The voltage from the regulator to the Odroid can drop from 5.2 V to 4.6 V, which turns the camera , or other devices, off.
 
 So let's change the wires. Please be careful, we are changing the power cables and a wrong connection 
 may burn the devices on the car. **It takes around 3 hours, so be patient and do not do it in a hurry.**
