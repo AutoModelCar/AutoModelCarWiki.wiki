@@ -2,10 +2,12 @@
 ## What the students should prepare before the workshop:
 * Install Ubuntu 14.04 or 16.04 on their laptops. 
 * Install ROS kinetic (http://wiki.ros.org/kinetic/Installation/Ubuntu).
-* Screw driver for the cross small screw.
-* Micro SD card to SD card adapter (optional).
-* Model car with its charger.
-* LAN cable (it is very important)
+* Screw driver for the cross small screw, to open the odroid.
+* Micro SD card to SD card adapter (optional), to refresh the odroid image.
+* Model car 
+* Odroid Power Adaptor: to avoid using battery, and making it empty while we are coding and testing.
+* Battery
+* LAN cable: to connect the odroid to Computer
 * USB stick 8G
 * Micro USB cable for connecting Arduino to computer.
 
