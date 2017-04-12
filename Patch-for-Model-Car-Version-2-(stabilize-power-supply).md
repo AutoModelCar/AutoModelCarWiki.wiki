@@ -33,11 +33,11 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 ### Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistance. 
 ### Solder the two power wires together, and the two ground wires together. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/10.JPG)
-### Connect the VCC(5 volt) and GND(0 volt) to the pin 2 and 1 in the BLDC-control board. 
+### Connect VCC (5 volt) and GND (0 volt) to the pins 2 and 1 in the BLDC-control board, respectively. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/13.JPG)
-### Fix the regulators on the board. 
+### Attach the regulators to the board. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/12.JPG)
-### The white wire is for motor power which is above 12 volt and comes directly from Battery. Cut it near the push button, and solder a new 0,5 mm2 wire. 
+### The white wire is for motor power which is above 12 volt and comes directly from the battery. Cut it near the push button, and solder a new 0,5 mm2 wire. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/6.JPG)
 ### Connect it again to the third pin of BLDC-control board. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/14.JPG)
