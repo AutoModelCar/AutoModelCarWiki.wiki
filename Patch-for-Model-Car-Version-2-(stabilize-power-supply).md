@@ -1,35 +1,36 @@
-# How to stable the model car version 2: just change the wire!
+# Patch for Model Car Version 2: change to thicker wires!
 
-We need to change the wires on the model car. Because the current which flows through the wire is high (around 4 Ampere or some high picks for the servo motor). The wire which is used in the model car now is so thin and have high resistant. It makes the voltage from regulator to Odroid to be dropped from 5.2 volt to 4.6 volt, which cause to turn the camera , or other devices off.
+It is necessary to change some wires in the model car. The current flowing through some wires is high (around 4 Amperes, and/or power peaks for the servo motor). Some wires used in the model car are too thin and have high resistance. The voltage from the regulator to the Odroid can drop from 5.2 V to 4.6 V, which turns the camera , or other devices, off.
 
-So let's change the wires. Please be careful, we are changing the power cables and wrong connection which may cause to burn the devices on the car. **It takes around 3 hours, so be patient and do not do it in hurry.**
+So let's change the wires. Please be careful, we are changing the power cables and a wrong connection 
+may burn the devices on the car. **It takes around 3 hours, so be patient and do not do it in a hurry.**
 
-Fist buy wires which is **0,5 mm**. I tested with the wire from link below, you could find the same in your country.
+First buy **0,5 mm** wires. I tested with the wire from the link below. You can find the same type of wire in your country.
 
 https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-meterware-608510.html
 
-**The smaller wire may have high resistance and bigger one may not be soldered and connected well to the connectors.**
+**The thinner wire may have high resistance and bigger one may not be soldered and connected well to the connectors.**
 
-## So follow the structure below to solder the wires:
+## So follow the instructions below to solder the wires:
 
-### You see two regulators on the car. Remove the plastic shell of them. We will isolate them later again. 
+### You see two regulators on the car. Remove their plastic cover. We will isolate them later again. 
 ![Figure 1: two regulators](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/2.JPG)
 
-### Find the output pins of the regulators.Disconnect the wires from output pins.  
+### Locate the output pins of the regulators. Disolder the wires from the output pins.  
 ![Figure 2:](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/3.JPG)
 
-### Disconnect the wires from BLDC-control board.
+### Disconnect the wires from the BLDC-control board.
 ![Figure 3: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/5-1.JPG)
 
 ### Put the regulators near the Odroid.
 
-### Connect the new wires to the output pins. First find which pin is +5 and which pin GND. As you can see in the picture below the pink wire is connected +5 pin and gray wire is connected to GND.
+### Solder the new wires to the output pins. First identify which pin is +5 and which pin is GND. As you can see in the picture below, the pink wire is connected to +5V and the gray wire is connected to GND.
 ![Figure 4: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/7.JPG)
-### Isolated the regulator again.
+### Isolate the regulators again.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/8.JPG)
-### Make two long wires from Odroid to BLDC-control board, one for 5 volt and one for GND(0 volt). 
+### Make two long wires going from the Odroid to the BLDC-control board, one for 5V and one for GND (0 volt). 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/9.JPG)
-### Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistant. 
+### Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistance. 
 ### Solder the the power wire to gather and Ground wire together. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/10.JPG)
 ### Connect the VCC(5 volt) and GND(0 volt) to the pin 2 and 1 in the BLDC-control board. 
