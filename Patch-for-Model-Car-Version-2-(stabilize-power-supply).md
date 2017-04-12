@@ -9,9 +9,9 @@ First buy **0,5 mm** wires. I tested with the wire from the link below. You can 
 
 https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-meterware-608510.html
 
-**The thinner wires may have high resistance. The ticker ones have to be soldered and connected well according to the instructions below.**
+**The thinner wires may have high resistance. The ticker ones have to be soldered and connected well according to what follows.**
 
-## So follow the instructions below to solder the wires:
+## Follow the instructions below to solder the wires:
 
 ### You see two regulators on the car. Remove their plastic cover. We will isolate them later again. 
 ![Figure 1: two regulators](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/2.JPG)
