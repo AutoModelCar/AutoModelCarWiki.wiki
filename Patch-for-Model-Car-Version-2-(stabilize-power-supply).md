@@ -9,7 +9,7 @@ First buy **0,5 mm** wires. I tested with the wire from the link below. You can 
 
 https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-meterware-608510.html
 
-**The thinner wire may have high resistance and bigger one may not be soldered and connected well to the connectors.**
+**The thinner wires may have high resistance. The ticker ones have to be soldered and connected well according to the instructions below.**
 
 ## So follow the instructions below to solder the wires:
 
