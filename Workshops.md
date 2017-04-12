@@ -7,6 +7,7 @@
 * Model car with its charger.
 * LAN cable (it is very important)
 * USB stick 8G
+* Micro USB cable for connecting Arduino to computer.
 
 ## equipments:
 * A table for each group.
