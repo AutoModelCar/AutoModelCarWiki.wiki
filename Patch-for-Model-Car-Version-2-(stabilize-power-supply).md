@@ -41,7 +41,7 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/12.JPG)
 ### The white wire is for motor power which is above 12 volt and comes from the push button. Cut it near the push button, and solder a new 0,5 mm wire which is going to be connected to the BLDC board. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/6.JPG)
-### Connect the 0.5mm white wire to the third pin of the BLDC-control board. 
+### Connect the 0.5mm white wire to the third pin of the BLDC-control board. Now all wires going to the BLDC board are 0.5mm wires.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/14.JPG)
 ### Check carefully all new connections. Now you can test the car and see how it works.
 _________________________________________
