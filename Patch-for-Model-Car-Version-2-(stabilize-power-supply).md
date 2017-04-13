@@ -43,10 +43,12 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/6.JPG)
 ### Connect the 0.5mm white wire to the third pin of the BLDC-control board. Now all wires going to the BLDC board are 0.5mm wires.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/14.JPG)
-### Check carefully all new connections. Now you can test the car and see how it works.
+
 _________________________________________
 # Put a 10 ohm resistor along the power wire of the servo motor.
 ![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo1.JPG)
 ![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo2.JPG)
 ![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo3.JPG)
 ![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo4.JPG)
+
+### Check carefully all new connections. Now you can test the car and see how it works. The diagram below shows the power configuration with the new wires and wiring.
