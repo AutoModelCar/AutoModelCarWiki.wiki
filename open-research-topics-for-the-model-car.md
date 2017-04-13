@@ -1,9 +1,9 @@
 * GPS-Simulation
 
-The cars has a camera pointing up, to the ceiling. Use markers on the ceiling, or
-features on the ceiling, to locate the car on the floor. Define an xy system of
-coordinates, with an origin, and provide the xy-position of the car in meters according
-to the camera image.
+   The cars has a camera pointing up, to the ceiling. Use markers on the ceiling, or
+   features on the ceiling, to locate the car on the floor. Define an xy system of
+   coordinates, with an origin, and provide the xy-position of the car in meters according
+   to the camera image.
 
 *  Robust line detection considering light reflection on the road
 
