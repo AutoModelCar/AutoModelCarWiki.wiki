@@ -52,3 +52,4 @@ _________________________________________
 ![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/servo4.JPG)
 
 ### Check carefully all new connections. Now you can test the car and see how it works. The diagram below shows the power configuration with the new wires and wiring.
+![Figure : ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/diagram.png)
