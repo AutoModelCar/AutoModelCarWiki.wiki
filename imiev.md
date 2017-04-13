@@ -1,4 +1,4 @@
-##To Start the car, 
+## To Start the car, 
 *  Unplug the charger from the fool tank. With connected charger you could not start the car.
 * Open the right door.
 * Push the button to open the hood. 
@@ -17,7 +17,7 @@
 *  Check the whole system with live.launch!
 *  the vehicle MUST NOT be switched off  for at least 20 minutes! Otherwise you should repeat whole process.
 
-##To turn off the car:
+## To turn off the car:
 *  Switch off the car.
 *  Switch off the two keys in the dashboard.
 *  Switch off the system in the luggage. Push the blue button in the luggage.
@@ -25,7 +25,7 @@
 *  Connect the charger to the fool tank.
 *  Let the driver window open, and the car unlock. In the case if the battery could not be charged next time, we can open the car.
 
-##How can drive the car?
+## How can drive the car?
 *  Daniel Neumann
 *  Fritz Ulbrich
 *  Daniel Goehring
