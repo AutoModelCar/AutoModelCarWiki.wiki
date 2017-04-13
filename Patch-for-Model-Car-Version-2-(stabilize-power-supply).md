@@ -24,7 +24,7 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 
 ### Put the regulators near the Odroid.
 
-### Solder the new wires to the output pins. First identify which pin is +5 and which pin is GND. As you can see in the picture below, the pink wire is connected to +5V and the gray wire is connected to GND.
+### Solder 0.5mm wires to the output pins. First identify which pin is +5 and which pin is GND. As you can see in the picture below, the pink wire is connected to +5V and the gray wire is connected to GND.
 ![Figure 4: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/7.JPG)
 ### Isolate the regulators again.
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/8.JPG)
