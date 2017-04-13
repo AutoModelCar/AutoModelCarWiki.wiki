@@ -19,6 +19,8 @@
 * [Compile Realsense Camera Library](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile-Realsense-Camera-Library)
 
 # AutoNOMOS Model v2
+
+* [Patch for Model Car](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Patch-for-Model-Car-Version-2-(stabilize-power-supply))
 * [Hardware (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v2))
 * [Basic Packages (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Model-v2))
 * [Flashing the eMMC (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v2))
