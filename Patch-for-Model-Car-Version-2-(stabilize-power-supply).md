@@ -19,7 +19,7 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 ### Locate the output pins of the regulators. Disolder the wires from the output pins.  
 ![Figure 2:](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/3.JPG)
 
-### Disconnect the power wires from the BLDC-control board.
+### Disconnect the three power wires from the BLDC-control board.
 ![Figure 3: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/5-1.JPG)
 
 ### Put the regulators near the Odroid.
