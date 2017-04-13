@@ -30,10 +30,10 @@ https://www.conrad.de/de/mikrofonkabel-7-x-050-mm-schwarz-lappkabel-49900200-met
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/8.JPG)
 ### Make two long wires going from the Odroid to the BLDC-control board, one for 5V and one for GND (0 volt). 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/9.JPG)
-### Cut the wire of the connector near the connection (this wire should be as short as possible.) It has high resistance. 
+### Cut the Odroid power connector wire. (this wire should be as short as possible.) It has high resistance. 
 ### Solder the four power wires together, and the four ground wires together. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/10.JPG)
-### Do not forget to isolate them. 
+### Do not forget to isolate the wires. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/11.JPG)
 ### Connect VCC (5 volt) and GND (0 volt) to the pins 2 and 1 in the BLDC-control board, respectively. 
 ![Figure 5: ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/Patch%20ModelcarV2/13.JPG)
