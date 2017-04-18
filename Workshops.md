@@ -16,6 +16,7 @@
 * Enough plug-in for laptops and the model cars.
 * projector 
 * microphone
+* router as a hotspot, (username=ROS, pass=elfmeter)
 
 ##
 ## workshop Plan
