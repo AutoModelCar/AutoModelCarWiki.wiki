@@ -39,7 +39,9 @@ Save the file and reset the Odroid. From now on you can connect to the car using
 
 Save the file and reset the Odroid. From now on you can connect to the car using the Android APP and the new wireless IP address.
 To change the wireless hotspot name, open the second file.
+
       $ vim etc/wpa_supplicant.conf
+
 and change the network settings.  The current settings are:
 
       network={
