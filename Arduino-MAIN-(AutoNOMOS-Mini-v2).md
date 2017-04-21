@@ -7,6 +7,8 @@ You can install [Ardunio Software](https://www.arduino.cc/en/Main/Software) from
 Then Download external libraries and codes for the model car from link below:
 
      git clone https://github.com/AutoModelCar/auto_arduino_nano.git
+     cd auto_arduino_nano
+     git checkout version-2
 
 Copy the  (MPU6050, MsTimer2, I2Cdev) libraries to the arduino-1.6.9/libraries folder.
 
