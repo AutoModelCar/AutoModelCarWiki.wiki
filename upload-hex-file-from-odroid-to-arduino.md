@@ -3,7 +3,7 @@ Download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). 
 
       scp -r arduino-1.8.2 root@192.168.1.199:./
 
-connect to the odroid:
+Connect to the odroid and install it:
 
       ssh root@192.168.1.199
       cd arduino-1.8.2
@@ -21,16 +21,19 @@ Checkout based on your car version. For example for model car version three:
       
       git checkout version-3
 
+You can download auto_arduino_nano Folder as well, just select the desired **branch** from left side, and click on the **download ZIP** from right side.
+
 Open the arduino IDE. Make the hex file of main code from your computer using Arduino IDE. 
 * Sketch-> verfiy/compile
 * Sketch-> Export compiled Binary
 * Sketch-> Show Sketch Folder
 
-you can find of the path of the file by activate the 
+You can find the path of the file in terminal by activating `show verbose`:
       
       File->Prefrences-> Show verbose output during: compilation 
 
-For me it is in the main folder. Copy the file to odroid 
+For me it is in the main folder. Copy the file to odroid. 
+
       cd main
       scp main.ino.eightanaloginputs.hex main root@192.168.1.199:./
 
