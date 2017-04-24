@@ -12,7 +12,7 @@ connect to the odroid:
 
 Don't care about warnings and errors.
 
-# Uploading process:
+# Make Hex file:
 
 Compile your main code, you can find the main code in auto_arduino_nano repository :
      
@@ -34,11 +34,14 @@ For me it is in the main folder. Copy the file to odroid
       cd main
       scp main.ino.eightanaloginputs.hex main root@192.168.1.199:./
 
+
+
+# Uploading process:
+
 **Make sure that ttyArduino port is not busy by ROS.** You can kill whole packages using:
 
      pkill ros
 
-## Uploading line:
 Run the line below to upload the hex file to arduino, the path of hex file should be between `w:` and `:i`,  for example here the path is "/root/main.ino.eightanaloginputs.hex":
 
      /root/arduino-1.8.2/hardware/tools/avr/bin/avrdude -C/root/arduino-1.8.2/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/main.ino.eightanaloginputs.hex:i 
