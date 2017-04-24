@@ -1,4 +1,12 @@
-make the hex file of main code from your computer using Arduino IDE. 
+Compile your main code:
+     
+      git clone git@github.com:AutoModelCar/auto_arduino_nano.git
+Checkout based on your car version. For example for model car version three:
+      
+      git checkout version-3
+
+Open the arduino IDE. 
+Make the hex file of main code from your computer using Arduino IDE. 
 * Sketch-> verfiy/compile
 * Sketch-> Export compiled Binary
 * Sketch-> Show Sketch Folder
