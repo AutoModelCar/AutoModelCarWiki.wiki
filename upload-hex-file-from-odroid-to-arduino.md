@@ -5,9 +5,7 @@ Checkout based on your car version. For example for model car version three:
       
       git checkout version-3
 
-Open the arduino IDE. 
-
-**Make the hex file of main code from your computer using Arduino IDE. **
+Open the arduino IDE. Make the hex file of main code from your computer using Arduino IDE. 
 * Sketch-> verfiy/compile
 * Sketch-> Export compiled Binary
 * Sketch-> Show Sketch Folder
@@ -32,7 +30,8 @@ connect to the odroid:
      cd ..
 
 Don't care about warnings and errors.
-Make sure that ttyArduino port is not busy by ROS. You can kill whole packages using: 
+
+**Make sure that ttyArduino port is not busy by ROS.** You can kill whole packages using:
 
      pkill ros
 
