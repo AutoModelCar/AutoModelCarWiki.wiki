@@ -1,5 +1,5 @@
-# installation process:
-download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
+# Installation process:
+Download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
 
       scp -r arduino-1.8.2 root@192.168.1.199:./
 
