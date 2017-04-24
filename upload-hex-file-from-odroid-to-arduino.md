@@ -1,4 +1,20 @@
-Compile your main code:
+# installation process:
+download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
+
+      scp -r arduino-1.8.2 root@192.168.1.199:./
+
+connect to the odroid:
+
+      ssh root@192.168.1.199
+      cd arduino-1.8.2
+     ./install.sh
+     cd ..
+
+Don't care about warnings and errors.
+
+# Uploading process:
+
+Compile your main code, you can find the main code in auto_arduino_nano repository :
      
       git clone git@github.com:AutoModelCar/auto_arduino_nano.git
 Checkout based on your car version. For example for model car version three:
@@ -18,28 +34,16 @@ For me it is in the main folder. Copy the file to odroid
       cd main
       scp main.ino.eightanaloginputs.hex main root@192.168.1.199:./
 
-download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
-
-      scp -r arduino-1.8.2 root@192.168.1.199:./
-
-connect to the odroid:
-
-      ssh root@192.168.1.199
-      cd arduino-1.8.2
-     ./install.sh
-     cd ..
-
-Don't care about warnings and errors.
-
 **Make sure that ttyArduino port is not busy by ROS.** You can kill whole packages using:
 
      pkill ros
 
+## Uploading line:
 Run the line below to upload the hex file to arduino, the path of hex file should be between `w:` and `:i`,  for example here the path is "/root/main.ino.eightanaloginputs.hex":
 
      /root/arduino-1.8.2/hardware/tools/avr/bin/avrdude -C/root/arduino-1.8.2/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/main.ino.eightanaloginputs.hex:i 
 
-You should see at the end `avrdude: 18612 bytes of flash verified` and  `avrdude done.  Thank you.`.
+You should see at the end `avrdude: ? bytes of flash verified` and  `avrdude done.  Thank you.`.
      
      Reading | ################################################## | 100% 7.86s
 
