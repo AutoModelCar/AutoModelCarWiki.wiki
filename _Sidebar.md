@@ -10,6 +10,7 @@
 * [Multiple Machines](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
+* [Compile Arduino from Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
 
 # AutoNOMOS Model v1
 * [Hardware](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware)
