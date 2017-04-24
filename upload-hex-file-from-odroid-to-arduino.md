@@ -30,6 +30,7 @@ connect to the odroid:
      ./install.sh
      cd ..
 
+Don't care about warnings and errors.
 Make sure that ttyArduino port is not busy by ROS. You can kill whole packages using: 
 
      pkill ros
