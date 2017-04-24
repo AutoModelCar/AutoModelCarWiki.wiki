@@ -1,31 +1,28 @@
 make the hex file of main code from your computer using Arduino IDE. 
-Sketch-> verfiy/compile
-Sketch-> Export compiled Binary
-Sketch-> Show Sketch Folder
+* Sketch-> verfiy/compile
+* Sketch-> Export compiled Binary
+* Sketch-> Show Sketch Folder
 
 you can find of the path of the file by activate the 
       
       File->Prefrences-> Show verbose output during: compilation 
 
-For me it is in the main folder. copy the file to odroid 
+For me it is in the main folder. Copy the file to odroid 
       cd main
       scp main.ino.eightanaloginputs.hex main root@192.168.1.199:./
 
-download arduino IDE  **Linux ARM** from https://www.arduino.cc/en/main/software
-unzip the folder
-copy the folder to odroid
-
+download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
 
       scp -r arduino-1.8.2 root@192.168.1.199:./
 
-connect to the odroid
+connect to the odroid:
 
       ssh root@192.168.1.199
       cd arduino-1.8.2
      ./install.sh
      cd ..
 
-make sure that ttyArduino port is not busy by ROS. You can kill whole packages using: 
+Make sure that ttyArduino port is not busy by ROS. You can kill whole packages using: 
 
      pkill ros
 
