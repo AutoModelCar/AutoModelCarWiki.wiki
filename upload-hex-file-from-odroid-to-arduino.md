@@ -11,7 +11,7 @@ For me it is in the main folder. copy the file to odroid
       cd main
       scp main.ino.eightanaloginputs.hex main root@192.168.1.199:./
 
-download arduino IDE Linux 32 bits from https://www.arduino.cc/en/main/software
+download arduino IDE  **Linux ARM** from https://www.arduino.cc/en/main/software
 unzip the folder
 copy the folder to odroid
 
