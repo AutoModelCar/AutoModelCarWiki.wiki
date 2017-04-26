@@ -68,7 +68,7 @@ You can use the terminal program **minicom** to see the output of the arduino bo
 ```
 minicom -s
 ```
-Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. Select 'Save setup as dfl' and 'Exit' to close minicom.
+Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. Select 'Save setup as dfl' and 'Exit from Minicom' to close minicom.
 
 Open minicom again without the setup flag:
 
