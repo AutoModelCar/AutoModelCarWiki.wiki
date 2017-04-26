@@ -75,4 +75,4 @@ Open minicom again without the setup flag:
 ```
 minicom
 ```
-Now you can see the output of the running arduino program. To close the program press Ctrl+A, then Z to open the menu and X.
+Now you can see the output of the running arduino program. To close the program press Ctrl+A, then Z to open the menu and Q (when pressing X here the configuration will be reset).
