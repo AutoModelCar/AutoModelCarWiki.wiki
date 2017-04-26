@@ -62,3 +62,17 @@ You should see at the end `avrdude: ? bytes of flash verified` and  `avrdude don
 
      avrdude done.  Thank you.
 
+# Show output of arduino
+You can use the terminal program **minicom** to see the output of the arduino board in the odroid terminal window. It should be installed by default. Setup the correct serial port and baud rate first:
+
+```
+minicom -s
+```
+Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. Select 'Save setup as dfl' and 'Exit' to close minicom.
+
+Open minicom again without the setup flag:
+
+```
+minicom
+```
+Now you can see the output of the running arduino program.
