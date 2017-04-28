@@ -32,7 +32,7 @@ Do this for the rootfs partition too:
     $ sync
     $ sudo umount /path/to/emmc/rootfs
 
-It should take about 10 minutes to copy all files. After that you can remove the SD card and continue with the instructions on the [Getting Started](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Mini-v2)) page.
+It should take about 10 minutes to copy all files. After that you can remove the SD card and continue with the instructions on the [Getting Started](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Model-v2)) page.
 
 ## Flash the whole eMMC card
 If the above method doesn't work for you, then you maybe have to reflash the full eMMC image to the card. Make sure the existing partitions are not mounted! When you run:
@@ -50,4 +50,4 @@ For flashing the whole eMMC card (including partition table etc.) run the follow
 
 If for example, the eMMC is /dev/mmcblk0. So your command would be `gunzip odroid-modelcar-v2.gz | sudo dd of=/dev/mmcblk0 bs=4096 conv=noerror`.
 
-Be careful, during the installation one step is going to format partitions, which may erase unwanted data. It takes about one hour to write the 64GB to the eMMC card. When it's finished and there were no error messages you can remove the SD card and continue with the instructions on the [Getting Started](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Mini-v2)) page.
+Be careful, during the installation one step is going to format partitions, which may erase unwanted data. It takes about one hour to write the 64GB to the eMMC card. When it's finished and there were no error messages you can remove the SD card and continue with the instructions on the [Getting Started](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Getting-started-(AutoNOMOS-Model-v2)) page.
