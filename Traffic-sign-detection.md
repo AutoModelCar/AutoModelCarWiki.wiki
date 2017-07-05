@@ -6,6 +6,13 @@ We tried several different Machine Learning algorithms. Initially, we started ou
 
 In the end, we decided to use SVMs with HOG features. In the following, we will describe how to train the model, and how it works in ROS.
 
+In professional literature, detecting traffic signs is usually done in these two steps:
+
+* Localization: Finding (possible) the location of possible signs in a large image
+* Classification: Given a cropped image where only a sign (or maybe nothing relevant) is visible, classify whether it's a sign or not, and which sign it is
+
+We roughly follow these steps, but the first step is just a very rough localization that we call finding candidates.
+
 ## Project goal
 
 We want to take the camera image from ROS and then find traffic signs. It's also important that we're able to show where in the image the traffic sign was found. For visualization purposes, we draw a bounding box for this.
@@ -50,6 +57,13 @@ The alternative is only using the first 20 images. This still gives a good model
 
 Of course, which model to take is a question of what performance one wants to have and how exactly the model is being used. In the ROS package, we use the more accurate model, but do a lot of preprocessing to make sure that we query the model as few times as possible.
 
+We recorded videos of these two SVMs in action:
+
+* [own27](https://drive.google.com/open?id=0B_Kof8cSs3Y7NGxBdDR4dzBseG8): SVM trained with 27 images
+* [own20](https://drive.google.com/open?id=0B_Kof8cSs3Y7N2R4MS0xOUZqUTQ): SVM trained with 20 images
+
+When viewing both of the videos next to each other, it becomes clear that `own27` is doing a much better job. We're also using these names (`own27.svm` / `own20.svm`) as file names for the SVMs. A closer analysis of the results is given later in the section *Evaluating the results*.
+
 # Using the model in ROS
 
 ## Required packages
@@ -75,11 +89,75 @@ The node detection subscribes topic app/camera/rgb/image_raw. So it will receive
 …
 
 ### Publishing result
+
 …
+
+## Using an acceptable amount of CPU resources
+
+An important consideration of the project is that we shouldn't completely block the CPU, but should also let other packages work. To be able to do this, we make sure that our launched node is [nice](https://en.wikipedia.org/wiki/Nice_(Unix)).
+
+We configured our launch file to automatically enable niceness for our node. This means that if other important nodes want to do work on the CPU, we are nice and let them have the resources. But if not many other nodes are running on the car, then we take the CPU resources, because they are available and it wouldn't make sense to just leave them without work.
+
+## Launch file
+
+We created a special launch file that takes care of starting the node with the `nice` property.
 
 # Evaluating the results
 
-…
+## SVM
+
+The accuracy of the SVM that we ended up using can be seen in this video: 
+
+https://drive.google.com/open?id=0B_Kof8cSs3Y7NGxBdDR4dzBseG8
+
+It's able to find most of the traffic signs and finally we managed to improve performance enough to run this exact SVM on the car.
+
+This video should showcase that the SVM works extremely well in most cases. Therefore we will also focus on the not so good cases for the remainder of this section.
+
+### Flickering
+
+Very small changes to the image can sometimes lead to a different prediction, as shown in this example:
+
+![](https://i.imgur.com/DiDhIAL.png)
+![](https://i.imgur.com/2jfFzzh.png)
+
+Of course to the human eye, this difference in prediction looks very weird. It still shouldn't be a huge problem for using the module, because one can just reuse the same prediction for several frames.
+
+### Very small signs
+
+Dealing with very small signs is hard because small subimages don't work for the SVM HOG approach. In this image, we only find one sign. This is because it's slightly closer to the camera than the other sign.
+
+![](https://i.imgur.com/7eqnhA3.png)
+
+One frame later, we can detect both signs because they're now close enough to the camera:
+
+![](https://i.imgur.com/HBLUISN.png)
+
+We spent some time measuring the distances, and usually the maximum distance at which we're able to detect cars is a bit larger than 1 meter. After that, the signs just become too small. Again, this shouldn't be a huge problem for using the module, because the signs are always recognized as soon as they get close enough.
+
+Additionally, the >1 meter distance seems to be quite sufficient to find small signs:
+
+![](https://i.imgur.com/Wiw0rfX.png)
+
+In theory, there is also a maximum image size. Because the SVM HOG approach uses sliding windows, we need to configure some sensible maximum image size. In practice, we found that this rarely messes up detection.
+
+### Finding multiple signs
+
+To give an example where our model works well, it's generally not a problem to detect multiple signs, e.g. for this image:
+
+![](https://i.imgur.com/r3DpVIP.png)
+
+The number of signs that we can detect is only limited by how much time we want to spent on detection. If we don't want to exceed 1 second then it's not possible to detect a large number of signs (like above 5). In the lab we don't have that many signs, so we don't really hit that limit here. If the signs are very close to the camera (i.e. more expensive to analyse) then finding two signs can also be expensive, but this heavily depends on the exact image being used.
+
+### Weird angle
+
+Our model also works well in the case of bad angles. This is because we spent extra time on making this work by adapting training for this case.
+
+![](https://i.imgur.com/lif3M5v.png)
+![](https://i.imgur.com/HrDIdB7.png)
+
+
+## Candidate finding
 
 # Ideas for future improvements
 
