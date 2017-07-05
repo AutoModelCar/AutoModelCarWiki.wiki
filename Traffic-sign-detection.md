@@ -8,7 +8,7 @@ In the end, we decided to use SVMs with HOG features. In the following, we will 
 
 In professional literature, detecting traffic signs is usually done in these two steps:
 
-* Localization: Finding (possible) the location of possible signs in a large image
+* Localization: Finding the location of possible signs in a large image
 * Classification: Given a cropped image where only a sign (or maybe nothing relevant) is visible, classify whether it's a sign or not, and which sign it is
 
 We roughly follow these steps, but the first step is just a very rough localization that we call finding candidates.
