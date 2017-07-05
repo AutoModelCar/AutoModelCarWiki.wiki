@@ -78,19 +78,36 @@ There is only one package named `traffic_sign_detection` in the workspace (e.g. 
 
 ### Receiving images
 
-The node detection subscribes topic app/camera/rgb/image_raw. So it will receive image frames taken from the camera. By using package cv_bridge, it will convert the image to OpenCV.
+The node detection subscribes to the topic `app/camera/rgb/image_raw`. So it will receive image frames taken from the camera. By using package `cv_bridge`, it will convert the image to OpenCV format.
 
 ### Finding candidates
 
-…
+One central problem of the SVM is that it's very slow. Basically, the SVM part is moving a sliding window through the image and applies the SVM with HOG features to every one of these subimages. The vast majority of subimages don't contain any signs, so this is very inefficient.
 
-### Loading SVM file and starting detection
+To make it more efficient, we want to do candidate finding: This means we do some preliminary filtering so that we have to query the SVM fewer times. By doing this, performance improves a lot.
 
-…
+Finding candidates should work like this:
+
+- It needs to find all signs, because otherwise we're hurting accuracy
+- It's ok if it also find some other stuff, but it shouldn't be in the hundreds of candidates
+
+In other words: All signs have to be candidates, but it's alright if only 20% of all candidates are also signs.
+
+To find candidates, we use OpenCV:
+1. Find red pixels, using the HSV color format
+2. Find areas with many red pixels, using OpenCV contours, and 
+3. Filter for some heuristics:
+    * Only use candidates that are approximatly square, because the sign bounding box is always nearly square
+    * Only use candidates that have a certain size, i.e. if it's too large or too small then it's most probably not a sign
+
+Then we give the candidates to the SVM until a configured time limit is passed.
+
+### Loading the SVM and evaluating candidates
+
+We only load the SVM file once when the node is starting up. Afterwards, as many candidates as time allows are given to the SVM. For this we actually need very little code because we just use dlib's SVM implementation. Afterwards, we just go through the results and draw them into the image.
 
 ### Publishing result
-
-…
+Because of two possible results, one is that we find a traffic sign in the current image frame. Another is that there is no traffic sign in the current image. For first situation, we first use opencv function `cv::recatnalge` to draw the bounding box on the traffic sign on the image. And then by already announced image publisher `imagePub` calling `publish(cv_ptr->ImageMsg)`, we can publish the image with bounding box to topic 
 
 ## Using an acceptable amount of CPU resources
 
@@ -156,8 +173,72 @@ Our model also works well in the case of bad angles. This is because we spent ex
 ![](https://i.imgur.com/lif3M5v.png)
 ![](https://i.imgur.com/HrDIdB7.png)
 
+### Nearly no false positives
+
+One very important part of our work was to make sure that we don't get many false positives. In practice, this part works very well. In the example videos linked above, you can see that we don't have one false positives in a 90 second video, even if we choose the weaker SVM. In terms of precision this means we have a perfect precision of 1.
 
 ## Candidate finding
+
+In practice, the SVM is only as good as the candidate finding allows it to be. So it's also important to evaluate how well finding candidates works.
+
+### General example
+
+In the following images, we highlight each found candidate with a small black rectangle. In a bold blue rectangle, you can see all the candidates where a traffic sign was found. Notice that the candidate rectangle is larger than the traffic sign rectangle. This is because we want a closer bounding box for detection but a larger more general one for finding candidates.
+
+![](https://i.imgur.com/fTwnuDt.png)
+
+
+### Trying to confuse it
+
+Because the candidate finding works using colors, one might think that it's very easy to confuse it. But as seen here, it doesn't think the orange ball should be a candidate:
+
+![](https://i.imgur.com/hTYbJ9d.png)
+
+Sometimes, the candidate finding detects parts of an image that humans would consider brown, but in HSV it's in the red color range, for example shoes:
+
+![](https://i.imgur.com/B96Z9rS.png)
+
+Of course, this isn't bad, as the SVM correctly recognizes that a shoe is not a traffic sign.
+
+For most of the lab, the candidate finding ignores the background. Only in this one direction, it finds stuff in the background:
+
+![](https://i.imgur.com/zLllFYz.png)
+
+### Using other signs
+
+We only implemented traffic sign detection for one kind of sign. Here you can see that we don't recognize other traffic signs as our kind of traffic sign:
+
+![](https://i.imgur.com/zgnbxQd.png)
+
+### Number of candidates
+
+Depending on the background, there might be more candidates. Again, this only happens when facing this one direction. If a sign would've been in this image, it would be hard to detect, because we don't have enough CPU time to consider all candidates.
+
+But keep in mind that we tried hard to create this example image. We had to move the camera angle up, just to make sure that we show more of the background.
+
+![](https://i.imgur.com/E88NXUP.png)
+
+### Lightning differences
+
+Something important to keep in mind are lightning differences. By using HSV, we can deal with this pretty well, but of course we are not completely immune to them.
+
+The following test images were recorded late in the evening. The first image was taken when the light was on and the blinds were open.
+
+![](https://i.imgur.com/8kXpSzX.png)
+
+This second image was taken with the blinds closed, which made the room darker. You can see this by looking at the white piece of paper on the cupboard on the left top corner. In this image it's a lot clearer to see, because no light is shining on it.
+
+In both cases, our solution finds the traffic sign.
+
+![](https://i.imgur.com/XFjR9Ja.png)
+
+As mentioned earlier, when really wanting to confuse the model, it's possible to do this by heavily changing the lightning conditions. For this image, we turned the light off and closed the blinds. The room is now extremely dark, and we can't find the sign anymore. The candidate finding fails here.
+
+![](https://i.imgur.com/fo5Vfk3.png)
+
+### Conclusion
+
+Neither candidate finding nor the SVM classification are completely perfect. But for our personal testing, they both worked very well. When driving the car around, we always found each sign at some point. Maybe not directly because it wasn't close enough or the angle was bad, but once the car moved a bit each sign was always found. The flickering looks weird but shouldn't be a big problem in production.
 
 # Ideas for future improvements
 
