@@ -72,6 +72,8 @@ When viewing both of the videos next to each other, it becomes clear that `own27
 
 Our program needs the `cv_bridge` and `image_transport` packages. The `cv_bridge` package is used for converting image between ROS image messages and OpenCV images. The `image_transport` package is used for subscribing and publishing images.
 
+For Machine Learning functionality, we use [dlib](http://dlib.net). We added instructions for adding dlib compilation to the build process. When working on a new car make sure that you download dlib and position it in the correct folder.
+
 ## Structure of the workspace
 
 There is only one package named `traffic_sign_detection` in the workspace (e.g. `traffic_sign_ws` for debugging or `catkin_ws_user` for general use). And inside the package there is only one node also named `detection` doing the image receiving, preprocessing, detecting and publishing.
