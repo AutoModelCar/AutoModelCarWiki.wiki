@@ -5,12 +5,13 @@
 * [Compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile)
 * [Connect to the Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Connect-to-the-Odroid)
 * [Cross compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Cross-compile)
-* [FU line detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/FU-line-detection)
 * [Install ROS indigo](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Install-ROS-indigo)
 * [Multiple Machines](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 * [Compile Arduino from Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
+* [FU line detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/FU-line-detection)
+* [Traffic sign detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/traffic-sign-detection)
 
 # AutoNOMOS Model v1
 * [Hardware](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware)
