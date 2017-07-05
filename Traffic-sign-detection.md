@@ -78,8 +78,9 @@ There is only one package named `traffic_sign_detection` in the workspace (e.g. 
 
 ### Receiving images
 
-The node detection subscribes to the topic `app/camera/rgb/image_raw`. So it will receive image frames taken from the camera. By using package `cv_bridge`, it will convert the image to OpenCV format.
+The node `detection` subscribes to the topic `app/camera/rgb/image_raw`. So it will receive image frames taken from the camera. By using package `cv_bridge`, it will convert the image to OpenCV format.
 
+For general testing, we also write another node `pub.cpp` for directly publishing images. It will read image from the given path and publish to topic `image_reading`. By using command `rosrun traffic_sign_detection pub $PATH OF THE IMAGE`. This node will start to publish images. Just change the subscribing topic `image_reading` in node `detection`. The 
 ### Finding candidates
 
 One central problem of the SVM is that it's very slow. Basically, the SVM part is moving a sliding window through the image and applies the SVM with HOG features to every one of these subimages. The vast majority of subimages don't contain any signs, so this is very inefficient.
@@ -107,7 +108,7 @@ Then we give the candidates to the SVM until a configured time limit is passed.
 We only load the SVM file once when the node is starting up. Afterwards, as many candidates as time allows are given to the SVM. For this we actually need very little code because we just use dlib's SVM implementation. Afterwards, we just go through the results and draw them into the image.
 
 ### Publishing result
-Because of two possible results, one is that we find a traffic sign in the current image frame. Another is that there is no traffic sign in the current image. For first situation, we first use opencv function `cv::recatnalge` to draw the bounding box on the traffic sign on the image. And then by already announced image publisher `imagePub` calling `publish(cv_ptr->ImageMsg)`, we can publish the image with bounding box to topic 
+Because of two possible results, one is that we find a traffic sign in the current image frame. Another is that there is no traffic sign in the current image. For first situation, we first use opencv function `cv::rectangle` to draw the bounding box on the traffic sign on the image. And then by already announced image publisher `imagePub` calling `publish(cv_ptr->ImageMsg)`, we can publish the image with bounding box. For second situation, which means there is no traffic sign in the current image, we don't need to draw any bounding boxes, but directly publish the original image.
 
 ## Using an acceptable amount of CPU resources
 
@@ -117,9 +118,11 @@ We configured our launch file to automatically enable niceness for our node. Thi
 
 ## Launch file
 
-We created a special launch file that takes care of starting the node with the `nice` property.
+We created a special launch file that takes care of starting the node with the `nice` property. We add sentence `launch-prefix="nice"` to the launch file so that the process will have lower CPU usage.
 
-# Evaluating the results
+By using the command `roslaunch traffic_sign_detection detection.launch` the `traffic_sign_detection` package will start to run with the `nice` property.
+
+# Evaluating the results (accuracy)
 
 ## SVM
 
@@ -234,17 +237,29 @@ In both cases, our solution finds the traffic sign.
 
 As mentioned earlier, when really wanting to confuse the model, it's possible to do this by heavily changing the lightning conditions. For this image, we turned the light off and closed the blinds. The room is now extremely dark, and we can't find the sign anymore. The candidate finding fails here.
 
-![](https://i.imgur.com/fo5Vfk3.png)
+![](https://i.imgur.com/AF9Rcq2.png)
+
 
 ### Conclusion
 
 Neither candidate finding nor the SVM classification are completely perfect. But for our personal testing, they both worked very well. When driving the car around, we always found each sign at some point. Maybe not directly because it wasn't close enough or the angle was bad, but once the car moved a bit each sign was always found. The flickering looks weird but shouldn't be a big problem in production.
 
+# Evaluating the results (performance)
+
+The goal was to stay under 1 second. Generally, we managed to reach this goal. In the code for the package, one can configure after how many ms new candidates should not be configured anymore.
+
+Currently, we configured it in a way so that the prediction stays under 1s for the majority of cases, but in special cases a slightly longer time is allowed. Of course, this can be changed so that we always stay easily under 1s.
+
+If only one sign is visible and no complicated background, then it takes around 300-500ms. If two signs are visible then it goes up to a value closer to 1s. It's not possible to detect many more signs in one second. But these values are just ballpark figures, it always depends on the size of the signs and the background. The smaller the sign, the less runtime we need.
+
+If no sign is visible and no complicated background, then it only takes about 30ms to come to that conclusion. As described earlier, CPU usage is also not a problem.
+
 # Ideas for future improvements
 
 In terms of accuracy the SVM model is already working very well. The main pain point is the speed. To improve this one could:
 
-* Make candidate finding smarter, e.g. using Bayesian filters or just by adding more heuristics for good candidates
+* Train the SVM on different kinds of signs
+* Make candidate finding smarter, e.g. using Bayesian filters or just by adding more heuristics for good candidates. Also make it work under different lightning conditions
 * Try different libraries for SVMs
 * Completely get rid of SVMs and use a faster algorithm
 * Try to make the neural network approach work
