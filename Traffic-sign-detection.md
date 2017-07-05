@@ -37,6 +37,8 @@ Generally, we got better results using our own datasets. However, this heavily d
 
 When more training data is necessary, one can manipulate the individual images slightly, e.g. do a small skew or blur. This way, much more training data can be created on the fly.
 
+For getting access to the datasets and the code for training, please send an email to jscoder or florian.hartmann in the ZEDAT mail system.
+
 ## SVM
 
 Our final Machine Learning model uses SVMs with HOG feature. This has one huge advantage: Very little training data is needed. We can create a good model using ~20 training images and a really great one with ~30. Of course, this only works when some constraints for the images are met:
@@ -80,7 +82,8 @@ There is only one package named `traffic_sign_detection` in the workspace (e.g. 
 
 The node `detection` subscribes to the topic `app/camera/rgb/image_raw`. So it will receive image frames taken from the camera. By using package `cv_bridge`, it will convert the image to OpenCV format.
 
-For general testing, we also write another node `pub.cpp` for directly publishing images. It will read image from the given path and publish to topic `image_reading`. By using command `rosrun traffic_sign_detection pub $PATH OF THE IMAGE`. This node will start to publish images. Just change the subscribing topic `image_reading` in node `detection`. The 
+For general testing, we also wrote another node `pub.cpp` for directly publishing images. It will read an image from the given path and publish to the topic `image_reading`. By using the command `rosrun traffic_sign_detection pub $PATH_OF_THE_IMAGE` this node will start to publish images. Just change the subscribing topic `image_reading` in node `detection`, it will start to subscrib
+
 ### Finding candidates
 
 One central problem of the SVM is that it's very slow. Basically, the SVM part is moving a sliding window through the image and applies the SVM with HOG features to every one of these subimages. The vast majority of subimages don't contain any signs, so this is very inefficient.
