@@ -1,12 +1,12 @@
 # Installation process:
 Download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
 
-      scp -r arduino-1.8.2 root@192.168.1.199:./
+      scp -r arduino-1.8.3 root@192.168.1.199:./
 
 Connect to the odroid and install it:
 
       ssh root@192.168.1.199
-      cd arduino-1.8.2
+      cd arduino-1.8.3
      ./install.sh
      cd ..
 
@@ -47,7 +47,7 @@ For me it is in the main folder. Copy the file to odroid.
 
 Run the line below to upload the hex file to arduino, the path of hex file should be between `w:` and `:i`,  for example here the path is "/root/main.ino.eightanaloginputs.hex":
 
-     /root/arduino-1.8.2/hardware/tools/avr/bin/avrdude -C/root/arduino-1.8.2/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/main.ino.eightanaloginputs.hex:i 
+     /root/arduino-1.8.3/hardware/tools/avr/bin/avrdude -C/root/arduino-1.8.3/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/main.ino.eightanaloginputs.hex:i 
 
 You should see at the end `avrdude: ? bytes of flash verified` and  `avrdude done.  Thank you.`.
      
