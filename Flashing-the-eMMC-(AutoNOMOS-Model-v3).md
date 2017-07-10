@@ -1,18 +1,19 @@
 [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/)
 
-In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /Linux-image-for-Odroid-xu4
+#Hint: Last image provides kernel 4.9.13, Ubuntu 16.04, ROS kinetic
+In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /linux-image-for-odroid-xu4-16.04-kinetic
 
-    $ cd Linux-image-for-odroid-xu4
+    $ cd linux-image-for-odroid-xu4-16.04-kinetic
 
-With the command ls /dev/sd* you can view all available devices.
+With the command ls /dev/sd* or /dev/mmcblk* you can view all available devices.
 
     $ ls /dev/sd*
 
 You want to make sure you have chosen the right one before starting the installation. If you are not sure, unplug the card and insert it again to un-/show the device.
-For example, the driver is /dev/sdb. So your command would be './install.pl /dev/sdb'. Notice: if this is not the correct device, you should cancel (with Ctrl+C) and change the device manually ('./install.pl /dev/sd[X]).
+For example, the driver is /dev/sdb. So your command would be './install.pl /dev/sdb'. Notice: if this is not the correct device, you should cancel (with Ctrl+C) and change the device manually ('./install.pl /dev/[X]).
 For installation use: 
 
-    $ sudo ./install.pl /dev/sd<x>
+    $ sudo ./install.pl /dev/[X]
 
 Be careful, during the installation one step is going to format partitions, which may erase unwanted data. Just make sure you are sure of the steps you choose. The countdown showing up later will still give you enough time to cancel, if needed. 
 During the installation you will be asked to specify which configuration will be used. You should go ahead and choose your name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the SD card.
@@ -37,8 +38,10 @@ git clone the [model_car](https://github.com/AutoModelCar/model_car.git) reposit
 
      $ git clone https://github.com/AutoModelCar/model_car.git
      $ cd model_car
+     $ git checkout version-3-kinetic
      $ ./copy.sh
 
+#Hint: In new version you don't need to do this step.
 You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
      $ date --set "yyyy-mm-dd hh:mm:ss"
@@ -46,6 +49,7 @@ You may need to update you date-settings with ' date –set ''[year]-[month]-[da
 After that, you can run the set file using ./set.sh, make sure to reboot after finished. 
 
      $ ./set.sh
+
 
 # Test
 
