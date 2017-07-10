@@ -1,6 +1,7 @@
 [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/)
 
-#Hint: Last image provides kernel 4.9.13, Ubuntu 16.04, ROS kinetic
+## Hint: Last image provides kernel 4.9.13, Ubuntu 16.04, ROS kinetic
+
 In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /linux-image-for-odroid-xu4-16.04-kinetic
 
     $ cd linux-image-for-odroid-xu4-16.04-kinetic
@@ -41,7 +42,8 @@ git clone the [model_car](https://github.com/AutoModelCar/model_car.git) reposit
      $ git checkout version-3-kinetic
      $ ./copy.sh
 
-#Hint: In new version you don't need to do this step.
+## Hint: In new version you don't need to do this step.
+
 You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
      $ date --set "yyyy-mm-dd hh:mm:ss"
