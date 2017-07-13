@@ -74,8 +74,8 @@ motor_communication Node sends desired velocity and steering via the bldc_contro
 
 ### Subscribed Topics
 
-        manual_control/speed  (std_msgs/Int32)           desired velocity (in rpm).
-        manual_control/steering  (std_msgs/Int16)        desired steering (till now in PWM values from 900 to 2000).
+        manual_control/speed     (std_msgs/Int16)        desired velocity (in rpm).
+        manual_control/steering  (std_msgs/Int16)        desired steering (in degree from 0 to 180).
 
 ### Launch File Examples
 
@@ -85,9 +85,9 @@ Start a motor_communication node and change motor speed.
        $ roslaunch motor_communication motor_odroid.launch
        $ rostopic pub -r 1 manual_control/stop_start std_msgs/Int16  '{data: 0}'   # press control+c after 2 seconds
        $ rostopic pub -r 1 manual_control/speed std_msgs/Int32  '{data: -200}'     # press control+c after 2 seconds
-       $ rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 1400}'  # press control+c after 2 seconds
+       $ rostopic pub -r 1 manual_control/steering std_msgs/Int16  '{data: 85}'    # press control+c after 2 seconds
 
-Maximum rpm is about 100000, but 1000 rpm is also fast enough for the model car. Be careful which values are sent to `manual_control/steering`! It should be in the range approximately 900-2000, but because of mechanical differences it varies for each car. You should test the steering and find the minimum/maximum values, where the wheels are no longer changing their angles.
+Maximum rpm is about 100000, but 1000 rpm is also fast enough for the model car. With a new car, be careful when sending values to `manual_control/steering` for the first time! The range of the pwm values which are sent to the servo motor can vary for each car. It should be in the range approximately 900-2000, but you should test the steering and find the minimum/maximum values, where the wheels are no longer changing their angles as well as the servo motor keeps quiet. You can then change `steering_min` and `steering_max` in the `motor_odroid.launch` file of the `motor_communication` package.
    
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
