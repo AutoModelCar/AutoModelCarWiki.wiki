@@ -13,4 +13,10 @@ You can visualize the data in Rviz:
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/rosbag_modelcar.png)
 
 The Rosbag contains
-/scan /rgb /depth /ir /odom /steering /speed
+* /scan 
+* /rgb 
+* /depth 
+* /ir 
+* /odom 
+* /steering 
+* /speed
