@@ -4,6 +4,8 @@ Download the bag files from link below:
 
 Edit the run.launch file and replace the name of the desired launch file. 
 
+Edit the yaml file and add the correct path of map image. 
+
 Run the run.launch 
 
         roslaunch run.launch
