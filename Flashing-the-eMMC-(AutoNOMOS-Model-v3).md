@@ -4,7 +4,7 @@
 
 In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /linux-image-for-odroid-xu4-16.04-kinetic
 
-    $ cd linux-image-for-odroid-xu4-16.04-kinetic
+    $ cd linux-image-for-odroid-xu4-ubuntu-kinetic-v1
 
 With the command ls /dev/sd* or /dev/mmcblk* you can view all available devices.
 
