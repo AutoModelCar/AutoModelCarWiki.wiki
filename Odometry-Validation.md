@@ -30,8 +30,8 @@ Note: Update text files names and path in the graph_plotter.py script. Reference
 ### Trouble shooting:
 
 ### Adjust the focus and other parameters of the camera for proper image
-v4l2-ctl -d 1 --set-ctrl focus_auto=0
-v4l2-ctl -d 1 --set-ctrl focus_absolute=0
+v4l2-ctl -d 1 --set-ctrl focus_auto=0 
+v4l2-ctl -d 1 --set-ctrl focus_absolute=0 
 v4l2-ctl -d 1 --set-ctrl contrast=0
 v4l2-ctl -d 1 --set-ctrl brightness=0
 
