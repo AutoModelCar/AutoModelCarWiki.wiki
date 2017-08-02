@@ -13,6 +13,7 @@
 * [Compile Arduino from Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
 * [FU line detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/FU-line-detection)
 * [Traffic sign detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/traffic-sign-detection)
+* [Odometry Validation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Odometry-Validation)
 
 # AutoNOMOS Model v1
 * [Hardware](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware)
