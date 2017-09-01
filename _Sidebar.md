@@ -3,7 +3,7 @@
 * [Bag file Samples](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/bagfilesamples)
 * [Android App](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
 * [Autostart](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Autostart)
-* [Compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile)
+* [Compile ROS Packages](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile-ROS-Packages)
 * [Connect to the Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Connect-to-the-Odroid)
 * [Cross compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Cross-compile)
 * [Install ROS indigo](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Install-ROS-indigo)
