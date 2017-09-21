@@ -1,6 +1,6 @@
 # Pixels to Drive
 
-This is the repository for a software project. We trained a neural network to drive the car.
+We trained a neural network to drive the car.
 You can downlaod the weights and let the neural network take over.
 The network drives the car successfully, i.e. the car circles the track.
 However, neural network does not a very good job at avoiding obstacles.
