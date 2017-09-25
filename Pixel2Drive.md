@@ -1,5 +1,7 @@
 # Pixels to Drive
 
+
+
 We trained a neural network to drive the car.
 You can downlaod the weights and let the neural network take over.
 The network drives the car successfully, i.e. the car circles the track.
@@ -64,6 +66,8 @@ Check the sha1sum:
 ```
 
 ## Network architecture
+
+![](https://github.com/berleon/deep_car/blob/master/nn_diagram.png)
 
 The input of the neural network is of shape `(48, 64)`.
 Given a single frame, the network predicts the steering.
