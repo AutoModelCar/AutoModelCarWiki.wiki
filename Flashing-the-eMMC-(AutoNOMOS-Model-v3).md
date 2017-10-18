@@ -19,6 +19,17 @@ For installation use:
 Be careful, during the installation one step is going to format partitions, which may erase unwanted data. Just make sure you are sure of the steps you choose. The countdown showing up later will still give you enough time to cancel, if needed. 
 During the installation you will be asked to specify which configuration will be used. You should go ahead and choose your name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the SD card.
 
+## Alternative ISO file
+
+If you have problems to flash the eMMC card with the _install.pl_ script, you can use the provided ISO file:  
+[linux-image-for-odroid-xu4-ubuntu16.04-kinetic.iso.tar.gz](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/linux-image-for-odroid-xu4-ubuntu16.04-kinetic.iso.tar.gz)
+
+Extract it and flash your eMMC. On Linux, you can flash the eMMC with:  
+
+    $ sudo dd if=linux-image-for-odroid-xu4-ubuntu16.04-kinetic.iso of=/dev/[X] bs=512
+
+This image was created from a 16GB card. If your eMMC has more storage space, you can increase the size of the _rootfs_ partition after flashing.
+
 # Hands-on
 
 Insert the eMMC card in the Odroid. You can find a switch on the Odroid, to choose between SD and eMMC. Make sure it is turned to eMMC. Now it is time to plug in the power and connect the LAN to the Odroid. It may take a while for the first boot. If the blue light next to the power cable is blinking you are fine. Remember that during the first boot of the eMMC card some initialization will be done. This happens automatically but it may take a minute or two.
