@@ -19,8 +19,8 @@
 
 
 <p align="center">
-  <b>Look a head = 1.6 meter</b><br>
-  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/forces_look_a_head_1.6m.png">
+  <b>Look a head = 0.2 meter</b><br>
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/force20cm.png">
 </p>
 <p align="center">
   <b>Look a head = 0 meter</b><br>
