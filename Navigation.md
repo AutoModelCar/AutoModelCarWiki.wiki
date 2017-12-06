@@ -23,6 +23,11 @@
   <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/force20cm.png">
 </p>
 <p align="center">
+  <b>Look a head = dynamic 0.2 + 1/(10*distance +1) meter </b><br>
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/forcedynamic20to120cm.png">
+</p>
+
+<p align="center">
   <b>Look a head = 0 meter</b><br>
   <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/forces_look_a_head_zero.png">
 </p>
