@@ -222,6 +222,17 @@ Figure 11:  camera picture before and after calibration
 
 File 1: Camera fish-eye parameters (.ros/camera_info/head_camera.yaml)
 
+To test the calibration you run the nodes below in a launch file:
+
+     <node name="image_proc" pkg="image_proc" type="image_proc" ns="usb_cam" required="true" output="screen">
+
+     <node name="image_view" pkg="image_view" type="image_view" respawn="false" output="screen">
+        <remap from="image" to="/usb_cam/image_raw"/>
+        <param name="autosize" value="true" />
+     </node>
+
+
+
 In the second step, you should find the color range of each lamp in order to detect them. Minimizing exposure helps the color detection to be independent from environment lights. Minimize camera exposure using v4l_ctrl as shown below:
 
      $ v4l2-ctl --device=/dev/video1 --list-ctrls
