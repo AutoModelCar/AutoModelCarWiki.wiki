@@ -222,7 +222,7 @@ Figure 11:  camera picture before and after calibration
 
 File 1: Camera fish-eye parameters (.ros/camera_info/head_camera.yaml)
 
-To test the calibration you run the nodes below in a launch file:
+To test the calibration you can run the nodes below in a launch file:
 
      <node name="image_proc" pkg="image_proc" type="image_proc" ns="usb_cam" required="true" output="screen">
 
