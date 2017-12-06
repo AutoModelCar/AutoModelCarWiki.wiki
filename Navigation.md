@@ -2,11 +2,11 @@
 
 **package:** [fu_navigation](https://github.com/AutoModelCar/catkin_ws_user/tree/master/src/fu_navigation/src)
 
-**Input:** [map.txt file ](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/sample_map_origin_map.txt)
+**Input:** [sample_map_origin_map.txt file ](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/sample_map_origin_map.txt)
 
-**Output:** [forces' matrix in npy format](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrix1.npy)
+**Output:** [matrix1.npy: forces' matrix in npy format](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrix1.npy)
 
-**Run:** `python path_planning_plot.py`
+**Run:** `python make_force_matrixs.py`
 
 **Variables:** `python path_planning_plot.py`
 
