@@ -227,7 +227,7 @@ To test the calibration you can run the nodes below in a launch file:
      <node name="image_proc" pkg="image_proc" type="image_proc" ns="usb_cam" required="true" output="screen">
 
      <node name="image_view" pkg="image_view" type="image_view" respawn="false" output="screen">
-        <remap from="image" to="/usb_cam/image_raw"/>
+        <remap from="image" to="/usb_cam/image_rect_color"/>
         <param name="autosize" value="true" />
      </node>
 
