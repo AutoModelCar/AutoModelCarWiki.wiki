@@ -11,6 +11,8 @@
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 * [Compile Arduino from Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
+* [Navigation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Navigation)
+
 # Community Packages
 * [FU line detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/FU-line-detection)
 * [Traffic sign detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/traffic-sign-detection)
