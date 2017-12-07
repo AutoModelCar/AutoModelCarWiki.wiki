@@ -5,24 +5,94 @@ A line detection algorithm we tested was created by [Till-Julius Krüger](http:/
 
 # Inverse Perspective Mapping
 
-In order to correctly detect traffic lanes and situation on the road in general, the optimal input would be vertical bird's eye image of current situation. Because our camera is mounted almost horizontally on top of our car, the input image has completely different perspective. Using homography projection we can transform the perspective of horizontal image into equivalent of vertical view, especially to make distorted borders of traffic lanes look parallel. This particular homography projection is called Inverse Perspective Mapping (IPMapping) and it's done by multiplication of input image with projection matrix. This matrix is calculated using the parameters of used camera and differs for each model. Input parameters are camera's horizontal and vertical focal length, horizontal and vertical optical center of the camera, the height of camera from the ground and angle of how much the camera is tilted toward the ground against horizontal position. The focal lengths and optical centers of our camera can be measured by ROS camera_calibration package, the height and angle by suitable tools. Once we have those values, we can build the inverse transformation matrix:
+In order to correctly detect traffic lanes and situations on the road in general, the optimal input would be a vertical bird's eye image of the current situation. Since our camera is mounted almost horizontally on top of our car, the input image has a completely different perspective. Using homography projection we can transform the perspective of horizontal image into an equivalent vertical view, especially to make distorted borders of traffic lanes look parallel. This particular homography projection is called Inverse Perspective Mapping (IPMapping) and it's done by multiplication of the input image with a projection matrix. This matrix is calculated using the parameters of the used camera and differs for each model. The camera's horizontal and vertical focal length, horizontal and vertical optical center of the camera, the height of camera from the ground and angle of how much the camera is tilted towards the ground against horizontal position are the input parameters. The focal lengths and optical centers of our camera can be measured by ROS camera_calibration package, the height and angle by suitable tools. Once we have those values, we can build an inverse transformation matrix:
 
-Where  and  are focal lengths,  and  are optical centres,  and  where  is the angle of the camera.
-Using this matrix, we could directly transform the image, but because of complexity of this task, we precalculate a matrix of same size as the input, each point containing the location of where corresponding pixel of input image should be mapped to in output image. Then, with every camera frame we just go through input image, look at precalculated matrix and build new remapped picture.
+Where f_u and f_v are focal lengths, c_u and c_u are optical centres, and where camDeg is the angle and camHeight is the height of the camera.
+Using this matrix, we could directly transform the image, but being a very complex task, we precalculate a matrix of the same size as the input. It maps each point of the input image to its new location in the output image. Then, with every camera frame we just go through the input image, look at the precalculated matrix and build the new remapped picture.
 
 # Edge detection
 
-We include IPMapper in our node instead of having it as separate node and we also transformed only the bottom half of input image that contains the road. Before we begin scanning the image for edges, we (only once per execution) generate scanlines, i.e. line segments in which we will later look for the edges. Scanlines are horizontal, perpendicular to straight lines in road image, generated inside predefined region of interest with predefined vertical distance. After receiving and transforming image from camera we walk along each of these scanlines and look for edges (significant transition from light to dark or dark to light grey). This is detected using kernel of size 5, where we subtract values in the left side of kernel and add those on right side of kernel (along with the same from previous and next row of image) to final sum, which corresponds to the gradient of this part of image. If the absolute value of this sum is higher than predefined threshold, we found an edge in the image at this position. Detected edges also have minimum distance in a scanline between them so we always detect only the most significant part of one edge.
+We include the Inverse Perspective Mapper (IP Mapper) in our node instead of having it as separate node. We transform only the part of the input image that contains the road. Before we begin scanning the image for edges, we (only once per execution) generate scanlines, i.e. line segments in which we will later look for the edges. Scanlines are horizontal, perpendicular to straight lines in road image, generated inside a predefined region of interest with predefined vertical distance. After receiving and transforming an image from the camera we walk along each of these scanlines and look for edges (significant transition from light to dark or dark to light grey). This is detected using kernel of size 5, where we subtract values in the left side of kernel and add those on right side of kernel (along with the same from previous and next row of image) to the final sum, which corresponds to the gradient of this part of image. If the absolute value of this sum is higher than predefined threshold, we found an edge in the image at this position. Detected edges also have minimum distance in a scanline between them so we always detect only the most significant part of one edge.
 
 # Lane Markings
 
-Detected edges are further filtered and paired so that each edge with positive gradient value has its other edge with negative gradient. These pairs of edges represent the beginning and the end of white line on black road. Resulting lane marking is in the center of these points. Detected lane markings are then sorted into three groups, each of these groups representing region where left, central and right line of traffic lane is expected to be. Note that with our camera Intel RealSense SR300 we almost never get any results in left region because of the camera’s viewing angle. The primary sorting criteria is proximity of lane marking to previously detected polynomials (one in each of these three positions), secondary criteria (or if no polynomials were detected) is proximity to predefined default vertical lines.
-RANSAC
-Having these three groups of lane markings, next step is to find three polynomials which represent (are supported by) most of these lane markings. In each group, we sort lane markings vertically and divide them into three equal-sized groups – the top, central and bottom one. Then we select one from each of these groups and create Newton’s polynomial supported by these three lane markings. We check if the polynomial is valid, i.e. it’s not far from previous polynomial or from default line and we count supporter proportion (how many of lane marking lie close enough to the polynomial). If polynomial is valid and has high enough supporter proportion, we use it, otherwise we repeat this lane-creation process until we find one good enough or until we reach iteration count limit.
+Detected edges are further filtered and paired so that each edge with a positive gradient value has its other edge with negative gradient. These pairs of edges represent the beginning and the end of white line on black road. The resulting lane markings are in the center of each pair of start and end points. We sort the lane marking edge points by their respective y coordinate (from bottom of the image to the top).
 
-# Lane polynomial
+# Detection of lane width and position
 
-Last step is to use detected polynomials for creating the result lane polynomial which should represent center of the road that we are supposed to follow. If we detected only one polynomial, we use this one. If we detected more than one, we compare their gradient and supporter proportion and use the best one. Because these polynomials are shifted from the beginning, we can’t use them directly. Instead we get values at three positions inside of image and create new Newton polynomial using these three points, shifted towards zero by the value of corresponding default line position. This way we obtain polynomial centered around zero, which can be used for setting the steering angle of our car by computing derivative at certain point or getting the angle inside of right triangle using the arctangent of polynomial value and distance from beginning.
+Next we detect the x-positions of the lanes to assign the found lane markings to a lane. Moreover, we calculate the width between two lanes (e.g. right and center lane) which is needed later to move polynomials. The car should start on a straight line. We assume the position of the car to be at the half of the image width and in the bottom of the IP-mapped image. Due to the camera position only the right and center lane are visible. That is why all lane marking points in left half of the bottom of the image are considered as possible lane edge points of the center lane (analog: right half of image for right lane). We start from the bottom of the image and save possible lane marking points for the right and center lane. In the above rows we search supporter lane markings which are close to saved possible starting points. The x-value of lane markings with most supporters are used for the default right and center lanes. Afterwards, the lane width and position of the left lane can be calculated. After each default lane position and the lane width are found, this step is skipped in further frames.
+
+# Grouping of lane markings
+
+Detected lane markings are then sorted into three groups, each one represents a region where the left, central and right traffic lane is expected to be. Note that with our camera Intel RealSense SR300 we almost never get any results in left region because of the camera’s viewing angle. The primary sorting criteria is proximity of lane marking to previously detected polynomials (one in each of these three positions). If not all lane polynomials were found in previous frame, the secondary criteria is proximity to polynomials which are moved using the nearest detected lane polynomial. Finally, if a line point is not near to a polynomial or no polynomials were available, the distance to predefined default vertical lines is considered.
+
+# RANSAC
+
+Having these three groups of lane markings, next step is to find three polynomials which represent (are supported by) most of these lane markings. In each group we divide them into three equally-sized groups – the top, central and bottom one. Then we select one from each of these groups and create Newton’s polynomial supported by these three lane markings. We check if the polynomial is valid. A polynomial is valid if it’s not far from the previous polynomial or if no previous polynomial is available from the default or moved polynomial. Moreover, we count supporter proportion (how many of lane marking lie close enough to the polynomial). If the polynomial is valid and has high enough supporter proportion, we use it, otherwise we repeat this lane-creation process until we find one polynomial which is good enough or until we reach iteration count limit.
+
+# Generate moved polynomials
+
+RANSAC may not be able detect all three polynomials due to not having enough lane markings, not finding a valid polynomial during or insufficient supporters being properly associated with the lane marking. To improve detection in the next frame we can shift the detected polynomials (if any) by the lane width to where we estimate the missing lane marking to be. This improves especially the grouping of the lane markings to a lane at the beginning of the next frame if the car is in a bend. The lane markings would be assigned to a wrong group since the vertical default lines cross different road lanes during a cure. Without proper assignment of the lane markings to a group RANSAC cannot detect any polynomials.
+
+If two lane polynomials were found during RANSAC, the nearer polynomial is moved to the missing position (e.g. the central polynomial is shifted to the left lane if the central and right lane were found). We shift the polynomials by moving the interpolation points of the selected lane polynomial along the normal of the gradient at each interpolation point. The moved points are used to interpolate a new Newton polynomial.
+
+# Steering angle
+
+Since we generated moved polynomials for all three lanes we always use the detected / moved polynomial of the right lane. We then calculate the normal of the gradient of the right lane polynomial at a y value slightly offset from the lower image frame. We then shift the point of the right lane polynomial at the y position by half the lane width along the normal. Assuming the car is always in the middle of the image we substract half of the image width from the x coordinate of the shifted point. Finally we can use trigonometric relationships to calculate the steering angle.
+
+# Debugging
+
+## \#define's
+
+Following \#define's can be uncommented / commented to enable / disable different debugging features:
+
+PUBLISH_IMAGES - publish the image to a topic visible with rviz
+
+SAVE_FRAME_IMAGES - save the current image as a .jpeg for easier frame-by-frame analysis, the images are stored at $HOME_DIR/.ros/
+
+These \#define's must be commented when code shall be compiled on the car as they display images and show them on a screen.
+
+SHOW_EDGE_WINDOW - display the edges found by the edge detection
+SHOW_LANE_MARKINGS_WINDOW - display the possible lane markings created from the detected edges
+SHOW_GROUPED_LANE_MARKINGS_WINDOW - display the grouped lane markings (color coded: left - red, center - green, right - blue, groupless - yellow)
+SHOW_RANSAC_WINDOW - display the polynomials fitted by RANSAC
+SHOW_ANGLE_WINDOW - display the normal on the (shifted) right polnomial, the target point, and the angle in which the car would steer
+
+## Additional features
+
+All previous debug windows have been moved to functions for overall cleaner code. Furthermore each window can now be resized.
+
+Debugging utility functions:
+
+The debugPaintPolynom() function paints a given Newton polynomial on the given image.
+
+The debugPaintPoints() function paints a batch of points.
+
+The debugWriteImg() writes the given image as a .jpeg to the given location.
+
+# Ideas for improving performance
+
+## Removing the IP Mapper
+
+The IP Mapper relies on known camera height, angle and lens values. Any change in e.g. camera height will result in lane detection not working properly. Removing the IP Mapper makes the code more robust and independent from underlying hardware settings. However, this results in the need to deal with the optical distortion as the lanes are not parallel anymore in the frame images.
+
+We attempted to remove the IP Mapper by firstly changing the vertical default values to lines to handle the optical distortion on straight parts. (Tight) Curves remain an issue: not all lines are seen at any given time due to the camera's position. Furthermore the polynomials cannot be shifted by one offset to obtain the moved polynomials  due to the distortion. Therefore different offsets are needed for the top, middle, and bottom of the image. We managed to handle the distorted lane offset by improving the automatic lane width detection to calculate the lane widths at the top and bottom image borders. We also calculated the value for the middle of the image using interpolation.
+
+In conclusion we did not manage to remove the IP Mapper: the lane detection worked without the IP Mapper for straight parts. As soon as the car drove through the first curve the lane markings weren't matched correctly to the polynomials despite the polynomials being properly aligned with the beginning of the curve.
+
+The most recent, experimental version is located at: https://github.com/tobiasschuelke/catkin_ws_user/tree/remove_ip_mapper
+
+## Multithreading / GPGPU using OpenCL
+
+There are some parts of the code which could benefit from multithreading:
+
+* edge detection - spawn arbitrarily many threads, each thread walks along a subset off the scanlines
+* lane marking sorting - spawn arbitrarily many threads, each thread performs the checks used to associate a point with the lane marking on the points detected by the edge detection
+* RANSAC - one thread is used per lane to fit the polynomial
+
+The SoC on the Odroid XU4 also features a Mali GPU which supports OpenCL 1.1 Full Profile. It may be possible to use the GPU to do the edge detection or perform RANSAC in parallel.
+
+
 
 Vaclav' Blahut
 
