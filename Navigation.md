@@ -44,3 +44,24 @@
   <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/test.png">
 </p>
 
+# Navigation using the force matrix 
+
+source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/control.py)
+
+
+**Run:** 
+
+      python control.py
+
+
+<p align="center">
+  <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/dynamickp4.png">
+</p>
+
+<p align="center">
+  <b>Load the "matrix20cm" and publish the desired steering angle and speed</b><br>
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/20cmkp4.png">
+</p>
+
+
