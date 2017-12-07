@@ -40,6 +40,10 @@ If two lane polynomials were found during RANSAC, the nearer polynomial is moved
 
 Since we generated moved polynomials for all three lanes we always use the detected / moved polynomial of the right lane. We then calculate the normal of the gradient of the right lane polynomial at a y value slightly offset from the lower image frame. We then shift the point of the right lane polynomial at the y position by half the lane width along the normal. Assuming the car is always in the middle of the image we substract half of the image width from the x coordinate of the shifted point. Finally we can use trigonometric relationships to calculate the steering angle.
 
+# Video
+
+https://drive.google.com/file/d/1x4ZzvTu9TUIms1IM00DDkeV4B0oaPEK8/view?usp=sharing
+
 # Debugging
 
 ## \#define's
