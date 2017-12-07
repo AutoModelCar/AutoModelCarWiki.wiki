@@ -53,7 +53,7 @@ source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/ma
 
       python control.py
 
-
+[Simulation viedo](https://youtu.be/OYGgAVllxXQ)
 <p align="center">
   <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
   Desired trajectory:Green path, Car odometry: red arrows<br>
