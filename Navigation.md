@@ -53,7 +53,7 @@ The controller formula when fx is positive:
        Kp = 4.0
        steering angle = Kp * arctan(fy/(fx*4.0))
 
- When fx is negative the maximum steering angle is used. And sign of steering is defined based on sign of fy. 
+ When fx is negative the maximum steering angle is used, and sign of the steering angle is defined based on sign of fy. 
 
 **Run:** 
 
