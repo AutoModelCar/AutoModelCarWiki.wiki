@@ -41,7 +41,7 @@
 
 <p align="center">
   <b>Load the matrix and find the steering angle</b><br>
-  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/test.png">
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/test_force_field.png">
 </p>
 
 # Navigation using the force matrix 
