@@ -53,7 +53,11 @@ source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/ma
 
       python control.py
 
-[Simulation video](https://youtu.be/OYGgAVllxXQ)
+[Simulation video1](https://youtu.be/OYGgAVllxXQ)
+
+[Simulation video2](https://youtu.be/MnBvLs3xyFE)
+
+[Simulation video3](https://youtu.be/MsKjV596Fak)
 
 <p align="center">
   <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
