@@ -41,7 +41,7 @@
 
 <p align="center">
   <b>Load the "matrixDynamic" and find the steering angle</b><br>
-  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/figure_1-4.png">
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/test_force_field_dynamic.png">
 </p>
 
 # Navigation using the force matrix 
