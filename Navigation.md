@@ -48,6 +48,12 @@
 
 source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/control.py)
 
+The controller formula when fx is positive: 
+
+       Kp = 4.0
+       steering angle = Kp * arctan(fy/(fx*4.0))
+
+ When fx is negative the maximum steering angle is used. And sign of steering is defined based on sign of fy. 
 
 **Run:** 
 
@@ -73,4 +79,9 @@ source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/ma
   <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/smoother20cm.png">
 </p>
 
+<p align="center">
+  <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
+  Desired trajectory:Green path, Car odometry: red arrows<br>
+  <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/backward.png">
+</p>
 
