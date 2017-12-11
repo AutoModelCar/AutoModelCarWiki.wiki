@@ -51,7 +51,7 @@ source code: [control.py](https://github.com/AutoModelCar/catkin_ws_user/blob/ma
 The controller formula when fx is positive: 
 
        Kp = 4.0
-       steering angle = Kp * arctan(fy/(fx*4.0))
+       steering angle = Kp * arctan(fy/(fx*2.5))
 
  When fx is negative the maximum steering angle is used, and sign of the steering angle is defined based on sign of fy. 
 
@@ -66,6 +66,8 @@ The controller formula when fx is positive:
 [Simulation video3](https://youtu.be/MsKjV596Fak)
 
 [Simulation video4](https://youtu.be/8uyneVlWjfE)
+
+[Simulation video5](https://www.youtube.com/watch?v=D5LqBk7yZzs&feature=youtu.be)
 
 <p align="center">
   <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
