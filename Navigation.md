@@ -4,7 +4,7 @@
 
 **Input:** [sample_map_origin_map.txt](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/sample_map_origin_map.txt)
 
-**Output:** [matrix1.npy](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrix1.npy) : forces' matrix in npy format
+**Output:** [matrix1.npy](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrixDynamic_lane1.npy) : forces' matrix in npy format
 
 **Run [make_force_matrixs.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/make_force_matrixs.py):** 
 
