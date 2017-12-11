@@ -59,16 +59,6 @@ The controller formula when fx is positive:
 
       python control.py
 
-[Simulation video1](https://youtu.be/YnfhCAtiITk)
-
-[Simulation video2](https://youtu.be/MnBvLs3xyFE)
-
-[Simulation video3](https://youtu.be/MsKjV596Fak)
-
-[Simulation video4](https://youtu.be/8uyneVlWjfE)
-
-[Simulation video5](https://www.youtube.com/watch?v=D5LqBk7yZzs&feature=youtu.be)
-
 <p align="center">
   <b>Load the "matrixDynamic" and publish the desired steering angle and speed</b><br>
   Desired trajectory:Green path, Car odometry: red arrows<br>
@@ -86,4 +76,15 @@ The controller formula when fx is positive:
   Desired trajectory:Green path, Car odometry: red arrows<br>
   <img src="https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/backward.png">
 </p>
+
+
+[Simulation video1](https://youtu.be/YnfhCAtiITk) Initial position of the car is (0,0).
+
+[Simulation video3:](https://youtu.be/MsKjV596Fak) Moving backward when f_x in car coordinate is negative.
+
+[Simulation video2](https://youtu.be/MnBvLs3xyFE) When the car is on the lane, but rotated 180 degrees, with maximum steering.
+
+[Simulation video4:](https://youtu.be/8uyneVlWjfE) When the car is on the lane, but rotated 180 degrees, without maximum steering.
+
+[Simulation video5:](https://www.youtube.com/watch?v=D5LqBk7yZzs&feature=youtu.be) Lane changing.
 
