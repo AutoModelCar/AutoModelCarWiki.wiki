@@ -6,7 +6,7 @@
 
 **Output:** [matrix1.npy](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrix1.npy) : forces' matrix in npy format
 
-**Run:** 
+**Run [make_force_matrixs.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/make_force_matrixs.py):** 
 
       python make_force_matrixs.py
 
@@ -35,9 +35,9 @@
 # Test example: 
 
 
-**Run:** 
+**Run [plot_desired_steering.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/plot_desired_steering.py):** 
 
-      python path_planning_plot.py
+      python plot_desired_steering.py
 
 <p align="center">
   <b>Load the "matrixDynamic" and find the steering angle</b><br>
