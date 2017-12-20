@@ -6,7 +6,7 @@ After booting the car’s computer, the car will automatically connect to a WiFi
 You can install the control Apps on your Android phone using the APK files you can find at the address below:
 
 
-[APK android_app](https://github.com/AutoModelCar/android_app)
+[APK android_app](https://github.com/AutoModelCar/AutoModelCarWiki/raw/master/car_control.apk)
 
 Currently Android 4.1 or higher is required for installing the apps. After connecting your cell phone to the ROS hotspot, you can connect to the car using the car control app. Fig. 6 shows how to set up the address of the car’s computer  and the default ROS port in the APP:
 
