@@ -77,7 +77,7 @@ Allows the Arduino Board to initialize the I2C device and read the raw data (gyr
 
 Figure 17:  Yaw angle in relation to the car’s body
 
-## Calibrate the yaw angle
+## Calibrate the IMU for correct yaw angle
 
 When your yaw angle continuously drifts while the car is not moving or the angles doesn't match with the real world, then you should calibrate the MPU6050 sensor again.
 
