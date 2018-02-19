@@ -66,3 +66,17 @@ Figure 17:  Yaw angle in relation to the car’s body
 ##  Read the encoder and calculate the revolutions and speed.
 
 Pin D3 reads the encoder pin of the motor. (timer2-frequency:7812 Hz)
+
+## Calibrate the IMU for correct yaw angle
+
+When your yaw angle continuously drifts while the car is not moving or the angles doesn't match with the real world, then you should calibrate the MPU6050 sensor again.
+
+Turn on the lidar and use the `IMU_Zero/IMU_Zero.ino` code to calibrate the IMU again. It takes about 10 minutes. You should update the lines below in the `main.ino` code, and test it again.
+```
+    mpu.setXAccelOffset(-1643);
+    mpu.setYAccelOffset(589);
+    mpu.setZAccelOffset(1333);
+    mpu.setXGyroOffset(418);
+    mpu.setYGyroOffset(-57);
+    mpu.setZGyroOffset(69);
+```
