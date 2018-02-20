@@ -1,10 +1,10 @@
-[Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/)
+[Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/)
 
-## Hint: Last image provides kernel 4.9.13, Ubuntu 16.04, ROS kinetic
+## Hint: Last image provides kernel 4.14, Ubuntu 16.04, ROS kinetic
 
-In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, navigate to /linux-image-for-odroid-xu4-16.04-kinetic
+In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, extract the downloaded archive and navigate to `linux-image-for-odroid-xu4-16.04-kinetic/`
 
-    $ cd linux-image-for-odroid-xu4-ubuntu-kinetic-v1
+    $ cd linux-image-for-odroid-xu4-ubuntu16.04-kinetic
 
 With the command ls /dev/sd* or /dev/mmcblk* you can view all available devices.
 
