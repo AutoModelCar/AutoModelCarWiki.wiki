@@ -1,6 +1,6 @@
 [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/)
 
-## Hint: Last image provides kernel 4.14, Ubuntu 16.04, ROS kinetic
+## Hint: Last image provides kernel 4.14, Ubuntu 16.04, ROS kinetic (compatible with eMMC Revision 0.4)
 
 In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, extract the downloaded archive and navigate to `linux-image-for-odroid-xu4-16.04-kinetic/`
 
