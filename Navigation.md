@@ -1,12 +1,12 @@
 # Navigation based on the trajectory
 
-**package:** [fu_navigation](https://github.com/AutoModelCar/catkin_ws_user/tree/master/src/fu_navigation/src)
+**package:** [fub_navigation](https://github.com/AutoModelCar/catkin_ws_user/tree/master/src/fub_navigation/src)
 
-**Input:** [sample_map_origin_map.txt](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/sample_map_origin_map.txt)
+**Input:** [sample_map_origin_map.txt](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fub_navigation/src/sample_map_origin_map.txt)
 
-**Output:** [matrix1.npy](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/matrixDynamic_lane1.npy) : forces' matrix in npy format
+**Output:** [matrix1.npy](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fub_navigation/src/matrixDynamic_lane1.npy) : forces' matrix in npy format
 
-**Run [make_force_matrixs.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/make_force_matrixs.py):** 
+**Run [make_force_matrixs.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fub_navigation/src/make_force_matrixs.py):** 
 
       python make_force_matrixs.py
 
@@ -42,7 +42,7 @@
 # Test example: 
 
 
-**Run [plot_desired_steering.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fu_navigation/src/plot_desired_steering.py):** 
+**Run [plot_desired_steering.py](https://github.com/AutoModelCar/catkin_ws_user/blob/master/src/fub_navigation/src/plot_desired_steering.py):** 
 
       python plot_desired_steering.py
 
