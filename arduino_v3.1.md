@@ -10,4 +10,6 @@ for example if PathToYourSketchbookLibraries is ../arduino-1.8.2/libraries
     rosrun rosserial_arduino make_libraries.py ../arduino-1.8.2/libraries
 
 
+Or follow the link below: [Arduino IDE Setup for ROS](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
+
     
