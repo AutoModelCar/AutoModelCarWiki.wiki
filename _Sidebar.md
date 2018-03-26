@@ -42,5 +42,8 @@
 * [Flashing the eMMC (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
 * [Patch for Realsense IR/Depth Images (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Patch-for-Realsense-IR-Depth-Images)
 
+# FU-Berlin
+* [Current FU-ModelCars](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Current-FU-ModelCars)
+
 # Open research topics
 * [Topics](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/open-research-topics-for-the-model-car)
