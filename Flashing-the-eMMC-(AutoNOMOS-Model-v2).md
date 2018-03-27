@@ -1,5 +1,5 @@
 
-Use the latest image file from [FU FTP-Server](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v2/).
+Use the latest image file from [FU FTP-Server](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v2/).
 
 In order to get started, and after you plugged in the eMMC card (64 GB, Revision <=0.3) to your computer using the adapter, open your terminal. First, check the device name of the eMMC card (/dev/sdb or /dev/mmcblk0 for example).
 
