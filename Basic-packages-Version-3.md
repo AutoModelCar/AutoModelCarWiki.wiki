@@ -1,4 +1,4 @@
-Please update your [catkin_ws](https://github.com/AutoModelCar/model_car/tree/version-3) and [arduino code](https://github.com/AutoModelCar/arduino_nano_v2/tree/version3) in the model car! (last version 3)
+Please update your [catkin_ws](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/software-packages/v3/kinetic/) and [arduino code](https://github.com/AutoModelCar/arduino_nano_v2/tree/version3) in the model car! (last version 3)
 
 
 
