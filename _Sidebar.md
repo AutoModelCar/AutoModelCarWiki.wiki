@@ -37,7 +37,7 @@
 
 # AutoNOMOS Model v3
 * [Hardware (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v3))
-* [Basic Packages (AutoNOMOS Model v2)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3)
+* [Basic Packages (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3)
 * [Arduino MAIN v3](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-V3)
 * [Flashing the eMMC (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
 * [Patch for Realsense IR/Depth Images (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Patch-for-Realsense-IR-Depth-Images)
