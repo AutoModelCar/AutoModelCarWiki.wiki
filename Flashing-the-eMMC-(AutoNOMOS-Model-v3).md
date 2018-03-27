@@ -1,4 +1,4 @@
-[Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/v3/system-images/)
+[Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3/)
 
 ## Hint: Last image provides kernel 4.14, Ubuntu 16.04, ROS kinetic (compatible with eMMC Revision 0.4)
 
