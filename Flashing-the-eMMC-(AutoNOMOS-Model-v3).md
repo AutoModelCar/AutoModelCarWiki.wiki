@@ -1,8 +1,13 @@
-[Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3/)
+# Flashing the eMMC card
+Download the latest image file: [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3/)
 
-## Hint: Last image provides kernel 4.14, Ubuntu 16.04, ROS kinetic (compatible with eMMC Revision 0.4)
+You may need to install the Ubuntu package `libterm-readkey-perl` to run the flash script:
 
-In order to get started, and after you plugged in the eMMC card using the converter, open your terminal. First, for the installation, extract the downloaded archive and navigate to `linux-image-for-odroid-xu4-16.04-kinetic/`
+    $ sudo apt-get install libterm-readkey-perl
+
+>  **Hint:** Latest image provides kernel 4.14, Ubuntu 16.04 and ROS kinetic (compatible with eMMC Revision 0.4)
+
+In order to get started, and after you plugged in the eMMC card using the SD card adapter, open your terminal. First, for the installation, extract the downloaded archive and navigate to `linux-image-for-odroid-xu4-16.04-kinetic/`
 
     $ cd linux-image-for-odroid-xu4-ubuntu16.04-kinetic
 
@@ -46,26 +51,17 @@ It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethern
 
 # Setup
 
-git clone the [model_car](https://github.com/AutoModelCar/model_car.git) repository in your computer, and run the copy file from model_car folder using ./copy.sh
-
-     $ git clone https://github.com/AutoModelCar/model_car.git
-     $ cd model_car
-     $ git checkout version-3-kinetic
-     $ ./copy.sh
-
-## Hint: In new version you don't need to do this step.
+Update the latest modelcar basic packages. See [Basic packages Version 3](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3) how to do that.
 
 You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
      $ date --set "yyyy-mm-dd hh:mm:ss"
-
-After that, you can run the set file using ./set.sh, make sure to reboot after finished. 
-
-     $ ./set.sh
+     $ /sbin/fake-hwclock
 
 
 # Test
 
 For testing the installation use './autostart.sh', some error messages may appear. Don't worry about them -- if it compiles, it will work. You can use the App to test whether everything works or not.
 
+       $ pkill -f ros
        $ ./autostart.sh
