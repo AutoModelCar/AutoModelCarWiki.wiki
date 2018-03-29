@@ -1,8 +1,4 @@
-Please update your [catkin_ws](https://github.com/AutoModelCar/model_car/tree/version-1/catkin_ws) and [arduino code](https://github.com/AutoModelCar/auto_arduino_nano/tree/master/main) in the model car! (last version 1.1)
-
-
-
-The computer in the model car contains preinstalled packages which can help you to develop your own code. They consist of sensor and actuator nodes. 
+The computer in the model car contains preinstalled packages which can help you to develop your own code. They consist of sensor- and actuator nodes. 
 
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/packages.png)
 
