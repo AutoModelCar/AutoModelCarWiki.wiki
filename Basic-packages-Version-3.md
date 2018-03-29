@@ -1,12 +1,19 @@
-Please update your [catkin_ws](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/software-packages/v3/kinetic/) and [arduino code](https://github.com/AutoModelCar/arduino_nano_v2/tree/version3) in the model car! (last version 3)
-
-
-
-The computer in the model car contains preinstalled packages which can help you to develop your own code. They consist of sensor and actuator nodes. 
+The computer in the model car contains preinstalled packages which can help you to develop your own code. They consist of sensor- and actuator nodes. 
 
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/packages.png)
 
 Figure 1:  Basic ROS Packages preinstalled in the car.
+
+## Updating the packages
+To update to the newest version of the packages, download the debian package from: [modelcar-basic-packages.deb](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/software-packages/v3/kinetic/modelcar-basic-packages.deb)
+
+Copy the file to the model car and install it with:
+
+    $ dpkg -i modelcar-basic-packages.deb
+
+Make sure in the `.bashrc` you are sourcing the correct setup.bash file (any catkin workspace in the /root/ directory has to source it before the first build):
+
+    source /opt/ros/modelcar/catkin_ws/install/setup.bash
 
 The purpose of the packages should be apparent from their names. In the next sections we review each one of them.
 ## ============================================
