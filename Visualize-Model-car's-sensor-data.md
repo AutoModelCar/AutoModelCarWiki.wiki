@@ -8,7 +8,13 @@ Then Connect your computer to the same network as the model car (by default: WiF
 
 Now run [RViz](wiki.ros.org/rviz):
 
+     $ export ROS_IP=192.168.43.175
+     $ export ROS_HOSTNAME=192.168.43.175
      $ export ROS_MASTER_URI=http://192.168.43.102:11311/
      $ rviz
 
+In RViz click on the "Add" Button in the Displays section. In the new appearing window choose the right tab "By topic". There should be all visualizable topics of the model car. For example choose "/app/camera/rgb/image_raw/" and "Image" with "compressed" in the selection field.
+
 ![RViz](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/rviz.jpg)
+
+You can also save your current view as a config file. If you save it under the path `~/.rviz/default.rviz` RViz will load the config by default when started.  Otherwise you have to load it by clicking on "File" -> "Open Config". There is one [default.rviz](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/rviz/default.rviz) we provided for the model car, which you can download and replace it with the `~/.rviz/default.rviz` on your PC.
