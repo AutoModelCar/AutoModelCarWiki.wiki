@@ -31,4 +31,4 @@ assume​ ​ the​ ​ lidar​ ​ is​ ​ on​ ​ the​ ​ rear​ ​
 
 5- Drive forward and stop in front of the car.
 
-6- At the end the XML file is copied to the /odometry/cfg folder. 
+6- At the end the XML file is copied into the [odometry/cfg/](https://github.com/AutoModelCar/model_car/tree/version-3.1-kinetic/catkin_ws/src/odometry/cfg) folder. 
