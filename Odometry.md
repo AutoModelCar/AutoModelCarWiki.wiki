@@ -1,6 +1,4 @@
-* Set the "ROS_MASTER_URI" to the IP of the model car.
-
-   https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines
+* Set the "ROS_MASTER_URI" to the IP of the model car: [wiki](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 
 * Open Rviz
 
