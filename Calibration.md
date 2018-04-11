@@ -29,4 +29,4 @@ assume​ ​ the​ ​ lidar​ ​ is​ ​ on​ ​ the​ ​ rear​ ​
 
 4- Save in XML file
 
-5- Drive forward
+5- Drive forward and stop in front of the car.
