@@ -25,6 +25,5 @@ Follow the link below to use Android App:
 [IMU Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/IMU-Calibration)
 ## Calibrate Steering (Optional)
 [Steering Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Steering-Calibration)
-https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Calibration
 ## Check Odometry
 ## Run your Code
