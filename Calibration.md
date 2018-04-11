@@ -15,7 +15,18 @@ assume​ ​ the​ ​ lidar​ ​ is​ ​ on​ ​ the​ ​ rear​ ​
 
 ![Steering calibration ](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/steering_calibration.png)
 
-# code
-1-calculate the​ ​ angle​ ​ and distance of​ ​ the​ ​ car w.r.t.​ ​ the​ ​ wall​.
 
-2-Calculate​ ​ the​ ​ turning​ ​ radius​ ​ R 
+       t = (d2-d1)/cos((theta1+theta2)/2)
+       phi=(pi-(theta2-theta1))/2
+       r= t.sin(phi)/sin(theta2-theta1)
+
+# code
+1- Calculate the​ ​ angle​ ​ and distance of​ ​ the​ ​ car w.r.t.​ ​ the​ ​ wall​.
+
+2- Drive backward  
+
+3- Calculate​ ​ the​ ​ turning​ ​ radius​ ​ R and Gamma
+
+4- Save in XML file
+
+5- Drive forward
