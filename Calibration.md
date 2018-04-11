@@ -1,5 +1,5 @@
 # Wiki
-Calibrate​ ​ the​ ​ steering​ ​ angle​ ​ of​ ​ the​ ​ car​ ​ (bicycle​ ​ model)​ ​ by​ ​ using​ ​ the​ ​ lidar​ ​ scan​ ​ of​ ​ a ​ ​ wall.
+Calibrate​ ​ the​ ​ steering​ ​ angle​ ​ of​ ​ the​ ​ car​ ​ (bicycle​ ​ model)​​ using​ ​ the​ ​ lidar​ ​ scan​ ​ of​ ​ a ​ ​ wall.
 
 # Run
 
