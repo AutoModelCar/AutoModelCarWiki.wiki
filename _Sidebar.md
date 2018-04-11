@@ -3,7 +3,6 @@
 * [Android App](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
 * [Autostart](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Autostart)
 * [Bag file Samples](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/bagfilesamples)
-* [Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Calibration)
 * [Compile ROS Packages](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Compile-ROS-Packages)
 * [Compile Arduino from Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
 * [Connect to the Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Connect-to-the-Odroid)
@@ -12,6 +11,7 @@
 * [Multiple Machines](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 * [Navigation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Navigation)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
+* [steering Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Calibration)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 * [Web Control Center](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/web-control-center)
 
