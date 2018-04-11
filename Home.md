@@ -17,5 +17,5 @@ On the navigation bar at the right, you find general as well as specific informa
 ## [Check the car using Android App](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
 ## [Calibrate IMU (Optional)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/IMU-Calibration)
 ## [Calibrate Steering (Optional)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Steering-Calibration)
-## Check Odometry
+## [Check Odometry](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Odometry)
 ## Run your Code
