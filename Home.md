@@ -14,7 +14,17 @@ On the navigation bar at the right, you find general as well as specific informa
 # How to use the car?
 ## Check the battery
 ## Check the car using web interface
-## Calibrate IMU
-## Calibrate Steering
+Follow the link below to use web control center:
+
+[Web Control Center Wiki](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/web-control-center)
+
+## Check the car using Android App
+Follow the link below to use Android App:
+[Android-APP](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
+## Calibrate IMU (Optional)
+[IMU Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/IMU-Calibration)
+## Calibrate Steering (Optional)
+[Steering Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Steering-Calibration)
+https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Calibration
 ## Check Odometry
 ## Run your Code
