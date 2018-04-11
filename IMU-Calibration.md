@@ -1,10 +1,15 @@
 
 # IMU calibration steps
+## Program [IMU_Zero](https://github.com/AutoModelCar/auto_arduino_nano/tree/version-3-rosserial/IMU_Zero) library on Arduino
+### From your computer
+You can program the arduino from your computer following steps below:
 * Turn off the car, disconnect the odroid power cable
 * Connect the ardunio usb to your computer
 * Open serial port "sudo chmod 777 /dev/ttyUSB0"
 * Compile [IMU_Zero](https://github.com/AutoModelCar/auto_arduino_nano/tree/version-3-rosserial/IMU_Zero) library and program it on the ardunio
-
+### From Odroid
+Copy hex file to the odroid and program the code from odroid. [upload-hex-file-from-odroid-to-arduino](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
+## Read Arduino Output
 * Turn on the car, run the [rplidar.launch](https://github.com/AutoModelCar/model_car/blob/version-3-kinetic/catkin_ws/src/rplidar_ros/launch/rplidar.launch) node:
 
        pkill ros
@@ -16,6 +21,7 @@
 
 * Wait 5 minutes and read the results.
 
+## Update main.ino
 * Update your main.ino source based on the the numbers
 
       // supply your own gyro offsets here, scaled for min sensitivity
@@ -26,7 +32,6 @@
       mpu.setYGyroOffset(-57);
       mpu.setZGyroOffset(69);
 
-* Turn off the car, disconnect the odroid power cable.
 * Compile again the main.ino and program it to the arduino
 
 # Show output of arduino
