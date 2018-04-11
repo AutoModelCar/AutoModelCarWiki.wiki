@@ -13,7 +13,7 @@
 * [Navigation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Navigation)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
-
+* [Web Control Center](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/web-control-center)
 
 # Community Packages
 * [FU line detection](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/FU-line-detection)
