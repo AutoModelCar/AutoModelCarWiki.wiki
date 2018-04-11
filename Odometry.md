@@ -12,8 +12,9 @@
 
    Command lines for **version 3.1**:
 
-    rostopic pub /manual_control/speed std_msgs/Int16 "data: 0"
-    rostopic pub /steering std_msgs/UInt8 "data: 0"
+      rostopic pub /steering std_msgs/UInt8 "data: 0" 
+      rostopic pub /manual_control/speed std_msgs/Int16 "data: 100"
+
 
 
 
