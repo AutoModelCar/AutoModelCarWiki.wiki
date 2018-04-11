@@ -12,7 +12,7 @@
 * [Multiple Machines](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 * [Navigation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Navigation)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
-* [steering Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Calibration)
+* [steering Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Steering-Calibration)
 * [Visualize Model car's sensor data](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Visualize-Model-car's-sensor-data)
 * [Web Control Center](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/web-control-center)
 
