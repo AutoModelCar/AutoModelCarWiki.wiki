@@ -11,7 +11,7 @@ Figure 1: AutoNOMOS Model
 
 On the navigation bar at the right, you find general as well as specific information for each version of our model car.
 
-# How to use the car?
+# Quick Start
 ## Check the battery
 ## [Check the car using web interface](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/web-control-center)
 ## [Check the car using Android App](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Android-APP)
