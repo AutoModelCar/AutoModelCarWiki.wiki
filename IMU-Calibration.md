@@ -1,5 +1,5 @@
 
-
+# IMU calibration steps
 * Turn off the car, disconnect the odroid power cable
 * Connect the ardunio usb to your computer
 * Open serial port "sudo chmod 777 /dev/ttyUSB0"
@@ -28,3 +28,18 @@
 
 * Turn off the car, disconnect the odroid power cable.
 * Compile again the main.ino and program it to the arduino
+
+# Show output of arduino
+You can use the terminal program **minicom** to see the output of the arduino board in the odroid terminal window. It should be installed by default. Setup the correct serial port and baud rate first:
+
+```
+minicom -s
+```
+Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. In the 'Screen and keyboard' section you may set the 'Add carriage return' option to `Yes`. In the main menu select 'Save setup as dfl' and 'Exit from Minicom' to close minicom.
+
+Open minicom again without the setup flag:
+
+```
+minicom
+```
+Now you can see the output of the running arduino program. To close the program press Ctrl+A, then Z to open the menu and Q (when pressing X here the configuration will be reset).
