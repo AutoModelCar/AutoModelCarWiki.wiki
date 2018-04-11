@@ -10,16 +10,29 @@ You can program the arduino from your computer following steps below:
 ### From Odroid
 Copy hex file to the odroid and program the code from odroid. [upload-hex-file-from-odroid-to-arduino](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
 ## Read Arduino Output
-* Turn on the car, run the [rplidar.launch](https://github.com/AutoModelCar/model_car/blob/version-3-kinetic/catkin_ws/src/rplidar_ros/launch/rplidar.launch) node:
+### Rplidar
+Turn on the car, run the [rplidar.launch](https://github.com/AutoModelCar/model_car/blob/version-3-kinetic/catkin_ws/src/rplidar_ros/launch/rplidar.launch) node:
 
        pkill ros
        roslaunch rplidar_ros rplidar.launch
 
-* Using "minicom" to see the output of the program.
-       
-      minicom -s 
 
-* Wait 5 minutes and read the results.
+### Show output of arduino
+You can use the terminal program **minicom** to see the output of the arduino board in the odroid terminal window. It should be installed by default. Setup the correct serial port and baud rate first:
+
+```
+minicom -s
+```
+Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. In the 'Screen and keyboard' section you may set the 'Add carriage return' option to `Yes`. In the main menu select 'Save setup as dfl' and 'Exit from Minicom' to close minicom.
+
+Open minicom again without the setup flag:
+
+```
+minicom
+```
+Now you can see the output of the running arduino program. To close the program press Ctrl+A, then Z to open the menu and Q (when pressing X here the configuration will be reset).
+
+**Hint: Wait 3 minutes and read the results.**
 
 ## Update main.ino
 * Update your main.ino source based on the the numbers
@@ -34,17 +47,3 @@ Copy hex file to the odroid and program the code from odroid. [upload-hex-file-f
 
 * Compile again the main.ino and program it to the arduino
 
-# Show output of arduino
-You can use the terminal program **minicom** to see the output of the arduino board in the odroid terminal window. It should be installed by default. Setup the correct serial port and baud rate first:
-
-```
-minicom -s
-```
-Then select 'Serial port setup'. Change 'Serial Device' to `/dev/ttyArduino` and 'Bps/Par/Bits' to `115200 8N1 ` (for main.ino) or `9600 8N1` (for initial IMU calibration with IMU_Zero.ino). After that press Enter to go back to main menu. In the 'Screen and keyboard' section you may set the 'Add carriage return' option to `Yes`. In the main menu select 'Save setup as dfl' and 'Exit from Minicom' to close minicom.
-
-Open minicom again without the setup flag:
-
-```
-minicom
-```
-Now you can see the output of the running arduino program. To close the program press Ctrl+A, then Z to open the menu and Q (when pressing X here the configuration will be reset).
