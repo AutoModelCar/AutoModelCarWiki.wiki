@@ -8,6 +8,7 @@
 * [Connect to the Odroid](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Connect-to-the-Odroid)
 * [Cross compile](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Cross-compile)
 * [Install ROS indigo](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Install-ROS-indigo)
+* [IMU Calibration](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/IMU-Calibration)
 * [Multiple Machines](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/MultipleMachines)
 * [Navigation](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Navigation)
 * [Network](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Network)
