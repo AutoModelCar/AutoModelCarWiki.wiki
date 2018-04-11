@@ -10,3 +10,11 @@ Figure 1: AutoNOMOS Model
 # Overview
 
 On the navigation bar at the right, you find general as well as specific information for each version of our model car.
+
+# How to use the car?
+## Check the battery
+## Check the car using web interface
+## Calibrate IMU
+## Calibrate Steering
+## Check Odometry
+## Run your Code
