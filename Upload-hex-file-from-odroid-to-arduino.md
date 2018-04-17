@@ -1,7 +1,7 @@
 # Installation process:
 Download arduino IDE  [**Linux ARM**](https://www.arduino.cc/en/main/software). Unzip the folder. Copy the folder to odroid.
 
-      scp -r arduino-1.8.3 root@192.168.1.199:./
+      scp -r arduino-1.8.5 root@192.168.1.199:./
 
 Connect to the odroid and install it:
 
@@ -22,6 +22,8 @@ Checkout based on your car version. For example for model car version three:
       git checkout version-3
 
 You can download auto_arduino_nano Folder as well, just select the desired **branch** from left side, and click on the **download ZIP** from right side.
+
+Add Libraries to arduino-1.8.5/libraries
 
 Open the arduino IDE. Make the hex file of main code from your computer using Arduino IDE. 
 * Sketch-> verfiy/compile
