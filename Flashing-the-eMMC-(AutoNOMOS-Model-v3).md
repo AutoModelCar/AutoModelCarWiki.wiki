@@ -1,6 +1,8 @@
 # Flashing the eMMC card
 Download the latest image file: [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3/)
 
+Make sure the size of the eMMC card is at least 16GB.
+
 You may need to install the Ubuntu package `libterm-readkey-perl` to run the flash script:
 
     $ sudo apt-get install libterm-readkey-perl
@@ -22,7 +24,7 @@ For installation use:
     $ sudo ./install.pl /dev/[X]
 
 Be careful, during the installation one step is going to format partitions, which may erase unwanted data. Just make sure you are sure of the steps you choose. The countdown showing up later will still give you enough time to cancel, if needed. 
-During the installation you will be asked to specify which configuration will be used. You should go ahead and choose your name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the SD card.
+During the installation you will be asked to specify which configuration will be used. You should go ahead and choose a name from the list. You can go through the default configurations, or choose your own name, password, etc. (make sure to remember them, you will need them later on). Now you are done and you can remove the eMMC card.
 
 <!-- ## Alternative ISO file
 
