@@ -9,6 +9,8 @@ You can program the arduino from your computer following steps below:
 * Compile [IMU_Zero](https://github.com/AutoModelCar/auto_arduino_nano/tree/version-3-rosserial/IMU_Zero) library and program it on the ardunio
 ### From Odroid
 Copy hex file to the odroid and program the code from odroid. [upload-hex-file-from-odroid-to-arduino](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/upload-hex-file-from-odroid-to-arduino)
+
+        /opt/arduino-1.8.5/hardware/tools/avr/bin/avrdude -C/opt/arduino-1.8.5/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/IMU_Zero.ino.eightanaloginputs.hex:i
 ## Read Arduino Output
 ### Rplidar
 Turn on the car, run the [rplidar.launch](https://github.com/AutoModelCar/model_car/blob/version-3-kinetic/catkin_ws/src/rplidar_ros/launch/rplidar.launch) node:
