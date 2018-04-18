@@ -45,7 +45,7 @@ mpu.setXGyroOffset(39);
 mpu.setYGyroOffset(3);
 mpu.setZGyroOffset(29);
 ```
-## 192.168.43.132
+## 192.168.43.102
 ```
 mpu.setXAccelOffset(-29);
 mpu.setYAccelOffset(269);
