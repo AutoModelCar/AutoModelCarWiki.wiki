@@ -26,15 +26,15 @@ mpu.setZGyroOffset(42);
 
 ## 192.168.43.151
 ```
-[-1651,-1650] --> [-1,14]  [179,180] --> [-18,1]   [1349,1350] --> [16373,16397]   [53,54] --> [0,2]       [-74,-73] --> [-1]
+[-2449,-2448] --> [-16,2]  [1723,1724] --> [-12,3] [1725,1726] --> [16379,16399]   [27,28] --> [-3,2]      [-34,-33] --> [0,3]     [37,38] --> [0,3]
 ```
 ```
-mpu.setXAccelOffset(-1651);
-mpu.setYAccelOffset(179);
-mpu.setZAccelOffset(-18);
-mpu.setXGyroOffset(1349);
-mpu.setYGyroOffset(53);
-mpu.setZGyroOffset(-74);
+mpu.setXAccelOffset(-2449);
+mpu.setYAccelOffset(1723);
+mpu.setZAccelOffset(1725);
+mpu.setXGyroOffset(27);
+mpu.setYGyroOffset(-34);
+mpu.setZGyroOffset(37);
 ```
 ## 192.168.43.125
 ```
@@ -59,20 +59,4 @@ mpu.setZAccelOffset(1611);
 mpu.setXGyroOffset(13);
 mpu.setYGyroOffset(21);
 mpu.setZGyroOffset(33);
-```
-
-## 192.168.43.7
-
-```
-[-931,-930] --> [-5,12]    [845,846] --> [-8,8]    [1827,1828] --> [16366,16387]   [60,61] --> [-1,2]      [-68,-67] --> [0,2]     [50,51] --> [0,1]
-
-```
-
-```
-mpu.setXAccelOffset(-931);
-mpu.setYAccelOffset(845);
-mpu.setZAccelOffset(1827);
-mpu.setXGyroOffset(60);
-mpu.setYGyroOffset(-68);
-mpu.setZGyroOffset(50);
 ```
