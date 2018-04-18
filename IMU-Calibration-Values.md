@@ -60,3 +60,19 @@ mpu.setXGyroOffset(13);
 mpu.setYGyroOffset(21);
 mpu.setZGyroOffset(33);
 ```
+
+## 192.168.43.7
+
+```
+[-931,-930] --> [-5,12]    [845,846] --> [-8,8]    [1827,1828] --> [16366,16387]   [60,61] --> [-1,2]      [-68,-67] --> [0,2]     [50,51] --> [0,1]
+
+```
+
+```
+mpu.setXAccelOffset(-931);
+mpu.setYAccelOffset(845);
+mpu.setZAccelOffset(1827);
+mpu.setXGyroOffset(60);
+mpu.setYGyroOffset(-68);
+mpu.setZGyroOffset(50);
+```
