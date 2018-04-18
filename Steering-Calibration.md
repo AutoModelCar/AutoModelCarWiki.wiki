@@ -20,6 +20,8 @@ The Script ​ sets​ ​ a ​ ​ steering​ ​ value​ ​ (0°,​ ​ 3
 
 [Test Viedo](https://youtu.be/dSt63m4CQ6c)
 
+**Hint**: when the car drives, it should not drive more than a quarter of a circle. If it drives more than a quarter of a circle, modify the code and reduce the speed to 100. 
+
 # Equations 
 Calculate​ ​ the​ ​ turning​ ​ radius​ ​ R ​ ​ with​ ​ respect​ ​ to​ ​ the​ ​ center​ ​ of​ ​ the​ ​ rear​ ​ axle​ ​ (for​ ​ simplicity
 assume​ ​ the​ ​ lidar​ ​ is​ ​ on​ ​ the​ ​ rear​ ​ axle​ ​ center).
