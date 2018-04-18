@@ -36,3 +36,21 @@ mpu.setXGyroOffset(1349);
 mpu.setYGyroOffset(53);
 mpu.setZGyroOffset(-74);
 ```
+## 192.168.43.125
+```
+mpu.setXAccelOffset(-29);
+mpu.setYAccelOffset(269);
+mpu.setZAccelOffset(2181);
+mpu.setXGyroOffset(39);
+mpu.setYGyroOffset(3);
+mpu.setZGyroOffset(29);
+```
+## 192.168.43.132
+```
+mpu.setXAccelOffset(-29);
+mpu.setYAccelOffset(269);
+mpu.setZAccelOffset(2181);
+mpu.setXGyroOffset(39);
+mpu.setYGyroOffset(3);
+mpu.setZGyroOffset(29);
+```
