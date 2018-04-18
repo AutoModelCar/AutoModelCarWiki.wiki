@@ -46,11 +46,17 @@ mpu.setYGyroOffset(3);
 mpu.setZGyroOffset(29);
 ```
 ## 192.168.43.102
+
 ```
-mpu.setXAccelOffset(-29);
-mpu.setYAccelOffset(269);
-mpu.setZAccelOffset(2181);
-mpu.setXGyroOffset(39);
-mpu.setYGyroOffset(3);
-mpu.setZGyroOffset(29);
+[951,952] --> [-11,5]      [1399,1400] --> [-10,6] [1611,1612] --> [16368,16387]   [13,14] --> [-2,1]      [21,21] --> [0,1]       [33,34] --> [-1,2]
+```
+
+
+```
+mpu.setXAccelOffset(951);
+mpu.setYAccelOffset(1399);
+mpu.setZAccelOffset(1611);
+mpu.setXGyroOffset(13);
+mpu.setYGyroOffset(21);
+mpu.setZGyroOffset(33);
 ```
