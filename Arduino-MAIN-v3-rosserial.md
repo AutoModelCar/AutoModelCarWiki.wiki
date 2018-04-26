@@ -12,7 +12,7 @@ Then Download external libraries and codes for the model car from link below:
 
 Copy the  (MPU6050, Adafruit_NeoPixel, I2Cdev, Rosserial_Arduino_Library) libraries to the arduino-1.6.9/libraries folder.
 
-[version 1.6.9](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous)
+[version 1.8.5](https://www.arduino.cc/en/Main/Software)
 
 # hints: 
 * Turn on the car. 
