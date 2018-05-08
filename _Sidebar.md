@@ -48,7 +48,7 @@
 
 
 # AutoNOMOS Model v3.1
-* [Hardware (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v3))
+* [Hardware (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v3.1))
 * [Basic Packages (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Model-v3.1))
 * [Arduino MAIN v3 rosserial](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v3-rosserial/)
 * [Flashing the eMMC (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
