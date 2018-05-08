@@ -53,7 +53,7 @@ Start a rplidarNode and view the scan result in using “rostopic echo scan”.
 ## ============================================
 ## Rosserial
 
-Rosserial provides the communication with the Arduino board. It handles publishing and subscribing to messages from the Arduino.
+Rosserial provides the communication with the Arduino board. It handles publishing and subscribing to messages from the Arduino. Rosserial is meant to be used together with the **version-3-rosserial** branch of the arduino nano software.
 
 ### LED Commands
      
