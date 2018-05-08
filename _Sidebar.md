@@ -46,6 +46,14 @@
 * [Flashing the eMMC (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
 * [Patch for Realsense IR/Depth Images (AutoNOMOS Model v3)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Patch-for-Realsense-IR-Depth-Images)
 
+
+# AutoNOMOS Model v3.1
+* [Hardware (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Hardware-(AutoNOMOS-Model-v3))
+* [Basic Packages (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3)
+* [Arduino MAIN v3 rosserial](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Arduino-MAIN-v3-rosserial/)
+* [Flashing the eMMC (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Flashing-the-eMMC-(AutoNOMOS-Model-v3))
+* [Patch for Realsense IR/Depth Images (AutoNOMOS Model v3.1)](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Patch-for-Realsense-IR-Depth-Images)
+
 # FU-Berlin
 * [Current FU-ModelCars](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Current-FU-ModelCars)
 
