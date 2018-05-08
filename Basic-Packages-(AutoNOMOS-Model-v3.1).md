@@ -83,15 +83,15 @@ Rosserial provides the communication with the Arduino board. It handles publishi
 
 ### Launch File Examples
 
-$ roslaunch manual_constrol rosserial.launch
-$ rostopic pub -r 1 /steering std_msgs/UInt8  '{data: 30}'
-$ rostopic pub -r 1 /manual_control/speed    std_msgs/Int16  '{data: 500}'
-$ rostopic pub -r 1 /led   std_msgs/String '{data: Lle}'
-$ rostopic echo /yaw
-$ rostopic echo /roll
-$ rostopic echo /pitch
-$ rostopic echo /twist
-$ rostopic echo /steering_angle
+    $ roslaunch manual_constrol rosserial.launch
+    $ rostopic pub -r 1 /steering std_msgs/UInt8  '{data: 30}'
+    $ rostopic pub -r 1 /manual_control/speed    std_msgs/Int16  '{data: 500}'
+    $ rostopic pub -r 1 /led   std_msgs/String '{data: Lle}'
+    $ rostopic echo /yaw
+    $ rostopic echo /roll
+    $ rostopic echo /pitch
+    $ rostopic echo /twist
+    $ rostopic echo /steering_angle
 
 ## ============================================
 ## [usb_cam](http://wiki.ros.org/usb_cam)
