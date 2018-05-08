@@ -49,80 +49,48 @@ Once you have changed the USB port remap, you can change the launch file with th
 Start a rplidarNode and view the scan result in using “rostopic echo scan”.
     
     $ roslaunch rplidar_ros rplidar.launch
+
 ## ============================================
-## Serial
+## Rosserial
 
-Serial is a cross-platform, simple to use library for using serial ports on computers. This library provides a C++, object oriented interface for interacting with RS-232 like devices on Linux and Windows.
-## ============================================
-## send_steering_light_speed
+Rosserial provides the communication with the Arduino board. It handles publishing and subscribing to messages from the Arduino.
 
-send_steering_light_speed Node sends desired steering angle and light and speed commands through serial port to Arduino. It reads the desired steering angle in integer and convert to string message.
-
-It sends also specified strings through the serial port to the Arduino board in order to turn the lights on/off.
+### LED Commands
      
      string    Light
      ____________________________________________
-     le        Blinking yellow left
-     ri        Blinking yellow right
-     stop      Turn on the three red tail lights (braking)
-     pa        Turn on the two red back lights, and two white front lights
-     ta        Turn on the two red back lights, and two white front lights
-     re        Turn on the white lights at the back for going backwards.
-     fr        Turn on the two white headlights for driving at night
-     diL       Turnoff the lights
+     Lle        Blinking yellow left
+     Lri        Blinking yellow right
+     Lstop      Turn on the three red tail lights (braking)
+     Lpa        Turn on the two red back lights, and two white front lights
+     Lta        Turn on the two red back lights, and two white front lights
+     Lre        Turn on the white lights at the back for going backwards.
+     Lfr        Turn on the two white headlights for driving at night
+     LdiL       Turnoff the lights
  
 
 ### Subscribed Topics
-     manual_control/steering   (std_msgs/Int16)    .
-     manual_control/lights     (std_msgs/String)
+     /steering                 (std_msgs/UInt8)    .
+     /led                      (std_msgs/String)
      manual_control/speed      (std_msgs/Int16)
-     manual_control/stop_start (std_msgs/Int16)
-
-### Parameters
-
-    serial_port (string,default: /dev/ttyArduino)        serial port name used in your system.
-    serial_baudrate (int, default: 115200)            serial port baud rate.
-
-### Device Settings
-
-Once you have changed the USB port remap, you can change the launch file about the serial_port value and baud rate.
-       <param name="servo_serial_port" value="/dev/ttyArduino" />
-       <param name="servo_baud_rate" value="115200" />
-
-### Launch File Examples
-
-Start a steering node and change the car’s steering angle.
-
-        $ roslaunch send_steering_light_speed servo_light_odroid.launch
-        $ rostopic pub -r 1 /manual_control/steering std_msgs/Int16  '{data: 90}'
-        $ rostopic pub -r 1 /manual_control/speed    std_msgs/Int16  '{data: 500}'
-        $ rostopic pub -r 1 /manual_control/lights   std_msgs/String '{data: le}'
-
-resolution of servo motor=?!
-resolution of speed motor=?
-## ============================================
-## head_twist_revolutions
-
-This node used to read the yaw angle, delta_time between ticks of encoder, encoder counters through the serial port from Arduino and publish yaw angle, motor speed (rad/s) and motor revolutions.
 
 ### Published Topics
-     model_car/yaw         (std_msgs/Float32)
-     model_car/revolutions (std_msgs/Float32)
-     model_car/twist       (geometry_msgs/Twist)
-
-### Parameters
-
-     serial_port (string,default: /dev/ttyArduino)
-     serial_baudrate (int, default: 115200)
+     /yaw         (std_msgs/Float32)
+     /roll        (std_msgs/Float32)
+     /pitch       (std_msgs/Float32)
+     /twist       (geometry_msgs/Twist)
 
 ### Launch File Examples
 
-Start a head_twist_revolutions node and subscribe to the yaw angle,twist,revolutions of the model car.
+        $ roslaunch manual_constrol rosserial.launch
+        $ rostopic pub -r 1 /steering std_msgs/UInt8  '{data: 30}'
+        $ rostopic pub -r 1 /manual_control/speed    std_msgs/Int16  '{data: 500}'
+        $ rostopic pub -r 1 /led   std_msgs/String '{data: Lle}'
+        $ rostopic echo /yaw
+        $ rostopic echo /roll
+        $ rostopic echo /pitch
+        $ rostopic echo /twist
 
-       $ roslaunch head_twist_revolutions head_twist_revolutions_odroid.launch
-       $ rostopic echo /model_car/yaw
-       $ rostopic echo /model_car/twist
-       $ rostopic echo /model_car/revolutions
 ## ============================================
 ## [usb_cam](http://wiki.ros.org/usb_cam)
 
