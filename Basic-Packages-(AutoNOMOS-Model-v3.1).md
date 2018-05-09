@@ -141,3 +141,13 @@ make sure there is not any nodelet with the same name running on the odroid, to 
        
       $ pkill nodelet
       $ pkill rosmaster
+
+## ============================================
+## map_publisher
+
+This package contains launch files for using ROS' map publisher. It contains a map of our lab and should be adjusted to your map. The launch file tells the map publisher which .yaml file to use. A example .yaml file can be found inside the map folder. You can adjust this .yaml file and add your map.
+
+## ============================================
+## web_server
+
+The web_server provides a web control center for inspecting, subscribing and publishing to the robot. Its documentation can be found [here](https://github.com/AutoModelCar/web-control-center/blob/master/README.md).
