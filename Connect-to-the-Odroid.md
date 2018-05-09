@@ -1,6 +1,6 @@
 # Booting the mainboard
 
-After the battery has been installed in the vehicle, pressing the green button for three seconds powers up the electronics.  We have installed the Ubuntu 14.04 Linux distribution in the Odroid’s solid-state memory. It boots in about ten seconds. The red button disconnects power.
+After the battery has been installed in the vehicle, press the power button to start the car.  We have installed the Ubuntu 16.04 Linux distribution in the Odroid’s solid-state memory. It boots in about ten seconds. Press the button again to shut down the car.
 
 To start programming the car you need to connect to the car’s computer using Ethernet. Then you can use the ROS framework to program the car. 
 
