@@ -6,7 +6,7 @@ To start programming the car you need to connect to the car’s computer using E
 
 ## How to connect to the car’s computer using Ethernet
 
-We are assuming that your computer is running Ubuntu 14.04. Define a new DHCP connection on your computer. In Ubuntu 14.04, you can add a new Ethernet connection and define the settings, as shown in the pictures below for DHCP:
+We are assuming that your computer is running Ubuntu 16.04. Define a new DHCP connection on your computer. In Ubuntu 16.04, you can add a new Ethernet connection and define the settings, as shown in the pictures below for DHCP:
 
 ![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/ethernetcon.png)
 
