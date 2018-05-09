@@ -72,7 +72,7 @@ Rosserial provides the communication with the Arduino board. It handles publishi
 ### Subscribed Topics
      /steering                 (std_msgs/UInt8)    .
      /led                      (std_msgs/String)
-     manual_control/speed      (std_msgs/Int16)
+     /speed                    (std_msgs/Int16)
 
 ### Published Topics
      /yaw             (std_msgs/Float32)
