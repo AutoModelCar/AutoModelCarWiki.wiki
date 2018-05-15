@@ -49,3 +49,4 @@ Now you can see the output of the running arduino program. To close the program 
 
 * Compile again the main.ino and program it to the arduino
 
+        /opt/arduino-1.8.5/hardware/tools/avr/bin/avrdude -C/opt/arduino-1.8.5/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyArduino -b57600 -D -Uflash:w:/root/main.ino.eightanaloginputs.hex:i
