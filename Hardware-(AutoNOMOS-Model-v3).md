@@ -12,7 +12,7 @@ Electronics and sensors are arranged in one layer. Fig 1 shows the sensor layer.
 
 The car has 2 LED stripes (WS2812b) for simulating the head and tail lights, as well as blinkers and break lights. Fig. 2 shows the main connections between the different electronic modules. The brushless motor,servo motor, MPU6050, plus the LED stripes are connected to an Arduino Nano. The MPU6050, provides measurements from accelerometers and gyroscopes, that can be used to complement the odometry and also to measure the vehicle’s rotation. The MPU6050 is controlled by an Arduino Nano board through the I2C pin. The Arduino Nano board is connected to the Odroid by USB.
 
-![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/diagramv3_1.png)
+![](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/v3/diagramv.png)
 
 Figure 2: Electronic Modules and interconnections
 
