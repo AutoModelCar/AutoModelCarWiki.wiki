@@ -5,7 +5,7 @@ The computer in the model car contains preinstalled packages which can help you 
 Figure 1:  Basic ROS Packages preinstalled in the car.
 
 ## Updating the packages
-To update to the newest version of the packages, download the debian package from: [modelcar-basic-packages.deb](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/software-packages/v3/kinetic/modelcar-basic-packages.deb)
+To update to the newest version of the packages, download the debian package from: [modelcar-basic-packages.deb](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/software-packages/v3/kinetic/)
 
 Copy the file to the model car and install it with:
 
