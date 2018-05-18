@@ -116,7 +116,8 @@ You should use camera_calibration package of ROS to calibrate the camera for fur
 
 Start usb_cam node to publish the image_raw topic.
     
-     $ roslaunch usb_cam usb_cam-test.launch
+     $ roslaunch manual_control fish_eye_camera.launch
+
 
 ### Hints:
 to use the usb_cam , 
@@ -137,7 +138,7 @@ This package contains launch files for using the Intel RealSense camera device.
 ### Launch File Examples
 Start realsense_sr300 node to start the intel sr300 camera.
 
-      $ roslaunch realsense_camera sr300_nodelet_rgbd_app.launch
+      $ roslaunch manual_control sr300.launch.launch
 
 make sure there is not any nodelet with the same name running on the odroid, to stop the nodelet you can find the id of nodelet using "pgrep nodelet" and then kill it "pkill nodelet" in the model car. 
        
