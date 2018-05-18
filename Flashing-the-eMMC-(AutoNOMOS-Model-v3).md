@@ -53,7 +53,7 @@ It is time to set the ssh, with 'ssh root@192.168.1.199 '(or your choosen Ethern
 
 # Setup
 
-Update the latest modelcar basic packages. See [Basic packages Version 3](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-packages-Version-3) how to do that.
+Update the latest modelcar basic packages. See [Basic packages Version 3.1](https://github.com/AutoModelCar/AutoModelCarWiki/wiki/Basic-Packages-(AutoNOMOS-Model-v3.1)) how to do that.
 
 You may need to update you date-settings with ' date –set ''[year]-[month]-[day] [hour]:[minute]:[second]''  '
 
