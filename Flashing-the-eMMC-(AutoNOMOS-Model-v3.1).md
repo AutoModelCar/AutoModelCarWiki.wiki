@@ -1,5 +1,5 @@
 # Flashing the eMMC card
-Download the latest image file: [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3/)
+Download the latest image file: [Image File](ftp://ftp.imp.fu-berlin.de/pub/autonomos/data/modelcar/system-images/v3.1/)
 
 Make sure the size of the eMMC card is at least 16GB.
 
