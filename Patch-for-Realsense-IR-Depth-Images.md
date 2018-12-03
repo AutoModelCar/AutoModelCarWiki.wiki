@@ -7,3 +7,23 @@ scp uvcvideo.ko root@192.168.1.199:/lib/modules/4.9.13/kernel/drivers/media/usb/
 3. Restart the car
 
 After that you should be able to see the IR and Depth images in RViz.
+
+# Updating Realsense (lib and ROS node)
+
+```
+apt update
+apt upgrade
+cd /opt/librealsense
+git clean -fdx
+git checkout v2.17.0
+./scripts/patch-realsense-ubuntu-odroid-xu4-4.14.sh
+rm -rf build
+mkdir build
+cd build
+cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=false -DCMAKE_BUILD_TYPE=Release
+make uninstall && make clean && make && make install
+cd /opt/model_car/catkin_ws/src/realsense
+git clean -fdx
+git checkout 2.1.1
+catkin build
+```
