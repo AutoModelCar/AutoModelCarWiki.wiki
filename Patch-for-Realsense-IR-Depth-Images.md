@@ -11,19 +11,33 @@ After that you should be able to see the IR and Depth images in RViz.
 # Updating Realsense (lib and ROS node)
 
 ```
+pkill ros
 apt update
-apt upgrade
+apt upgrade -y
+reboot
+
+pkill ros
 cd /opt/librealsense
 git clean -fdx
+git fetch
 git checkout v2.17.0
 ./scripts/patch-realsense-ubuntu-odroid-xu4-4.14.sh
 rm -rf build
 mkdir build
 cd build
 cmake ../ -DBUILD_EXAMPLES=true -DBUILD_GRAPHICAL_EXAMPLES=false -DCMAKE_BUILD_TYPE=Release
-make uninstall && make clean && make && make install
-cd /opt/model_car/catkin_ws/src/realsense
-git clean -fdx
-git checkout 2.1.1
-catkin build
+make uninstall && make clean && make -j1 && make install
+
+rm -rf /opt/model_car/catkin_ws/src/realsense
+mkdir -p /opt/realsense-ros/src/
+cd /opt/realsense-ros/src/
+git clone https://github.com/intel-ros/realsense
+cd realsense
+wget https://patch-diff.githubusercontent.com/raw/intel-ros/realsense/pull/523.patch
+git config user.name "xyz"
+git config user.email "xyz@xyz.xyz"
+git am 523.patch
+cd ../../
+catkin config --cmake-args "-DCMAKE_BUILD_TYPE=Release"
+catkin build -j2
 ```
