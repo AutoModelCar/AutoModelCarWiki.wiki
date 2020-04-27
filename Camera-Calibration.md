@@ -7,8 +7,9 @@ Objective: In this exercise you will code a program to read white points in the 
 
 Using white tape add six marks on the floor and fix the car position in the field. You should choose the distance between the marks. Locate the marks in a symmetrical way in order to get the real world coordinates easily (see fig 1.)
 
+![calib1](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/camera_calibration1.jpg)
 
-    Fig 1. Field.
+Fig 1. Field.
 
 2. Gray image (1 Points):
 Take a look at the code of “py_image_processing” in https://github.com/richrdcm/catkin_ws_user/tree/master/src/py_image_processing . Using cv_bridge library obtain the RGB image from the camera and transform it to gray. Publish your image. (see fig. 2)
@@ -16,6 +17,8 @@ Take a look at the code of “py_image_processing” in https://github.com/richr
 3. Black and white image (1 Points):
 Using OpenCV library “threshold” turn your gray image from the previous step to a black/white image. Play with the interval until you find the nicest threshold where only the white marks are left in the image. Publish your image. (see fig. 2)
       
+![calib1](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/camera_calibration2.jpg)
+
 Fig. 2 Gray and black/white image.
 
 4. Find the white points in the image (2 Points):
