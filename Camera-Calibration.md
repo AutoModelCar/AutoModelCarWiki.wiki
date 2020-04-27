@@ -23,6 +23,8 @@ Fig. 2 Gray and black/white image.
 ## 4. Find the white points in the image (2 Points):
 You can use simple “for” loops to search for the white pixels scanning the complete image. Remember that the coordinates of the image are like follows:
 
+![calib3](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/camera_calibration3.jpg)
+
 Fig 3. Image coordinates.
 
 Where the “x” axis is the with of the image (in this case 640 pixels) and the “y” axis is the height of the image (in this case 480 pixels). Save the founded points in an array.
