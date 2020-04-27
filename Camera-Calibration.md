@@ -1,9 +1,8 @@
 
-Introduction to Robotics WS18/19
-3. Assignment: Finding camera position and orientation using extrinsic camera parameters.  
+# Assignment: Finding camera position and orientation using extrinsic camera parameters.  
 Objective: In this exercise you will code a program to read white points in the floor with the RGBD camera of the car and use those points to compute the location and orientation of the camera in the space. In order to achieve this objective, functions from OpenCV library must be used.
 
-1. Prepare the field :
+## 1. Prepare the field :
 
 Using white tape add six marks on the floor and fix the car position in the field. You should choose the distance between the marks. Locate the marks in a symmetrical way in order to get the real world coordinates easily (see fig 1.)
 
@@ -11,17 +10,17 @@ Using white tape add six marks on the floor and fix the car position in the fiel
 
 Fig 1. Field.
 
-2. Gray image (1 Points):
-Take a look at the code of “py_image_processing” in https://github.com/richrdcm/catkin_ws_user/tree/master/src/py_image_processing . Using cv_bridge library obtain the RGB image from the camera and transform it to gray. Publish your image. (see fig. 2)
+## 2. Gray image (1 Points):
+Take a look at the code of [py_image_processing ](https://github.com/richrdcm/catkin_ws_user/tree/master/src/py_image_processing ). Using cv_bridge library obtain the RGB image from the camera and transform it to gray. Publish your image. (see fig. 2)
 
-3. Black and white image (1 Points):
+## 3. Black and white image (1 Points):
 Using OpenCV library “threshold” turn your gray image from the previous step to a black/white image. Play with the interval until you find the nicest threshold where only the white marks are left in the image. Publish your image. (see fig. 2)
       
 ![calib1](https://github.com/AutoModelCar/AutoModelCarWiki/blob/master/Pictures/camera_calibration2.jpg)
 
 Fig. 2 Gray and black/white image.
 
-4. Find the white points in the image (2 Points):
+## 4. Find the white points in the image (2 Points):
 You can use simple “for” loops to search for the white pixels scanning the complete image. Remember that the coordinates of the image are like follows:
 
 Fig 3. Image coordinates.
@@ -29,7 +28,7 @@ Fig 3. Image coordinates.
 Where the “x” axis is the with of the image (in this case 640 pixels) and the “y” axis is the height of the image (in this case 480 pixels). Save the founded points in an array.
 Print the points in terminal.
 
-5. Compute the extrinsic parameters (3 Points):
+## 5. Compute the extrinsic parameters (3 Points):
 Here you will have to use “solvePnP” function of OpenCV to calculate the extrinsic camera parameters using the points obtained in the last part. Take a look at the documentation in:
 
 http://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html
@@ -55,9 +54,7 @@ Create two 3x1 empty cv::Matrix, one for the rotation vector and the other for t
 Print in terminal your results.
 
 
-
-
-6. Finding the camera location and orientation (3 Points):
+## 6. Finding the camera location and orientation (3 Points):
 Use the “rodrigues” OpenCV function in order to obtain the rotation matrix from the rotation vector obtained in the previous step. 
 
 Now calculate the inverse of the Homogeneous transform using the rotation matrix and the translation vector.
@@ -69,10 +66,10 @@ Print in terminal your results and check the if the location and orientation of 
 
 
 
-Example code for solvePnP:
+Example code for solvePnP (Python):
 
 
-fx = 614.1699
+            fx = 614.1699
             fy = 614.9002
             cx = 329.9491
             cy = 237.2788
@@ -104,4 +101,4 @@ fx = 614.1699
 
 
 
-[camera calibration code](https://github.com/AutoModelCar/model_car/tree/version-4.0/catkin_ws/src/fub_camera_calibration)
+[camera calibration code c++](https://github.com/AutoModelCar/model_car/tree/version-4.0/catkin_ws/src/fub_camera_calibration)
